@@ -3,7 +3,8 @@ import { Effect } from "effect";
 import { aqua } from "../command-internal/colors.ts";
 import { InvalidAccessTokenError } from "./errors.ts";
 
-export const ACCESS_TOKEN_PATTERN = /^sbp_(oauth_|v0_)?[a-f0-9]{40}$/;
+export const ACCESS_TOKEN_PATTERN =
+  /^(?:sbp_(?:oauth_|v0_)?[a-f0-9]{40}|openstead_(?:cli|pat)_[A-Za-z0-9_-]{43})$/;
 
 /**
  * Message shown when no access token is available, passing `supabase login`
@@ -14,10 +15,11 @@ export const ACCESS_TOKEN_PATTERN = /^sbp_(oauth_|v0_)?[a-f0-9]{40}$/;
 export const missingAccessTokenMessage = (): string =>
   `Access token not provided. Supply an access token by running ${aqua("supabase login")} or setting the SUPABASE_ACCESS_TOKEN environment variable.`;
 
-const INVALID_ACCESS_TOKEN_MESSAGE = "Invalid access token format. Must be like `sbp_0102...1920`.";
+const INVALID_ACCESS_TOKEN_MESSAGE =
+  "Invalid access token format. Use an Openstead account access token.";
 
 /**
- * Validates an access token against the `sbp_` pattern, failing with
+ * Validates Openstead and upstream-compatible access token patterns, failing with
  * `InvalidAccessTokenError`. Runs on the token loaded from env /
  * keyring / file, before any Management API call.
  */

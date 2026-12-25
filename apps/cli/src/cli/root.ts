@@ -91,7 +91,7 @@ export const stackStartAliasCommand = stackStartCommand.pipe(
   Command.provide(commandRuntimeLayer(["start"])),
   Command.provide(stackRuntimeLayer),
   Command.provide(stackStartRuntimeLayer),
-  Command.withShortDescription("Start the local Supabase stack"),
+  Command.withShortDescription("Start the local Openstead stack"),
   Command.withExamples([
     {
       command: "supabase start",
@@ -106,7 +106,7 @@ export const stackStartAliasCommand = stackStartCommand.pipe(
 export const stackStopAliasCommand = stackStopCommand.pipe(
   Command.provide(commandRuntimeLayer(["stop"])),
   Command.provide(stackRuntimeLayer),
-  Command.withShortDescription("Stop the local Supabase stack"),
+  Command.withShortDescription("Stop the local Openstead stack"),
   Command.withExamples([
     {
       command: "supabase stop --stack feature-a",
@@ -118,15 +118,15 @@ export const stackStopAliasCommand = stackStopCommand.pipe(
 export function rootDescription(version: string): string {
   switch (cliBuildChannel(version)) {
     case "stable":
-      return "Supabase CLI.";
+      return "Openstead CLI.";
     case "beta":
-      return "Supabase CLI (beta channel).";
+      return "Openstead CLI (beta channel).";
     case "next":
-      return "Supabase CLI (next channel).";
+      return "Openstead CLI (next channel).";
     case "preview":
-      return "Supabase CLI (preview build).";
+      return "Openstead CLI (preview build).";
     case "development":
-      return "Supabase CLI (development build).";
+      return "Openstead CLI (development build).";
   }
 }
 
@@ -152,7 +152,7 @@ const agentDefaultOutputFormatFor = (
 };
 
 export const rootCommandForFeatures = (options: RootCommandFeatures = {}) =>
-  Command.make("supabase").pipe(
+  Command.make("openstead").pipe(
     Command.withDescription(rootDescription(CLI_VERSION)),
     Command.withSubcommands(
       withApiCommands(
