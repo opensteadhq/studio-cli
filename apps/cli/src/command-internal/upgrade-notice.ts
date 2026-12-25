@@ -44,7 +44,7 @@ import { legacyProjectStatePaths } from "../shared/config/legacy-project-state.p
 import { parseDotEnv } from "../shared/config/dotenv.ts";
 import { projectStateMode } from "../shared/config/project-state-mode.ts";
 
-const LATEST_RELEASE_URL = "https://api.github.com/repos/supabase/cli/releases/latest";
+const LATEST_RELEASE_URL = "https://api.github.com/repos/opensteadhq/studio-cli/releases/latest";
 const CACHE_TTL_MS = 10 * 60 * 60 * 1000;
 /** Bounds this pre-exit hook's latency. */
 const FETCH_TIMEOUT_MS = 800;
@@ -127,7 +127,7 @@ function comparePrerelease(left: string, right: string): number {
  */
 export function formatUpgradeNotice(latestTag: string, currentVersion: string): string {
   return (
-    `A new version of Supabase CLI is available: ${yellow(latestTag)} (currently installed v${currentVersion})\n` +
+    `A new version of Openstead CLI is available: ${yellow(latestTag)} (currently installed v${currentVersion})\n` +
     `We recommend updating regularly for new features and bug fixes: ${bold(CLI_UPGRADE_GUIDE_URL)}`
   );
 }

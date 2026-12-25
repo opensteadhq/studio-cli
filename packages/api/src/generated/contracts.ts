@@ -392,8 +392,8 @@ export const V1AcceptInviteExternalJitAccessInput = Schema.Struct({
       Schema.isMaxCodePoints(20).annotate({ expected: "a string with at most 20 code points" }),
     )
     .check(
-      Schema.isPattern(new RegExp("^[a-z]+$", "u")).annotate({
-        expected: "a string matching the RegExp ^[a-z]+$",
+      Schema.isPattern(new RegExp("^(?:[a-z]{20}|[a-f0-9]{20})$", "u")).annotate({
+        expected: "a string matching the RegExp ^(?:[a-z]{20}|[a-f0-9]{20})$",
       }),
     ),
   email: Schema.String.annotate({ format: "email" })
@@ -483,8 +483,8 @@ export const V1ActivateCustomHostnameInput = Schema.Struct({
       Schema.isMaxCodePoints(20).annotate({ expected: "a string with at most 20 code points" }),
     )
     .check(
-      Schema.isPattern(new RegExp("^[a-z]+$", "u")).annotate({
-        expected: "a string matching the RegExp ^[a-z]+$",
+      Schema.isPattern(new RegExp("^(?:[a-z]{20}|[a-f0-9]{20})$", "u")).annotate({
+        expected: "a string matching the RegExp ^(?:[a-z]{20}|[a-f0-9]{20})$",
       }),
     ),
 });
@@ -546,8 +546,8 @@ export const V1ActivateVanitySubdomainConfigInput = Schema.Struct({
       Schema.isMaxCodePoints(20).annotate({ expected: "a string with at most 20 code points" }),
     )
     .check(
-      Schema.isPattern(new RegExp("^[a-z]+$", "u")).annotate({
-        expected: "a string matching the RegExp ^[a-z]+$",
+      Schema.isPattern(new RegExp("^(?:[a-z]{20}|[a-f0-9]{20})$", "u")).annotate({
+        expected: "a string matching the RegExp ^(?:[a-z]{20}|[a-f0-9]{20})$",
       }),
     ),
   vanity_subdomain: Schema.String.check(
@@ -565,8 +565,8 @@ export const V1ApplyAMigrationInput = Schema.Struct({
       Schema.isMaxCodePoints(20).annotate({ expected: "a string with at most 20 code points" }),
     )
     .check(
-      Schema.isPattern(new RegExp("^[a-z]+$", "u")).annotate({
-        expected: "a string matching the RegExp ^[a-z]+$",
+      Schema.isPattern(new RegExp("^(?:[a-z]{20}|[a-f0-9]{20})$", "u")).annotate({
+        expected: "a string matching the RegExp ^(?:[a-z]{20}|[a-f0-9]{20})$",
       }),
     ),
   "Idempotency-Key": Schema.optionalKey(Schema.String),
@@ -584,8 +584,8 @@ export const V1ApplyProjectAddonInput = Schema.Struct({
       Schema.isMaxCodePoints(20).annotate({ expected: "a string with at most 20 code points" }),
     )
     .check(
-      Schema.isPattern(new RegExp("^[a-z]+$", "u")).annotate({
-        expected: "a string matching the RegExp ^[a-z]+$",
+      Schema.isPattern(new RegExp("^(?:[a-z]{20}|[a-f0-9]{20})$", "u")).annotate({
+        expected: "a string matching the RegExp ^(?:[a-z]{20}|[a-f0-9]{20})$",
       }),
     ),
   addon_variant: Schema.Union([
@@ -632,8 +632,8 @@ export const V1AuthorizeJitAccessInput = Schema.Struct({
       Schema.isMaxCodePoints(20).annotate({ expected: "a string with at most 20 code points" }),
     )
     .check(
-      Schema.isPattern(new RegExp("^[a-z]+$", "u")).annotate({
-        expected: "a string matching the RegExp ^[a-z]+$",
+      Schema.isPattern(new RegExp("^(?:[a-z]{20}|[a-f0-9]{20})$", "u")).annotate({
+        expected: "a string matching the RegExp ^(?:[a-z]{20}|[a-f0-9]{20})$",
       }),
     ),
   role: Schema.String.check(
@@ -775,8 +775,8 @@ export const V1BulkCreateSecretsInput = Schema.Struct({
       Schema.isMaxCodePoints(20).annotate({ expected: "a string with at most 20 code points" }),
     )
     .check(
-      Schema.isPattern(new RegExp("^[a-z]+$", "u")).annotate({
-        expected: "a string matching the RegExp ^[a-z]+$",
+      Schema.isPattern(new RegExp("^(?:[a-z]{20}|[a-f0-9]{20})$", "u")).annotate({
+        expected: "a string matching the RegExp ^(?:[a-z]{20}|[a-f0-9]{20})$",
       }),
     ),
   body: Schema.Array(
@@ -810,8 +810,8 @@ export const V1BulkDeleteSecretsInput = Schema.Struct({
       Schema.isMaxCodePoints(20).annotate({ expected: "a string with at most 20 code points" }),
     )
     .check(
-      Schema.isPattern(new RegExp("^[a-z]+$", "u")).annotate({
-        expected: "a string matching the RegExp ^[a-z]+$",
+      Schema.isPattern(new RegExp("^(?:[a-z]{20}|[a-f0-9]{20})$", "u")).annotate({
+        expected: "a string matching the RegExp ^(?:[a-z]{20}|[a-f0-9]{20})$",
       }),
     ),
   body: Schema.Array(Schema.String),
@@ -824,8 +824,8 @@ export const V1BulkUpdateFunctionsInput = Schema.Struct({
       Schema.isMaxCodePoints(20).annotate({ expected: "a string with at most 20 code points" }),
     )
     .check(
-      Schema.isPattern(new RegExp("^[a-z]+$", "u")).annotate({
-        expected: "a string matching the RegExp ^[a-z]+$",
+      Schema.isPattern(new RegExp("^(?:[a-z]{20}|[a-f0-9]{20})$", "u")).annotate({
+        expected: "a string matching the RegExp ^(?:[a-z]{20}|[a-f0-9]{20})$",
       }),
     ),
   body: Schema.Array(
@@ -929,8 +929,8 @@ export const V1CancelAProjectRestorationInput = Schema.Struct({
       Schema.isMaxCodePoints(20).annotate({ expected: "a string with at most 20 code points" }),
     )
     .check(
-      Schema.isPattern(new RegExp("^[a-z]+$", "u")).annotate({
-        expected: "a string matching the RegExp ^[a-z]+$",
+      Schema.isPattern(new RegExp("^(?:[a-z]{20}|[a-f0-9]{20})$", "u")).annotate({
+        expected: "a string matching the RegExp ^(?:[a-z]{20}|[a-f0-9]{20})$",
       }),
     ),
 });
@@ -942,8 +942,8 @@ export const V1CheckVanitySubdomainAvailabilityInput = Schema.Struct({
       Schema.isMaxCodePoints(20).annotate({ expected: "a string with at most 20 code points" }),
     )
     .check(
-      Schema.isPattern(new RegExp("^[a-z]+$", "u")).annotate({
-        expected: "a string matching the RegExp ^[a-z]+$",
+      Schema.isPattern(new RegExp("^(?:[a-z]{20}|[a-f0-9]{20})$", "u")).annotate({
+        expected: "a string matching the RegExp ^(?:[a-z]{20}|[a-f0-9]{20})$",
       }),
     ),
   vanity_subdomain: Schema.String.check(
@@ -969,8 +969,8 @@ export const V1CountActionRunsInput = Schema.Struct({
       Schema.isMaxCodePoints(20).annotate({ expected: "a string with at most 20 code points" }),
     )
     .check(
-      Schema.isPattern(new RegExp("^[a-z]+$", "u")).annotate({
-        expected: "a string matching the RegExp ^[a-z]+$",
+      Schema.isPattern(new RegExp("^(?:[a-z]{20}|[a-f0-9]{20})$", "u")).annotate({
+        expected: "a string matching the RegExp ^(?:[a-z]{20}|[a-f0-9]{20})$",
       }),
     ),
 });
@@ -982,8 +982,8 @@ export const V1CreateABranchInput = Schema.Struct({
       Schema.isMaxCodePoints(20).annotate({ expected: "a string with at most 20 code points" }),
     )
     .check(
-      Schema.isPattern(new RegExp("^[a-z]+$", "u")).annotate({
-        expected: "a string matching the RegExp ^[a-z]+$",
+      Schema.isPattern(new RegExp("^(?:[a-z]{20}|[a-f0-9]{20})$", "u")).annotate({
+        expected: "a string matching the RegExp ^(?:[a-z]{20}|[a-f0-9]{20})$",
       }),
     ),
   branch_name: Schema.String.check(
@@ -1125,8 +1125,8 @@ export const V1CreateAFunctionInput = Schema.Struct({
       Schema.isMaxCodePoints(20).annotate({ expected: "a string with at most 20 code points" }),
     )
     .check(
-      Schema.isPattern(new RegExp("^[a-z]+$", "u")).annotate({
-        expected: "a string matching the RegExp ^[a-z]+$",
+      Schema.isPattern(new RegExp("^(?:[a-z]{20}|[a-f0-9]{20})$", "u")).annotate({
+        expected: "a string matching the RegExp ^(?:[a-z]{20}|[a-f0-9]{20})$",
       }),
     ),
   slug: Schema.optionalKey(
@@ -1433,8 +1433,8 @@ export const V1CreateASsoProviderInput = Schema.Struct({
       Schema.isMaxCodePoints(20).annotate({ expected: "a string with at most 20 code points" }),
     )
     .check(
-      Schema.isPattern(new RegExp("^[a-z]+$", "u")).annotate({
-        expected: "a string matching the RegExp ^[a-z]+$",
+      Schema.isPattern(new RegExp("^(?:[a-z]{20}|[a-f0-9]{20})$", "u")).annotate({
+        expected: "a string matching the RegExp ^(?:[a-z]{20}|[a-f0-9]{20})$",
       }),
     ),
   type: Schema.Literal("saml").annotate({ description: "What type of provider will be created" }),
@@ -1539,8 +1539,8 @@ export const V1CreateLegacySigningKeyInput = Schema.Struct({
       Schema.isMaxCodePoints(20).annotate({ expected: "a string with at most 20 code points" }),
     )
     .check(
-      Schema.isPattern(new RegExp("^[a-z]+$", "u")).annotate({
-        expected: "a string matching the RegExp ^[a-z]+$",
+      Schema.isPattern(new RegExp("^(?:[a-z]{20}|[a-f0-9]{20})$", "u")).annotate({
+        expected: "a string matching the RegExp ^(?:[a-z]{20}|[a-f0-9]{20})$",
       }),
     ),
 });
@@ -1573,8 +1573,8 @@ export const V1CreateLoginRoleInput = Schema.Struct({
       Schema.isMaxCodePoints(20).annotate({ expected: "a string with at most 20 code points" }),
     )
     .check(
-      Schema.isPattern(new RegExp("^[a-z]+$", "u")).annotate({
-        expected: "a string matching the RegExp ^[a-z]+$",
+      Schema.isPattern(new RegExp("^(?:[a-z]{20}|[a-f0-9]{20})$", "u")).annotate({
+        expected: "a string matching the RegExp ^(?:[a-z]{20}|[a-f0-9]{20})$",
       }),
     ),
   read_only: Schema.Boolean,
@@ -1605,8 +1605,8 @@ export const V1CreateProjectApiKeyInput = Schema.Struct({
       Schema.isMaxCodePoints(20).annotate({ expected: "a string with at most 20 code points" }),
     )
     .check(
-      Schema.isPattern(new RegExp("^[a-z]+$", "u")).annotate({
-        expected: "a string matching the RegExp ^[a-z]+$",
+      Schema.isPattern(new RegExp("^(?:[a-z]{20}|[a-f0-9]{20})$", "u")).annotate({
+        expected: "a string matching the RegExp ^(?:[a-z]{20}|[a-f0-9]{20})$",
       }),
     ),
   reveal: Schema.optionalKey(Schema.Union([Schema.String, Schema.Boolean])),
@@ -1664,8 +1664,8 @@ export const V1CreateProjectClaimTokenInput = Schema.Struct({
       Schema.isMaxCodePoints(20).annotate({ expected: "a string with at most 20 code points" }),
     )
     .check(
-      Schema.isPattern(new RegExp("^[a-z]+$", "u")).annotate({
-        expected: "a string matching the RegExp ^[a-z]+$",
+      Schema.isPattern(new RegExp("^(?:[a-z]{20}|[a-f0-9]{20})$", "u")).annotate({
+        expected: "a string matching the RegExp ^(?:[a-z]{20}|[a-f0-9]{20})$",
       }),
     ),
 });
@@ -1694,8 +1694,8 @@ export const V1CreateProjectSigningKeyInput = Schema.Struct({
       Schema.isMaxCodePoints(20).annotate({ expected: "a string with at most 20 code points" }),
     )
     .check(
-      Schema.isPattern(new RegExp("^[a-z]+$", "u")).annotate({
-        expected: "a string matching the RegExp ^[a-z]+$",
+      Schema.isPattern(new RegExp("^(?:[a-z]{20}|[a-f0-9]{20})$", "u")).annotate({
+        expected: "a string matching the RegExp ^(?:[a-z]{20}|[a-f0-9]{20})$",
       }),
     ),
   algorithm: Schema.Literals(["EdDSA", "ES256", "RS256", "HS256"]),
@@ -1869,8 +1869,8 @@ export const V1CreateProjectTpaIntegrationInput = Schema.Struct({
       Schema.isMaxCodePoints(20).annotate({ expected: "a string with at most 20 code points" }),
     )
     .check(
-      Schema.isPattern(new RegExp("^[a-z]+$", "u")).annotate({
-        expected: "a string matching the RegExp ^[a-z]+$",
+      Schema.isPattern(new RegExp("^(?:[a-z]{20}|[a-f0-9]{20})$", "u")).annotate({
+        expected: "a string matching the RegExp ^(?:[a-z]{20}|[a-f0-9]{20})$",
       }),
     ),
   oidc_issuer_url: Schema.optionalKey(Schema.String),
@@ -1906,8 +1906,8 @@ export const V1CreateRestorePointInput = Schema.Struct({
       Schema.isMaxCodePoints(20).annotate({ expected: "a string with at most 20 code points" }),
     )
     .check(
-      Schema.isPattern(new RegExp("^[a-z]+$", "u")).annotate({
-        expected: "a string matching the RegExp ^[a-z]+$",
+      Schema.isPattern(new RegExp("^(?:[a-z]{20}|[a-f0-9]{20})$", "u")).annotate({
+        expected: "a string matching the RegExp ^(?:[a-z]{20}|[a-f0-9]{20})$",
       }),
     ),
   name: Schema.String.check(
@@ -1930,8 +1930,8 @@ export const V1DeactivateVanitySubdomainConfigInput = Schema.Struct({
       Schema.isMaxCodePoints(20).annotate({ expected: "a string with at most 20 code points" }),
     )
     .check(
-      Schema.isPattern(new RegExp("^[a-z]+$", "u")).annotate({
-        expected: "a string matching the RegExp ^[a-z]+$",
+      Schema.isPattern(new RegExp("^(?:[a-z]{20}|[a-f0-9]{20})$", "u")).annotate({
+        expected: "a string matching the RegExp ^(?:[a-z]{20}|[a-f0-9]{20})$",
       }),
     ),
 });
@@ -1943,8 +1943,8 @@ export const V1DeleteHostnameConfigInput = Schema.Struct({
       Schema.isMaxCodePoints(20).annotate({ expected: "a string with at most 20 code points" }),
     )
     .check(
-      Schema.isPattern(new RegExp("^[a-z]+$", "u")).annotate({
-        expected: "a string matching the RegExp ^[a-z]+$",
+      Schema.isPattern(new RegExp("^(?:[a-z]{20}|[a-f0-9]{20})$", "u")).annotate({
+        expected: "a string matching the RegExp ^(?:[a-z]{20}|[a-f0-9]{20})$",
       }),
     ),
   remove_addon: Schema.optionalKey(Schema.Union([Schema.String, Schema.Boolean])),
@@ -1986,8 +1986,8 @@ export const V1DeleteAFunctionInput = Schema.Struct({
       Schema.isMaxCodePoints(20).annotate({ expected: "a string with at most 20 code points" }),
     )
     .check(
-      Schema.isPattern(new RegExp("^[a-z]+$", "u")).annotate({
-        expected: "a string matching the RegExp ^[a-z]+$",
+      Schema.isPattern(new RegExp("^(?:[a-z]{20}|[a-f0-9]{20})$", "u")).annotate({
+        expected: "a string matching the RegExp ^(?:[a-z]{20}|[a-f0-9]{20})$",
       }),
     ),
   function_slug: Schema.String.check(
@@ -2004,8 +2004,8 @@ export const V1DeleteAProjectInput = Schema.Struct({
       Schema.isMaxCodePoints(20).annotate({ expected: "a string with at most 20 code points" }),
     )
     .check(
-      Schema.isPattern(new RegExp("^[a-z]+$", "u")).annotate({
-        expected: "a string matching the RegExp ^[a-z]+$",
+      Schema.isPattern(new RegExp("^(?:[a-z]{20}|[a-f0-9]{20})$", "u")).annotate({
+        expected: "a string matching the RegExp ^(?:[a-z]{20}|[a-f0-9]{20})$",
       }),
     ),
 });
@@ -2032,8 +2032,8 @@ export const V1DeleteASsoProviderInput = Schema.Struct({
       Schema.isMaxCodePoints(20).annotate({ expected: "a string with at most 20 code points" }),
     )
     .check(
-      Schema.isPattern(new RegExp("^[a-z]+$", "u")).annotate({
-        expected: "a string matching the RegExp ^[a-z]+$",
+      Schema.isPattern(new RegExp("^(?:[a-z]{20}|[a-f0-9]{20})$", "u")).annotate({
+        expected: "a string matching the RegExp ^(?:[a-z]{20}|[a-f0-9]{20})$",
       }),
     ),
   provider_id: Schema.String.annotate({ format: "uuid" }).check(
@@ -2104,8 +2104,8 @@ export const V1DeleteAllFunctionsInput = Schema.Struct({
       Schema.isMaxCodePoints(20).annotate({ expected: "a string with at most 20 code points" }),
     )
     .check(
-      Schema.isPattern(new RegExp("^[a-z]+$", "u")).annotate({
-        expected: "a string matching the RegExp ^[a-z]+$",
+      Schema.isPattern(new RegExp("^(?:[a-z]{20}|[a-f0-9]{20})$", "u")).annotate({
+        expected: "a string matching the RegExp ^(?:[a-z]{20}|[a-f0-9]{20})$",
       }),
     ),
 });
@@ -2117,8 +2117,8 @@ export const V1DeleteInviteExternalJitAccessInput = Schema.Struct({
       Schema.isMaxCodePoints(20).annotate({ expected: "a string with at most 20 code points" }),
     )
     .check(
-      Schema.isPattern(new RegExp("^[a-z]+$", "u")).annotate({
-        expected: "a string matching the RegExp ^[a-z]+$",
+      Schema.isPattern(new RegExp("^(?:[a-z]{20}|[a-f0-9]{20})$", "u")).annotate({
+        expected: "a string matching the RegExp ^(?:[a-z]{20}|[a-f0-9]{20})$",
       }),
     ),
   invite_id: Schema.String.annotate({ format: "uuid" }).check(
@@ -2141,8 +2141,8 @@ export const V1DeleteJitAccessInput = Schema.Struct({
       Schema.isMaxCodePoints(20).annotate({ expected: "a string with at most 20 code points" }),
     )
     .check(
-      Schema.isPattern(new RegExp("^[a-z]+$", "u")).annotate({
-        expected: "a string matching the RegExp ^[a-z]+$",
+      Schema.isPattern(new RegExp("^(?:[a-z]{20}|[a-f0-9]{20})$", "u")).annotate({
+        expected: "a string matching the RegExp ^(?:[a-z]{20}|[a-f0-9]{20})$",
       }),
     ),
   user_id: Schema.String.annotate({ format: "uuid" }).check(
@@ -2165,8 +2165,8 @@ export const V1DeleteLoginRolesInput = Schema.Struct({
       Schema.isMaxCodePoints(20).annotate({ expected: "a string with at most 20 code points" }),
     )
     .check(
-      Schema.isPattern(new RegExp("^[a-z]+$", "u")).annotate({
-        expected: "a string matching the RegExp ^[a-z]+$",
+      Schema.isPattern(new RegExp("^(?:[a-z]{20}|[a-f0-9]{20})$", "u")).annotate({
+        expected: "a string matching the RegExp ^(?:[a-z]{20}|[a-f0-9]{20})$",
       }),
     ),
 });
@@ -2179,8 +2179,8 @@ export const V1DeleteNetworkBansInput = Schema.Struct({
       Schema.isMaxCodePoints(20).annotate({ expected: "a string with at most 20 code points" }),
     )
     .check(
-      Schema.isPattern(new RegExp("^[a-z]+$", "u")).annotate({
-        expected: "a string matching the RegExp ^[a-z]+$",
+      Schema.isPattern(new RegExp("^(?:[a-z]{20}|[a-f0-9]{20})$", "u")).annotate({
+        expected: "a string matching the RegExp ^(?:[a-z]{20}|[a-f0-9]{20})$",
       }),
     ),
   ipv4_addresses: Schema.Array(Schema.String).annotate({
@@ -2201,8 +2201,8 @@ export const V1DeleteProjectApiKeyInput = Schema.Struct({
       Schema.isMaxCodePoints(20).annotate({ expected: "a string with at most 20 code points" }),
     )
     .check(
-      Schema.isPattern(new RegExp("^[a-z]+$", "u")).annotate({
-        expected: "a string matching the RegExp ^[a-z]+$",
+      Schema.isPattern(new RegExp("^(?:[a-z]{20}|[a-f0-9]{20})$", "u")).annotate({
+        expected: "a string matching the RegExp ^(?:[a-z]{20}|[a-f0-9]{20})$",
       }),
     ),
   id: Schema.String.annotate({ format: "uuid" }).check(
@@ -2254,8 +2254,8 @@ export const V1DeleteProjectClaimTokenInput = Schema.Struct({
       Schema.isMaxCodePoints(20).annotate({ expected: "a string with at most 20 code points" }),
     )
     .check(
-      Schema.isPattern(new RegExp("^[a-z]+$", "u")).annotate({
-        expected: "a string matching the RegExp ^[a-z]+$",
+      Schema.isPattern(new RegExp("^(?:[a-z]{20}|[a-f0-9]{20})$", "u")).annotate({
+        expected: "a string matching the RegExp ^(?:[a-z]{20}|[a-f0-9]{20})$",
       }),
     ),
 });
@@ -2267,8 +2267,8 @@ export const V1DeleteProjectTpaIntegrationInput = Schema.Struct({
       Schema.isMaxCodePoints(20).annotate({ expected: "a string with at most 20 code points" }),
     )
     .check(
-      Schema.isPattern(new RegExp("^[a-z]+$", "u")).annotate({
-        expected: "a string matching the RegExp ^[a-z]+$",
+      Schema.isPattern(new RegExp("^(?:[a-z]{20}|[a-f0-9]{20})$", "u")).annotate({
+        expected: "a string matching the RegExp ^(?:[a-z]{20}|[a-f0-9]{20})$",
       }),
     ),
   tpa_id: Schema.String.annotate({ format: "uuid" }).check(
@@ -2312,8 +2312,8 @@ export const V1DeployAFunctionInput = Schema.Struct({
       Schema.isMaxCodePoints(20).annotate({ expected: "a string with at most 20 code points" }),
     )
     .check(
-      Schema.isPattern(new RegExp("^[a-z]+$", "u")).annotate({
-        expected: "a string matching the RegExp ^[a-z]+$",
+      Schema.isPattern(new RegExp("^(?:[a-z]{20}|[a-f0-9]{20})$", "u")).annotate({
+        expected: "a string matching the RegExp ^(?:[a-z]{20}|[a-f0-9]{20})$",
       }),
     ),
   slug: Schema.optionalKey(
@@ -2423,8 +2423,8 @@ export const V1DisablePreviewBranchingInput = Schema.Struct({
       Schema.isMaxCodePoints(20).annotate({ expected: "a string with at most 20 code points" }),
     )
     .check(
-      Schema.isPattern(new RegExp("^[a-z]+$", "u")).annotate({
-        expected: "a string matching the RegExp ^[a-z]+$",
+      Schema.isPattern(new RegExp("^(?:[a-z]{20}|[a-f0-9]{20})$", "u")).annotate({
+        expected: "a string matching the RegExp ^(?:[a-z]{20}|[a-f0-9]{20})$",
       }),
     ),
 });
@@ -2436,8 +2436,8 @@ export const V1DisableReadonlyModeTemporarilyInput = Schema.Struct({
       Schema.isMaxCodePoints(20).annotate({ expected: "a string with at most 20 code points" }),
     )
     .check(
-      Schema.isPattern(new RegExp("^[a-z]+$", "u")).annotate({
-        expected: "a string matching the RegExp ^[a-z]+$",
+      Schema.isPattern(new RegExp("^(?:[a-z]{20}|[a-f0-9]{20})$", "u")).annotate({
+        expected: "a string matching the RegExp ^(?:[a-z]{20}|[a-f0-9]{20})$",
       }),
     ),
 });
@@ -2449,8 +2449,8 @@ export const V1EnableDatabaseWebhookInput = Schema.Struct({
       Schema.isMaxCodePoints(20).annotate({ expected: "a string with at most 20 code points" }),
     )
     .check(
-      Schema.isPattern(new RegExp("^[a-z]+$", "u")).annotate({
-        expected: "a string matching the RegExp ^[a-z]+$",
+      Schema.isPattern(new RegExp("^(?:[a-z]{20}|[a-f0-9]{20})$", "u")).annotate({
+        expected: "a string matching the RegExp ^(?:[a-z]{20}|[a-f0-9]{20})$",
       }),
     ),
 });
@@ -2538,8 +2538,8 @@ export const V1GenerateTypescriptTypesInput = Schema.Struct({
       Schema.isMaxCodePoints(20).annotate({ expected: "a string with at most 20 code points" }),
     )
     .check(
-      Schema.isPattern(new RegExp("^[a-z]+$", "u")).annotate({
-        expected: "a string matching the RegExp ^[a-z]+$",
+      Schema.isPattern(new RegExp("^(?:[a-z]{20}|[a-f0-9]{20})$", "u")).annotate({
+        expected: "a string matching the RegExp ^(?:[a-z]{20}|[a-f0-9]{20})$",
       }),
     ),
 });
@@ -2552,8 +2552,8 @@ export const V1GetABranchInput = Schema.Struct({
       Schema.isMaxCodePoints(20).annotate({ expected: "a string with at most 20 code points" }),
     )
     .check(
-      Schema.isPattern(new RegExp("^[a-z]+$", "u")).annotate({
-        expected: "a string matching the RegExp ^[a-z]+$",
+      Schema.isPattern(new RegExp("^(?:[a-z]{20}|[a-f0-9]{20})$", "u")).annotate({
+        expected: "a string matching the RegExp ^(?:[a-z]{20}|[a-f0-9]{20})$",
       }),
     ),
   name: Schema.String,
@@ -2713,8 +2713,8 @@ export const V1GetAFunctionInput = Schema.Struct({
       Schema.isMaxCodePoints(20).annotate({ expected: "a string with at most 20 code points" }),
     )
     .check(
-      Schema.isPattern(new RegExp("^[a-z]+$", "u")).annotate({
-        expected: "a string matching the RegExp ^[a-z]+$",
+      Schema.isPattern(new RegExp("^(?:[a-z]{20}|[a-f0-9]{20})$", "u")).annotate({
+        expected: "a string matching the RegExp ^(?:[a-z]{20}|[a-f0-9]{20})$",
       }),
     ),
   function_slug: Schema.String.check(
@@ -2777,8 +2777,8 @@ export const V1GetAFunctionBodyInput = Schema.Struct({
       Schema.isMaxCodePoints(20).annotate({ expected: "a string with at most 20 code points" }),
     )
     .check(
-      Schema.isPattern(new RegExp("^[a-z]+$", "u")).annotate({
-        expected: "a string matching the RegExp ^[a-z]+$",
+      Schema.isPattern(new RegExp("^(?:[a-z]{20}|[a-f0-9]{20})$", "u")).annotate({
+        expected: "a string matching the RegExp ^(?:[a-z]{20}|[a-f0-9]{20})$",
       }),
     ),
   function_slug: Schema.String.check(
@@ -2796,8 +2796,8 @@ export const V1GetAMigrationInput = Schema.Struct({
       Schema.isMaxCodePoints(20).annotate({ expected: "a string with at most 20 code points" }),
     )
     .check(
-      Schema.isPattern(new RegExp("^[a-z]+$", "u")).annotate({
-        expected: "a string matching the RegExp ^[a-z]+$",
+      Schema.isPattern(new RegExp("^(?:[a-z]{20}|[a-f0-9]{20})$", "u")).annotate({
+        expected: "a string matching the RegExp ^(?:[a-z]{20}|[a-f0-9]{20})$",
       }),
     ),
   version: Schema.String.check(
@@ -2875,8 +2875,8 @@ export const V1GetASsoProviderInput = Schema.Struct({
       Schema.isMaxCodePoints(20).annotate({ expected: "a string with at most 20 code points" }),
     )
     .check(
-      Schema.isPattern(new RegExp("^[a-z]+$", "u")).annotate({
-        expected: "a string matching the RegExp ^[a-z]+$",
+      Schema.isPattern(new RegExp("^(?:[a-z]{20}|[a-f0-9]{20})$", "u")).annotate({
+        expected: "a string matching the RegExp ^(?:[a-z]{20}|[a-f0-9]{20})$",
       }),
     ),
   provider_id: Schema.String.annotate({ format: "uuid" }).check(
@@ -2947,8 +2947,8 @@ export const V1GetActionRunInput = Schema.Struct({
       Schema.isMaxCodePoints(20).annotate({ expected: "a string with at most 20 code points" }),
     )
     .check(
-      Schema.isPattern(new RegExp("^[a-z]+$", "u")).annotate({
-        expected: "a string matching the RegExp ^[a-z]+$",
+      Schema.isPattern(new RegExp("^(?:[a-z]{20}|[a-f0-9]{20})$", "u")).annotate({
+        expected: "a string matching the RegExp ^(?:[a-z]{20}|[a-f0-9]{20})$",
       }),
     ),
   run_id: Schema.String,
@@ -2995,8 +2995,8 @@ export const V1GetActionRunLogsInput = Schema.Struct({
       Schema.isMaxCodePoints(20).annotate({ expected: "a string with at most 20 code points" }),
     )
     .check(
-      Schema.isPattern(new RegExp("^[a-z]+$", "u")).annotate({
-        expected: "a string matching the RegExp ^[a-z]+$",
+      Schema.isPattern(new RegExp("^(?:[a-z]{20}|[a-f0-9]{20})$", "u")).annotate({
+        expected: "a string matching the RegExp ^(?:[a-z]{20}|[a-f0-9]{20})$",
       }),
     ),
   run_id: Schema.String,
@@ -3183,8 +3183,8 @@ export const V1GetAuthServiceConfigInput = Schema.Struct({
       Schema.isMaxCodePoints(20).annotate({ expected: "a string with at most 20 code points" }),
     )
     .check(
-      Schema.isPattern(new RegExp("^[a-z]+$", "u")).annotate({
-        expected: "a string matching the RegExp ^[a-z]+$",
+      Schema.isPattern(new RegExp("^(?:[a-z]{20}|[a-f0-9]{20})$", "u")).annotate({
+        expected: "a string matching the RegExp ^(?:[a-z]{20}|[a-f0-9]{20})$",
       }),
     ),
 });
@@ -3881,8 +3881,8 @@ export const V1GetBackupScheduleInput = Schema.Struct({
       Schema.isMaxCodePoints(20).annotate({ expected: "a string with at most 20 code points" }),
     )
     .check(
-      Schema.isPattern(new RegExp("^[a-z]+$", "u")).annotate({
-        expected: "a string matching the RegExp ^[a-z]+$",
+      Schema.isPattern(new RegExp("^(?:[a-z]{20}|[a-f0-9]{20})$", "u")).annotate({
+        expected: "a string matching the RegExp ^(?:[a-z]{20}|[a-f0-9]{20})$",
       }),
     ),
 });
@@ -3910,8 +3910,8 @@ export const V1GetDatabaseDiskInput = Schema.Struct({
       Schema.isMaxCodePoints(20).annotate({ expected: "a string with at most 20 code points" }),
     )
     .check(
-      Schema.isPattern(new RegExp("^[a-z]+$", "u")).annotate({
-        expected: "a string matching the RegExp ^[a-z]+$",
+      Schema.isPattern(new RegExp("^(?:[a-z]{20}|[a-f0-9]{20})$", "u")).annotate({
+        expected: "a string matching the RegExp ^(?:[a-z]{20}|[a-f0-9]{20})$",
       }),
     ),
 });
@@ -3971,8 +3971,8 @@ export const V1GetDatabaseMetadataInput = Schema.Struct({
       Schema.isMaxCodePoints(20).annotate({ expected: "a string with at most 20 code points" }),
     )
     .check(
-      Schema.isPattern(new RegExp("^[a-z]+$", "u")).annotate({
-        expected: "a string matching the RegExp ^[a-z]+$",
+      Schema.isPattern(new RegExp("^(?:[a-z]{20}|[a-f0-9]{20})$", "u")).annotate({
+        expected: "a string matching the RegExp ^(?:[a-z]{20}|[a-f0-9]{20})$",
       }),
     ),
 });
@@ -3992,8 +3992,8 @@ export const V1GetDatabaseOpenapiInput = Schema.Struct({
       Schema.isMaxCodePoints(20).annotate({ expected: "a string with at most 20 code points" }),
     )
     .check(
-      Schema.isPattern(new RegExp("^[a-z]+$", "u")).annotate({
-        expected: "a string matching the RegExp ^[a-z]+$",
+      Schema.isPattern(new RegExp("^(?:[a-z]{20}|[a-f0-9]{20})$", "u")).annotate({
+        expected: "a string matching the RegExp ^(?:[a-z]{20}|[a-f0-9]{20})$",
       }),
     ),
   schema: Schema.optionalKey(Schema.String),
@@ -4010,8 +4010,8 @@ export const V1GetDiskUtilizationInput = Schema.Struct({
       Schema.isMaxCodePoints(20).annotate({ expected: "a string with at most 20 code points" }),
     )
     .check(
-      Schema.isPattern(new RegExp("^[a-z]+$", "u")).annotate({
-        expected: "a string matching the RegExp ^[a-z]+$",
+      Schema.isPattern(new RegExp("^(?:[a-z]{20}|[a-f0-9]{20})$", "u")).annotate({
+        expected: "a string matching the RegExp ^(?:[a-z]{20}|[a-f0-9]{20})$",
       }),
     ),
 });
@@ -4033,8 +4033,8 @@ export const V1GetHostnameConfigInput = Schema.Struct({
       Schema.isMaxCodePoints(20).annotate({ expected: "a string with at most 20 code points" }),
     )
     .check(
-      Schema.isPattern(new RegExp("^[a-z]+$", "u")).annotate({
-        expected: "a string matching the RegExp ^[a-z]+$",
+      Schema.isPattern(new RegExp("^(?:[a-z]{20}|[a-f0-9]{20})$", "u")).annotate({
+        expected: "a string matching the RegExp ^(?:[a-z]{20}|[a-f0-9]{20})$",
       }),
     ),
 });
@@ -4096,8 +4096,8 @@ export const V1GetJitAccessInput = Schema.Struct({
       Schema.isMaxCodePoints(20).annotate({ expected: "a string with at most 20 code points" }),
     )
     .check(
-      Schema.isPattern(new RegExp("^[a-z]+$", "u")).annotate({
-        expected: "a string matching the RegExp ^[a-z]+$",
+      Schema.isPattern(new RegExp("^(?:[a-z]{20}|[a-f0-9]{20})$", "u")).annotate({
+        expected: "a string matching the RegExp ^(?:[a-z]{20}|[a-f0-9]{20})$",
       }),
     ),
 });
@@ -4171,8 +4171,8 @@ export const V1GetJitAccessConfigInput = Schema.Struct({
       Schema.isMaxCodePoints(20).annotate({ expected: "a string with at most 20 code points" }),
     )
     .check(
-      Schema.isPattern(new RegExp("^[a-z]+$", "u")).annotate({
-        expected: "a string matching the RegExp ^[a-z]+$",
+      Schema.isPattern(new RegExp("^(?:[a-z]{20}|[a-f0-9]{20})$", "u")).annotate({
+        expected: "a string matching the RegExp ^(?:[a-z]{20}|[a-f0-9]{20})$",
       }),
     ),
 });
@@ -4205,8 +4205,8 @@ export const V1GetLegacySigningKeyInput = Schema.Struct({
       Schema.isMaxCodePoints(20).annotate({ expected: "a string with at most 20 code points" }),
     )
     .check(
-      Schema.isPattern(new RegExp("^[a-z]+$", "u")).annotate({
-        expected: "a string matching the RegExp ^[a-z]+$",
+      Schema.isPattern(new RegExp("^(?:[a-z]{20}|[a-f0-9]{20})$", "u")).annotate({
+        expected: "a string matching the RegExp ^(?:[a-z]{20}|[a-f0-9]{20})$",
       }),
     ),
 });
@@ -4239,8 +4239,8 @@ export const V1GetNetworkRestrictionsInput = Schema.Struct({
       Schema.isMaxCodePoints(20).annotate({ expected: "a string with at most 20 code points" }),
     )
     .check(
-      Schema.isPattern(new RegExp("^[a-z]+$", "u")).annotate({
-        expected: "a string matching the RegExp ^[a-z]+$",
+      Schema.isPattern(new RegExp("^(?:[a-z]{20}|[a-f0-9]{20})$", "u")).annotate({
+        expected: "a string matching the RegExp ^(?:[a-z]{20}|[a-f0-9]{20})$",
       }),
     ),
 });
@@ -4434,8 +4434,8 @@ export const V1GetPerformanceAdvisorsInput = Schema.Struct({
       Schema.isMaxCodePoints(20).annotate({ expected: "a string with at most 20 code points" }),
     )
     .check(
-      Schema.isPattern(new RegExp("^[a-z]+$", "u")).annotate({
-        expected: "a string matching the RegExp ^[a-z]+$",
+      Schema.isPattern(new RegExp("^(?:[a-z]{20}|[a-f0-9]{20})$", "u")).annotate({
+        expected: "a string matching the RegExp ^(?:[a-z]{20}|[a-f0-9]{20})$",
       }),
     ),
 });
@@ -4548,8 +4548,8 @@ export const V1GetPgsodiumConfigInput = Schema.Struct({
       Schema.isMaxCodePoints(20).annotate({ expected: "a string with at most 20 code points" }),
     )
     .check(
-      Schema.isPattern(new RegExp("^[a-z]+$", "u")).annotate({
-        expected: "a string matching the RegExp ^[a-z]+$",
+      Schema.isPattern(new RegExp("^(?:[a-z]{20}|[a-f0-9]{20})$", "u")).annotate({
+        expected: "a string matching the RegExp ^(?:[a-z]{20}|[a-f0-9]{20})$",
       }),
     ),
 });
@@ -4566,8 +4566,8 @@ export const V1GetPoolerConfigInput = Schema.Struct({
       Schema.isMaxCodePoints(20).annotate({ expected: "a string with at most 20 code points" }),
     )
     .check(
-      Schema.isPattern(new RegExp("^[a-z]+$", "u")).annotate({
-        expected: "a string matching the RegExp ^[a-z]+$",
+      Schema.isPattern(new RegExp("^(?:[a-z]{20}|[a-f0-9]{20})$", "u")).annotate({
+        expected: "a string matching the RegExp ^(?:[a-z]{20}|[a-f0-9]{20})$",
       }),
     ),
 });
@@ -4580,8 +4580,8 @@ export const V1GetPostgresConfigInput = Schema.Struct({
       Schema.isMaxCodePoints(20).annotate({ expected: "a string with at most 20 code points" }),
     )
     .check(
-      Schema.isPattern(new RegExp("^[a-z]+$", "u")).annotate({
-        expected: "a string matching the RegExp ^[a-z]+$",
+      Schema.isPattern(new RegExp("^(?:[a-z]{20}|[a-f0-9]{20})$", "u")).annotate({
+        expected: "a string matching the RegExp ^(?:[a-z]{20}|[a-f0-9]{20})$",
       }),
     ),
 });
@@ -4825,8 +4825,8 @@ export const V1GetPostgresUpgradeEligibilityInput = Schema.Struct({
       Schema.isMaxCodePoints(20).annotate({ expected: "a string with at most 20 code points" }),
     )
     .check(
-      Schema.isPattern(new RegExp("^[a-z]+$", "u")).annotate({
-        expected: "a string matching the RegExp ^[a-z]+$",
+      Schema.isPattern(new RegExp("^(?:[a-z]{20}|[a-f0-9]{20})$", "u")).annotate({
+        expected: "a string matching the RegExp ^(?:[a-z]{20}|[a-f0-9]{20})$",
       }),
     ),
 });
@@ -4936,8 +4936,8 @@ export const V1GetPostgresUpgradeStatusInput = Schema.Struct({
       Schema.isMaxCodePoints(20).annotate({ expected: "a string with at most 20 code points" }),
     )
     .check(
-      Schema.isPattern(new RegExp("^[a-z]+$", "u")).annotate({
-        expected: "a string matching the RegExp ^[a-z]+$",
+      Schema.isPattern(new RegExp("^(?:[a-z]{20}|[a-f0-9]{20})$", "u")).annotate({
+        expected: "a string matching the RegExp ^(?:[a-z]{20}|[a-f0-9]{20})$",
       }),
     ),
   tracking_id: Schema.optionalKey(Schema.String),
@@ -4995,8 +4995,8 @@ export const V1GetPostgrestServiceConfigInput = Schema.Struct({
       Schema.isMaxCodePoints(20).annotate({ expected: "a string with at most 20 code points" }),
     )
     .check(
-      Schema.isPattern(new RegExp("^[a-z]+$", "u")).annotate({
-        expected: "a string matching the RegExp ^[a-z]+$",
+      Schema.isPattern(new RegExp("^(?:[a-z]{20}|[a-f0-9]{20})$", "u")).annotate({
+        expected: "a string matching the RegExp ^(?:[a-z]{20}|[a-f0-9]{20})$",
       }),
     ),
 });
@@ -5096,8 +5096,8 @@ export const V1GetProjectInput = Schema.Struct({
       Schema.isMaxCodePoints(20).annotate({ expected: "a string with at most 20 code points" }),
     )
     .check(
-      Schema.isPattern(new RegExp("^[a-z]+$", "u")).annotate({
-        expected: "a string matching the RegExp ^[a-z]+$",
+      Schema.isPattern(new RegExp("^(?:[a-z]{20}|[a-f0-9]{20})$", "u")).annotate({
+        expected: "a string matching the RegExp ^(?:[a-z]{20}|[a-f0-9]{20})$",
       }),
     ),
 });
@@ -5163,8 +5163,8 @@ export const V1GetProjectApiKeyInput = Schema.Struct({
       Schema.isMaxCodePoints(20).annotate({ expected: "a string with at most 20 code points" }),
     )
     .check(
-      Schema.isPattern(new RegExp("^[a-z]+$", "u")).annotate({
-        expected: "a string matching the RegExp ^[a-z]+$",
+      Schema.isPattern(new RegExp("^(?:[a-z]{20}|[a-f0-9]{20})$", "u")).annotate({
+        expected: "a string matching the RegExp ^(?:[a-z]{20}|[a-f0-9]{20})$",
       }),
     ),
   id: Schema.String.annotate({ format: "uuid" }).check(
@@ -5214,8 +5214,8 @@ export const V1GetProjectApiKeysInput = Schema.Struct({
       Schema.isMaxCodePoints(20).annotate({ expected: "a string with at most 20 code points" }),
     )
     .check(
-      Schema.isPattern(new RegExp("^[a-z]+$", "u")).annotate({
-        expected: "a string matching the RegExp ^[a-z]+$",
+      Schema.isPattern(new RegExp("^(?:[a-z]{20}|[a-f0-9]{20})$", "u")).annotate({
+        expected: "a string matching the RegExp ^(?:[a-z]{20}|[a-f0-9]{20})$",
       }),
     ),
   reveal: Schema.optionalKey(Schema.Union([Schema.String, Schema.Boolean])),
@@ -5229,8 +5229,8 @@ export const V1GetProjectClaimTokenInput = Schema.Struct({
       Schema.isMaxCodePoints(20).annotate({ expected: "a string with at most 20 code points" }),
     )
     .check(
-      Schema.isPattern(new RegExp("^[a-z]+$", "u")).annotate({
-        expected: "a string matching the RegExp ^[a-z]+$",
+      Schema.isPattern(new RegExp("^(?:[a-z]{20}|[a-f0-9]{20})$", "u")).annotate({
+        expected: "a string matching the RegExp ^(?:[a-z]{20}|[a-f0-9]{20})$",
       }),
     ),
 });
@@ -5258,8 +5258,8 @@ export const V1GetProjectDiskAutoscaleConfigInput = Schema.Struct({
       Schema.isMaxCodePoints(20).annotate({ expected: "a string with at most 20 code points" }),
     )
     .check(
-      Schema.isPattern(new RegExp("^[a-z]+$", "u")).annotate({
-        expected: "a string matching the RegExp ^[a-z]+$",
+      Schema.isPattern(new RegExp("^(?:[a-z]{20}|[a-f0-9]{20})$", "u")).annotate({
+        expected: "a string matching the RegExp ^(?:[a-z]{20}|[a-f0-9]{20})$",
       }),
     ),
 });
@@ -5306,8 +5306,8 @@ export const V1GetProjectFunctionCombinedStatsInput = Schema.Struct({
       Schema.isMaxCodePoints(20).annotate({ expected: "a string with at most 20 code points" }),
     )
     .check(
-      Schema.isPattern(new RegExp("^[a-z]+$", "u")).annotate({
-        expected: "a string matching the RegExp ^[a-z]+$",
+      Schema.isPattern(new RegExp("^(?:[a-z]{20}|[a-f0-9]{20})$", "u")).annotate({
+        expected: "a string matching the RegExp ^(?:[a-z]{20}|[a-f0-9]{20})$",
       }),
     ),
   interval: Schema.Literals(["15min", "1hr", "3hr", "1day"]),
@@ -5343,8 +5343,8 @@ export const V1GetProjectLegacyApiKeysInput = Schema.Struct({
       Schema.isMaxCodePoints(20).annotate({ expected: "a string with at most 20 code points" }),
     )
     .check(
-      Schema.isPattern(new RegExp("^[a-z]+$", "u")).annotate({
-        expected: "a string matching the RegExp ^[a-z]+$",
+      Schema.isPattern(new RegExp("^(?:[a-z]{20}|[a-f0-9]{20})$", "u")).annotate({
+        expected: "a string matching the RegExp ^(?:[a-z]{20}|[a-f0-9]{20})$",
       }),
     ),
 });
@@ -5357,8 +5357,8 @@ export const V1GetProjectLogsInput = Schema.Struct({
       Schema.isMaxCodePoints(20).annotate({ expected: "a string with at most 20 code points" }),
     )
     .check(
-      Schema.isPattern(new RegExp("^[a-z]+$", "u")).annotate({
-        expected: "a string matching the RegExp ^[a-z]+$",
+      Schema.isPattern(new RegExp("^(?:[a-z]{20}|[a-f0-9]{20})$", "u")).annotate({
+        expected: "a string matching the RegExp ^(?:[a-z]{20}|[a-f0-9]{20})$",
       }),
     ),
   sql: Schema.optionalKey(Schema.String),
@@ -5396,8 +5396,8 @@ export const V1GetProjectLogsAllInput = Schema.Struct({
       Schema.isMaxCodePoints(20).annotate({ expected: "a string with at most 20 code points" }),
     )
     .check(
-      Schema.isPattern(new RegExp("^[a-z]+$", "u")).annotate({
-        expected: "a string matching the RegExp ^[a-z]+$",
+      Schema.isPattern(new RegExp("^(?:[a-z]{20}|[a-f0-9]{20})$", "u")).annotate({
+        expected: "a string matching the RegExp ^(?:[a-z]{20}|[a-f0-9]{20})$",
       }),
     ),
 });
@@ -5409,8 +5409,8 @@ export const V1GetProjectPgbouncerConfigInput = Schema.Struct({
       Schema.isMaxCodePoints(20).annotate({ expected: "a string with at most 20 code points" }),
     )
     .check(
-      Schema.isPattern(new RegExp("^[a-z]+$", "u")).annotate({
-        expected: "a string matching the RegExp ^[a-z]+$",
+      Schema.isPattern(new RegExp("^(?:[a-z]{20}|[a-f0-9]{20})$", "u")).annotate({
+        expected: "a string matching the RegExp ^(?:[a-z]{20}|[a-f0-9]{20})$",
       }),
     ),
 });
@@ -5518,8 +5518,8 @@ export const V1GetProjectSigningKeyInput = Schema.Struct({
       Schema.isMaxCodePoints(20).annotate({ expected: "a string with at most 20 code points" }),
     )
     .check(
-      Schema.isPattern(new RegExp("^[a-z]+$", "u")).annotate({
-        expected: "a string matching the RegExp ^[a-z]+$",
+      Schema.isPattern(new RegExp("^(?:[a-z]{20}|[a-f0-9]{20})$", "u")).annotate({
+        expected: "a string matching the RegExp ^(?:[a-z]{20}|[a-f0-9]{20})$",
       }),
     ),
 });
@@ -5552,8 +5552,8 @@ export const V1GetProjectSigningKeysInput = Schema.Struct({
       Schema.isMaxCodePoints(20).annotate({ expected: "a string with at most 20 code points" }),
     )
     .check(
-      Schema.isPattern(new RegExp("^[a-z]+$", "u")).annotate({
-        expected: "a string matching the RegExp ^[a-z]+$",
+      Schema.isPattern(new RegExp("^(?:[a-z]{20}|[a-f0-9]{20})$", "u")).annotate({
+        expected: "a string matching the RegExp ^(?:[a-z]{20}|[a-f0-9]{20})$",
       }),
     ),
 });
@@ -5590,8 +5590,8 @@ export const V1GetProjectTpaIntegrationInput = Schema.Struct({
       Schema.isMaxCodePoints(20).annotate({ expected: "a string with at most 20 code points" }),
     )
     .check(
-      Schema.isPattern(new RegExp("^[a-z]+$", "u")).annotate({
-        expected: "a string matching the RegExp ^[a-z]+$",
+      Schema.isPattern(new RegExp("^(?:[a-z]{20}|[a-f0-9]{20})$", "u")).annotate({
+        expected: "a string matching the RegExp ^(?:[a-z]{20}|[a-f0-9]{20})$",
       }),
     ),
   tpa_id: Schema.String.annotate({ format: "uuid" }).check(
@@ -5635,8 +5635,8 @@ export const V1GetProjectUsageApiCountInput = Schema.Struct({
       Schema.isMaxCodePoints(20).annotate({ expected: "a string with at most 20 code points" }),
     )
     .check(
-      Schema.isPattern(new RegExp("^[a-z]+$", "u")).annotate({
-        expected: "a string matching the RegExp ^[a-z]+$",
+      Schema.isPattern(new RegExp("^(?:[a-z]{20}|[a-f0-9]{20})$", "u")).annotate({
+        expected: "a string matching the RegExp ^(?:[a-z]{20}|[a-f0-9]{20})$",
       }),
     ),
   interval: Schema.optionalKey(
@@ -5701,8 +5701,8 @@ export const V1GetProjectUsageRequestCountInput = Schema.Struct({
       Schema.isMaxCodePoints(20).annotate({ expected: "a string with at most 20 code points" }),
     )
     .check(
-      Schema.isPattern(new RegExp("^[a-z]+$", "u")).annotate({
-        expected: "a string matching the RegExp ^[a-z]+$",
+      Schema.isPattern(new RegExp("^(?:[a-z]{20}|[a-f0-9]{20})$", "u")).annotate({
+        expected: "a string matching the RegExp ^(?:[a-z]{20}|[a-f0-9]{20})$",
       }),
     ),
 });
@@ -5742,8 +5742,8 @@ export const V1GetReadonlyModeStatusInput = Schema.Struct({
       Schema.isMaxCodePoints(20).annotate({ expected: "a string with at most 20 code points" }),
     )
     .check(
-      Schema.isPattern(new RegExp("^[a-z]+$", "u")).annotate({
-        expected: "a string matching the RegExp ^[a-z]+$",
+      Schema.isPattern(new RegExp("^(?:[a-z]{20}|[a-f0-9]{20})$", "u")).annotate({
+        expected: "a string matching the RegExp ^(?:[a-z]{20}|[a-f0-9]{20})$",
       }),
     ),
 });
@@ -5760,8 +5760,8 @@ export const V1GetRealtimeConfigInput = Schema.Struct({
       Schema.isMaxCodePoints(20).annotate({ expected: "a string with at most 20 code points" }),
     )
     .check(
-      Schema.isPattern(new RegExp("^[a-z]+$", "u")).annotate({
-        expected: "a string matching the RegExp ^[a-z]+$",
+      Schema.isPattern(new RegExp("^(?:[a-z]{20}|[a-f0-9]{20})$", "u")).annotate({
+        expected: "a string matching the RegExp ^(?:[a-z]{20}|[a-f0-9]{20})$",
       }),
     ),
 });
@@ -5933,8 +5933,8 @@ export const V1GetRestorePointInput = Schema.Struct({
       Schema.isMaxCodePoints(20).annotate({ expected: "a string with at most 20 code points" }),
     )
     .check(
-      Schema.isPattern(new RegExp("^[a-z]+$", "u")).annotate({
-        expected: "a string matching the RegExp ^[a-z]+$",
+      Schema.isPattern(new RegExp("^(?:[a-z]{20}|[a-f0-9]{20})$", "u")).annotate({
+        expected: "a string matching the RegExp ^(?:[a-z]{20}|[a-f0-9]{20})$",
       }),
     ),
   name: Schema.optionalKey(
@@ -5959,8 +5959,8 @@ export const V1GetSecurityAdvisorsInput = Schema.Struct({
       Schema.isMaxCodePoints(20).annotate({ expected: "a string with at most 20 code points" }),
     )
     .check(
-      Schema.isPattern(new RegExp("^[a-z]+$", "u")).annotate({
-        expected: "a string matching the RegExp ^[a-z]+$",
+      Schema.isPattern(new RegExp("^(?:[a-z]{20}|[a-f0-9]{20})$", "u")).annotate({
+        expected: "a string matching the RegExp ^(?:[a-z]{20}|[a-f0-9]{20})$",
       }),
     ),
   lint_type: Schema.optionalKey(Schema.Literal("sql")),
@@ -6074,8 +6074,8 @@ export const V1GetServicesHealthInput = Schema.Struct({
       Schema.isMaxCodePoints(20).annotate({ expected: "a string with at most 20 code points" }),
     )
     .check(
-      Schema.isPattern(new RegExp("^[a-z]+$", "u")).annotate({
-        expected: "a string matching the RegExp ^[a-z]+$",
+      Schema.isPattern(new RegExp("^(?:[a-z]{20}|[a-f0-9]{20})$", "u")).annotate({
+        expected: "a string matching the RegExp ^(?:[a-z]{20}|[a-f0-9]{20})$",
       }),
     ),
   services: Schema.Union([
@@ -6119,8 +6119,8 @@ export const V1GetSslEnforcementConfigInput = Schema.Struct({
       Schema.isMaxCodePoints(20).annotate({ expected: "a string with at most 20 code points" }),
     )
     .check(
-      Schema.isPattern(new RegExp("^[a-z]+$", "u")).annotate({
-        expected: "a string matching the RegExp ^[a-z]+$",
+      Schema.isPattern(new RegExp("^(?:[a-z]{20}|[a-f0-9]{20})$", "u")).annotate({
+        expected: "a string matching the RegExp ^(?:[a-z]{20}|[a-f0-9]{20})$",
       }),
     ),
 });
@@ -6136,8 +6136,8 @@ export const V1GetStorageConfigInput = Schema.Struct({
       Schema.isMaxCodePoints(20).annotate({ expected: "a string with at most 20 code points" }),
     )
     .check(
-      Schema.isPattern(new RegExp("^[a-z]+$", "u")).annotate({
-        expected: "a string matching the RegExp ^[a-z]+$",
+      Schema.isPattern(new RegExp("^(?:[a-z]{20}|[a-f0-9]{20})$", "u")).annotate({
+        expected: "a string matching the RegExp ^(?:[a-z]{20}|[a-f0-9]{20})$",
       }),
     ),
 });
@@ -6238,8 +6238,8 @@ export const V1GetVanitySubdomainConfigInput = Schema.Struct({
       Schema.isMaxCodePoints(20).annotate({ expected: "a string with at most 20 code points" }),
     )
     .check(
-      Schema.isPattern(new RegExp("^[a-z]+$", "u")).annotate({
-        expected: "a string matching the RegExp ^[a-z]+$",
+      Schema.isPattern(new RegExp("^(?:[a-z]{20}|[a-f0-9]{20})$", "u")).annotate({
+        expected: "a string matching the RegExp ^(?:[a-z]{20}|[a-f0-9]{20})$",
       }),
     ),
 });
@@ -6259,8 +6259,8 @@ export const V1InviteExternalJitAccessInput = Schema.Struct({
       Schema.isMaxCodePoints(20).annotate({ expected: "a string with at most 20 code points" }),
     )
     .check(
-      Schema.isPattern(new RegExp("^[a-z]+$", "u")).annotate({
-        expected: "a string matching the RegExp ^[a-z]+$",
+      Schema.isPattern(new RegExp("^(?:[a-z]{20}|[a-f0-9]{20})$", "u")).annotate({
+        expected: "a string matching the RegExp ^(?:[a-z]{20}|[a-f0-9]{20})$",
       }),
     ),
   email: Schema.String.annotate({ format: "email" })
@@ -6405,8 +6405,8 @@ export const V1ListActionRunsInput = Schema.Struct({
       Schema.isMaxCodePoints(20).annotate({ expected: "a string with at most 20 code points" }),
     )
     .check(
-      Schema.isPattern(new RegExp("^[a-z]+$", "u")).annotate({
-        expected: "a string matching the RegExp ^[a-z]+$",
+      Schema.isPattern(new RegExp("^(?:[a-z]{20}|[a-f0-9]{20})$", "u")).annotate({
+        expected: "a string matching the RegExp ^(?:[a-z]{20}|[a-f0-9]{20})$",
       }),
     ),
   offset: Schema.optionalKey(
@@ -6466,8 +6466,8 @@ export const V1ListAllBackupsInput = Schema.Struct({
       Schema.isMaxCodePoints(20).annotate({ expected: "a string with at most 20 code points" }),
     )
     .check(
-      Schema.isPattern(new RegExp("^[a-z]+$", "u")).annotate({
-        expected: "a string matching the RegExp ^[a-z]+$",
+      Schema.isPattern(new RegExp("^(?:[a-z]{20}|[a-f0-9]{20})$", "u")).annotate({
+        expected: "a string matching the RegExp ^(?:[a-z]{20}|[a-f0-9]{20})$",
       }),
     ),
 });
@@ -6533,8 +6533,8 @@ export const V1ListAllBranchesInput = Schema.Struct({
       Schema.isMaxCodePoints(20).annotate({ expected: "a string with at most 20 code points" }),
     )
     .check(
-      Schema.isPattern(new RegExp("^[a-z]+$", "u")).annotate({
-        expected: "a string matching the RegExp ^[a-z]+$",
+      Schema.isPattern(new RegExp("^(?:[a-z]{20}|[a-f0-9]{20})$", "u")).annotate({
+        expected: "a string matching the RegExp ^(?:[a-z]{20}|[a-f0-9]{20})$",
       }),
     ),
 });
@@ -6547,8 +6547,8 @@ export const V1ListAllBucketsInput = Schema.Struct({
       Schema.isMaxCodePoints(20).annotate({ expected: "a string with at most 20 code points" }),
     )
     .check(
-      Schema.isPattern(new RegExp("^[a-z]+$", "u")).annotate({
-        expected: "a string matching the RegExp ^[a-z]+$",
+      Schema.isPattern(new RegExp("^(?:[a-z]{20}|[a-f0-9]{20})$", "u")).annotate({
+        expected: "a string matching the RegExp ^(?:[a-z]{20}|[a-f0-9]{20})$",
       }),
     ),
 });
@@ -6561,8 +6561,8 @@ export const V1ListAllFunctionsInput = Schema.Struct({
       Schema.isMaxCodePoints(20).annotate({ expected: "a string with at most 20 code points" }),
     )
     .check(
-      Schema.isPattern(new RegExp("^[a-z]+$", "u")).annotate({
-        expected: "a string matching the RegExp ^[a-z]+$",
+      Schema.isPattern(new RegExp("^(?:[a-z]{20}|[a-f0-9]{20})$", "u")).annotate({
+        expected: "a string matching the RegExp ^(?:[a-z]{20}|[a-f0-9]{20})$",
       }),
     ),
 });
@@ -6575,8 +6575,8 @@ export const V1ListAllNetworkBansInput = Schema.Struct({
       Schema.isMaxCodePoints(20).annotate({ expected: "a string with at most 20 code points" }),
     )
     .check(
-      Schema.isPattern(new RegExp("^[a-z]+$", "u")).annotate({
-        expected: "a string matching the RegExp ^[a-z]+$",
+      Schema.isPattern(new RegExp("^(?:[a-z]{20}|[a-f0-9]{20})$", "u")).annotate({
+        expected: "a string matching the RegExp ^(?:[a-z]{20}|[a-f0-9]{20})$",
       }),
     ),
 });
@@ -6591,8 +6591,8 @@ export const V1ListAllNetworkBansEnrichedInput = Schema.Struct({
       Schema.isMaxCodePoints(20).annotate({ expected: "a string with at most 20 code points" }),
     )
     .check(
-      Schema.isPattern(new RegExp("^[a-z]+$", "u")).annotate({
-        expected: "a string matching the RegExp ^[a-z]+$",
+      Schema.isPattern(new RegExp("^(?:[a-z]{20}|[a-f0-9]{20})$", "u")).annotate({
+        expected: "a string matching the RegExp ^(?:[a-z]{20}|[a-f0-9]{20})$",
       }),
     ),
 });
@@ -6617,8 +6617,8 @@ export const V1ListAllSecretsInput = Schema.Struct({
       Schema.isMaxCodePoints(20).annotate({ expected: "a string with at most 20 code points" }),
     )
     .check(
-      Schema.isPattern(new RegExp("^[a-z]+$", "u")).annotate({
-        expected: "a string matching the RegExp ^[a-z]+$",
+      Schema.isPattern(new RegExp("^(?:[a-z]{20}|[a-f0-9]{20})$", "u")).annotate({
+        expected: "a string matching the RegExp ^(?:[a-z]{20}|[a-f0-9]{20})$",
       }),
     ),
 });
@@ -6683,8 +6683,8 @@ export const V1ListAllSsoProviderInput = Schema.Struct({
       Schema.isMaxCodePoints(20).annotate({ expected: "a string with at most 20 code points" }),
     )
     .check(
-      Schema.isPattern(new RegExp("^[a-z]+$", "u")).annotate({
-        expected: "a string matching the RegExp ^[a-z]+$",
+      Schema.isPattern(new RegExp("^(?:[a-z]{20}|[a-f0-9]{20})$", "u")).annotate({
+        expected: "a string matching the RegExp ^(?:[a-z]{20}|[a-f0-9]{20})$",
       }),
     ),
 });
@@ -6748,8 +6748,8 @@ export const V1ListAvailableRestoreVersionsInput = Schema.Struct({
       Schema.isMaxCodePoints(20).annotate({ expected: "a string with at most 20 code points" }),
     )
     .check(
-      Schema.isPattern(new RegExp("^[a-z]+$", "u")).annotate({
-        expected: "a string matching the RegExp ^[a-z]+$",
+      Schema.isPattern(new RegExp("^(?:[a-z]{20}|[a-f0-9]{20})$", "u")).annotate({
+        expected: "a string matching the RegExp ^(?:[a-z]{20}|[a-f0-9]{20})$",
       }),
     ),
 });
@@ -6776,8 +6776,8 @@ export const V1ListJitAccessInput = Schema.Struct({
       Schema.isMaxCodePoints(20).annotate({ expected: "a string with at most 20 code points" }),
     )
     .check(
-      Schema.isPattern(new RegExp("^[a-z]+$", "u")).annotate({
-        expected: "a string matching the RegExp ^[a-z]+$",
+      Schema.isPattern(new RegExp("^(?:[a-z]{20}|[a-f0-9]{20})$", "u")).annotate({
+        expected: "a string matching the RegExp ^(?:[a-z]{20}|[a-f0-9]{20})$",
       }),
     ),
 });
@@ -6921,8 +6921,8 @@ export const V1ListMigrationHistoryInput = Schema.Struct({
       Schema.isMaxCodePoints(20).annotate({ expected: "a string with at most 20 code points" }),
     )
     .check(
-      Schema.isPattern(new RegExp("^[a-z]+$", "u")).annotate({
-        expected: "a string matching the RegExp ^[a-z]+$",
+      Schema.isPattern(new RegExp("^(?:[a-z]{20}|[a-f0-9]{20})$", "u")).annotate({
+        expected: "a string matching the RegExp ^(?:[a-z]{20}|[a-f0-9]{20})$",
       }),
     ),
 });
@@ -6945,8 +6945,8 @@ export const V1ListProjectAddonsInput = Schema.Struct({
       Schema.isMaxCodePoints(20).annotate({ expected: "a string with at most 20 code points" }),
     )
     .check(
-      Schema.isPattern(new RegExp("^[a-z]+$", "u")).annotate({
-        expected: "a string matching the RegExp ^[a-z]+$",
+      Schema.isPattern(new RegExp("^(?:[a-z]{20}|[a-f0-9]{20})$", "u")).annotate({
+        expected: "a string matching the RegExp ^(?:[a-z]{20}|[a-f0-9]{20})$",
       }),
     ),
 });
@@ -7083,8 +7083,8 @@ export const V1ListProjectTpaIntegrationsInput = Schema.Struct({
       Schema.isMaxCodePoints(20).annotate({ expected: "a string with at most 20 code points" }),
     )
     .check(
-      Schema.isPattern(new RegExp("^[a-z]+$", "u")).annotate({
-        expected: "a string matching the RegExp ^[a-z]+$",
+      Schema.isPattern(new RegExp("^(?:[a-z]{20}|[a-f0-9]{20})$", "u")).annotate({
+        expected: "a string matching the RegExp ^(?:[a-z]{20}|[a-f0-9]{20})$",
       }),
     ),
 });
@@ -7129,8 +7129,8 @@ export const V1ModifyDatabaseDiskInput = Schema.Struct({
       Schema.isMaxCodePoints(20).annotate({ expected: "a string with at most 20 code points" }),
     )
     .check(
-      Schema.isPattern(new RegExp("^[a-z]+$", "u")).annotate({
-        expected: "a string matching the RegExp ^[a-z]+$",
+      Schema.isPattern(new RegExp("^(?:[a-z]{20}|[a-f0-9]{20})$", "u")).annotate({
+        expected: "a string matching the RegExp ^(?:[a-z]{20}|[a-f0-9]{20})$",
       }),
     ),
   attributes: Schema.Union(
@@ -7220,8 +7220,8 @@ export const V1PatchAMigrationInput = Schema.Struct({
       Schema.isMaxCodePoints(20).annotate({ expected: "a string with at most 20 code points" }),
     )
     .check(
-      Schema.isPattern(new RegExp("^[a-z]+$", "u")).annotate({
-        expected: "a string matching the RegExp ^[a-z]+$",
+      Schema.isPattern(new RegExp("^(?:[a-z]{20}|[a-f0-9]{20})$", "u")).annotate({
+        expected: "a string matching the RegExp ^(?:[a-z]{20}|[a-f0-9]{20})$",
       }),
     ),
   version: Schema.String.check(
@@ -7240,8 +7240,8 @@ export const V1PatchNetworkRestrictionsInput = Schema.Struct({
       Schema.isMaxCodePoints(20).annotate({ expected: "a string with at most 20 code points" }),
     )
     .check(
-      Schema.isPattern(new RegExp("^[a-z]+$", "u")).annotate({
-        expected: "a string matching the RegExp ^[a-z]+$",
+      Schema.isPattern(new RegExp("^(?:[a-z]{20}|[a-f0-9]{20})$", "u")).annotate({
+        expected: "a string matching the RegExp ^(?:[a-z]{20}|[a-f0-9]{20})$",
       }),
     ),
   add: Schema.optionalKey(
@@ -7299,8 +7299,8 @@ export const V1PatchPostgresConfigInput = Schema.Struct({
       Schema.isMaxCodePoints(20).annotate({ expected: "a string with at most 20 code points" }),
     )
     .check(
-      Schema.isPattern(new RegExp("^[a-z]+$", "u")).annotate({
-        expected: "a string matching the RegExp ^[a-z]+$",
+      Schema.isPattern(new RegExp("^(?:[a-z]{20}|[a-f0-9]{20})$", "u")).annotate({
+        expected: "a string matching the RegExp ^(?:[a-z]{20}|[a-f0-9]{20})$",
       }),
     ),
   effective_cache_size: Schema.optionalKey(Schema.String),
@@ -7773,8 +7773,8 @@ export const V1PauseAProjectInput = Schema.Struct({
       Schema.isMaxCodePoints(20).annotate({ expected: "a string with at most 20 code points" }),
     )
     .check(
-      Schema.isPattern(new RegExp("^[a-z]+$", "u")).annotate({
-        expected: "a string matching the RegExp ^[a-z]+$",
+      Schema.isPattern(new RegExp("^(?:[a-z]{20}|[a-f0-9]{20})$", "u")).annotate({
+        expected: "a string matching the RegExp ^(?:[a-z]{20}|[a-f0-9]{20})$",
       }),
     ),
 });
@@ -7786,8 +7786,8 @@ export const V1PostProjectLogsInput = Schema.Struct({
       Schema.isMaxCodePoints(20).annotate({ expected: "a string with at most 20 code points" }),
     )
     .check(
-      Schema.isPattern(new RegExp("^[a-z]+$", "u")).annotate({
-        expected: "a string matching the RegExp ^[a-z]+$",
+      Schema.isPattern(new RegExp("^(?:[a-z]{20}|[a-f0-9]{20})$", "u")).annotate({
+        expected: "a string matching the RegExp ^(?:[a-z]{20}|[a-f0-9]{20})$",
       }),
     ),
   sql: Schema.optionalKey(
@@ -7867,8 +7867,8 @@ export const V1ReadOnlyQueryInput = Schema.Struct({
       Schema.isMaxCodePoints(20).annotate({ expected: "a string with at most 20 code points" }),
     )
     .check(
-      Schema.isPattern(new RegExp("^[a-z]+$", "u")).annotate({
-        expected: "a string matching the RegExp ^[a-z]+$",
+      Schema.isPattern(new RegExp("^(?:[a-z]{20}|[a-f0-9]{20})$", "u")).annotate({
+        expected: "a string matching the RegExp ^(?:[a-z]{20}|[a-f0-9]{20})$",
       }),
     ),
   query: Schema.String.check(
@@ -7890,8 +7890,8 @@ export const V1RemoveAReadReplicaInput = Schema.Struct({
       Schema.isMaxCodePoints(20).annotate({ expected: "a string with at most 20 code points" }),
     )
     .check(
-      Schema.isPattern(new RegExp("^[a-z]+$", "u")).annotate({
-        expected: "a string matching the RegExp ^[a-z]+$",
+      Schema.isPattern(new RegExp("^(?:[a-z]{20}|[a-f0-9]{20})$", "u")).annotate({
+        expected: "a string matching the RegExp ^(?:[a-z]{20}|[a-f0-9]{20})$",
       }),
     ),
   database_identifier: Schema.String,
@@ -7904,8 +7904,8 @@ export const V1RemoveProjectAddonInput = Schema.Struct({
       Schema.isMaxCodePoints(20).annotate({ expected: "a string with at most 20 code points" }),
     )
     .check(
-      Schema.isPattern(new RegExp("^[a-z]+$", "u")).annotate({
-        expected: "a string matching the RegExp ^[a-z]+$",
+      Schema.isPattern(new RegExp("^(?:[a-z]{20}|[a-f0-9]{20})$", "u")).annotate({
+        expected: "a string matching the RegExp ^(?:[a-z]{20}|[a-f0-9]{20})$",
       }),
     ),
   addon_variant: Schema.Union([
@@ -7953,8 +7953,8 @@ export const V1RemoveProjectSigningKeyInput = Schema.Struct({
       Schema.isMaxCodePoints(20).annotate({ expected: "a string with at most 20 code points" }),
     )
     .check(
-      Schema.isPattern(new RegExp("^[a-z]+$", "u")).annotate({
-        expected: "a string matching the RegExp ^[a-z]+$",
+      Schema.isPattern(new RegExp("^(?:[a-z]{20}|[a-f0-9]{20})$", "u")).annotate({
+        expected: "a string matching the RegExp ^(?:[a-z]{20}|[a-f0-9]{20})$",
       }),
     ),
 });
@@ -8019,8 +8019,8 @@ export const V1RestartAProjectInput = Schema.Struct({
       Schema.isMaxCodePoints(20).annotate({ expected: "a string with at most 20 code points" }),
     )
     .check(
-      Schema.isPattern(new RegExp("^[a-z]+$", "u")).annotate({
-        expected: "a string matching the RegExp ^[a-z]+$",
+      Schema.isPattern(new RegExp("^(?:[a-z]{20}|[a-f0-9]{20})$", "u")).annotate({
+        expected: "a string matching the RegExp ^(?:[a-z]{20}|[a-f0-9]{20})$",
       }),
     ),
 });
@@ -8062,8 +8062,8 @@ export const V1RestoreAProjectInput = Schema.Struct({
       Schema.isMaxCodePoints(20).annotate({ expected: "a string with at most 20 code points" }),
     )
     .check(
-      Schema.isPattern(new RegExp("^[a-z]+$", "u")).annotate({
-        expected: "a string matching the RegExp ^[a-z]+$",
+      Schema.isPattern(new RegExp("^(?:[a-z]{20}|[a-f0-9]{20})$", "u")).annotate({
+        expected: "a string matching the RegExp ^(?:[a-z]{20}|[a-f0-9]{20})$",
       }),
     ),
 });
@@ -8075,8 +8075,8 @@ export const V1RestorePhysicalBackupInput = Schema.Struct({
       Schema.isMaxCodePoints(20).annotate({ expected: "a string with at most 20 code points" }),
     )
     .check(
-      Schema.isPattern(new RegExp("^[a-z]+$", "u")).annotate({
-        expected: "a string matching the RegExp ^[a-z]+$",
+      Schema.isPattern(new RegExp("^(?:[a-z]{20}|[a-f0-9]{20})$", "u")).annotate({
+        expected: "a string matching the RegExp ^(?:[a-z]{20}|[a-f0-9]{20})$",
       }),
     ),
   id: Schema.Number.check(Schema.isInt().annotate({ expected: "an integer" }))
@@ -8099,8 +8099,8 @@ export const V1RestorePitrBackupInput = Schema.Struct({
       Schema.isMaxCodePoints(20).annotate({ expected: "a string with at most 20 code points" }),
     )
     .check(
-      Schema.isPattern(new RegExp("^[a-z]+$", "u")).annotate({
-        expected: "a string matching the RegExp ^[a-z]+$",
+      Schema.isPattern(new RegExp("^(?:[a-z]{20}|[a-f0-9]{20})$", "u")).annotate({
+        expected: "a string matching the RegExp ^(?:[a-z]{20}|[a-f0-9]{20})$",
       }),
     ),
   recovery_time_target_unix: Schema.Number.annotate({ format: "int64" })
@@ -8122,8 +8122,8 @@ export const V1ReviewNetworkRestrictionsInput = Schema.Struct({
       Schema.isMaxCodePoints(20).annotate({ expected: "a string with at most 20 code points" }),
     )
     .check(
-      Schema.isPattern(new RegExp("^[a-z]+$", "u")).annotate({
-        expected: "a string matching the RegExp ^[a-z]+$",
+      Schema.isPattern(new RegExp("^(?:[a-z]{20}|[a-f0-9]{20})$", "u")).annotate({
+        expected: "a string matching the RegExp ^(?:[a-z]{20}|[a-f0-9]{20})$",
       }),
     ),
   action: Schema.Literals(["apply", "reject"]).annotate({
@@ -8197,8 +8197,8 @@ export const V1RollbackMigrationsInput = Schema.Struct({
       Schema.isMaxCodePoints(20).annotate({ expected: "a string with at most 20 code points" }),
     )
     .check(
-      Schema.isPattern(new RegExp("^[a-z]+$", "u")).annotate({
-        expected: "a string matching the RegExp ^[a-z]+$",
+      Schema.isPattern(new RegExp("^(?:[a-z]{20}|[a-f0-9]{20})$", "u")).annotate({
+        expected: "a string matching the RegExp ^(?:[a-z]{20}|[a-f0-9]{20})$",
       }),
     ),
   gte: Schema.String.check(
@@ -8215,8 +8215,8 @@ export const V1RunAQueryInput = Schema.Struct({
       Schema.isMaxCodePoints(20).annotate({ expected: "a string with at most 20 code points" }),
     )
     .check(
-      Schema.isPattern(new RegExp("^[a-z]+$", "u")).annotate({
-        expected: "a string matching the RegExp ^[a-z]+$",
+      Schema.isPattern(new RegExp("^(?:[a-z]{20}|[a-f0-9]{20})$", "u")).annotate({
+        expected: "a string matching the RegExp ^(?:[a-z]{20}|[a-f0-9]{20})$",
       }),
     ),
   query: Schema.String.check(
@@ -8239,8 +8239,8 @@ export const V1ScrapeProjectMetricsInput = Schema.Struct({
       Schema.isMaxCodePoints(20).annotate({ expected: "a string with at most 20 code points" }),
     )
     .check(
-      Schema.isPattern(new RegExp("^[a-z]+$", "u")).annotate({
-        expected: "a string matching the RegExp ^[a-z]+$",
+      Schema.isPattern(new RegExp("^(?:[a-z]{20}|[a-f0-9]{20})$", "u")).annotate({
+        expected: "a string matching the RegExp ^(?:[a-z]{20}|[a-f0-9]{20})$",
       }),
     ),
 });
@@ -8253,8 +8253,8 @@ export const V1SetupAReadReplicaInput = Schema.Struct({
       Schema.isMaxCodePoints(20).annotate({ expected: "a string with at most 20 code points" }),
     )
     .check(
-      Schema.isPattern(new RegExp("^[a-z]+$", "u")).annotate({
-        expected: "a string matching the RegExp ^[a-z]+$",
+      Schema.isPattern(new RegExp("^(?:[a-z]{20}|[a-f0-9]{20})$", "u")).annotate({
+        expected: "a string matching the RegExp ^(?:[a-z]{20}|[a-f0-9]{20})$",
       }),
     ),
   read_replica_region: Schema.Literals([
@@ -8286,8 +8286,8 @@ export const V1ShutdownRealtimeInput = Schema.Struct({
       Schema.isMaxCodePoints(20).annotate({ expected: "a string with at most 20 code points" }),
     )
     .check(
-      Schema.isPattern(new RegExp("^[a-z]+$", "u")).annotate({
-        expected: "a string matching the RegExp ^[a-z]+$",
+      Schema.isPattern(new RegExp("^(?:[a-z]{20}|[a-f0-9]{20})$", "u")).annotate({
+        expected: "a string matching the RegExp ^(?:[a-z]{20}|[a-f0-9]{20})$",
       }),
     ),
 });
@@ -8299,8 +8299,8 @@ export const V1UndoInput = Schema.Struct({
       Schema.isMaxCodePoints(20).annotate({ expected: "a string with at most 20 code points" }),
     )
     .check(
-      Schema.isPattern(new RegExp("^[a-z]+$", "u")).annotate({
-        expected: "a string matching the RegExp ^[a-z]+$",
+      Schema.isPattern(new RegExp("^(?:[a-z]{20}|[a-f0-9]{20})$", "u")).annotate({
+        expected: "a string matching the RegExp ^(?:[a-z]{20}|[a-f0-9]{20})$",
       }),
     ),
   name: Schema.String.check(
@@ -8449,8 +8449,8 @@ export const V1UpdateAFunctionInput = Schema.Struct({
       Schema.isMaxCodePoints(20).annotate({ expected: "a string with at most 20 code points" }),
     )
     .check(
-      Schema.isPattern(new RegExp("^[a-z]+$", "u")).annotate({
-        expected: "a string matching the RegExp ^[a-z]+$",
+      Schema.isPattern(new RegExp("^(?:[a-z]{20}|[a-f0-9]{20})$", "u")).annotate({
+        expected: "a string matching the RegExp ^(?:[a-z]{20}|[a-f0-9]{20})$",
       }),
     ),
   function_slug: Schema.String.check(
@@ -8527,8 +8527,8 @@ export const V1UpdateAProjectInput = Schema.Struct({
       Schema.isMaxCodePoints(20).annotate({ expected: "a string with at most 20 code points" }),
     )
     .check(
-      Schema.isPattern(new RegExp("^[a-z]+$", "u")).annotate({
-        expected: "a string matching the RegExp ^[a-z]+$",
+      Schema.isPattern(new RegExp("^(?:[a-z]{20}|[a-f0-9]{20})$", "u")).annotate({
+        expected: "a string matching the RegExp ^(?:[a-z]{20}|[a-f0-9]{20})$",
       }),
     ),
   name: Schema.String.check(
@@ -8560,8 +8560,8 @@ export const V1UpdateASsoProviderInput = Schema.Struct({
       Schema.isMaxCodePoints(20).annotate({ expected: "a string with at most 20 code points" }),
     )
     .check(
-      Schema.isPattern(new RegExp("^[a-z]+$", "u")).annotate({
-        expected: "a string matching the RegExp ^[a-z]+$",
+      Schema.isPattern(new RegExp("^(?:[a-z]{20}|[a-f0-9]{20})$", "u")).annotate({
+        expected: "a string matching the RegExp ^(?:[a-z]{20}|[a-f0-9]{20})$",
       }),
     ),
   provider_id: Schema.String.annotate({ format: "uuid" }).check(
@@ -8655,8 +8655,8 @@ export const V1UpdateActionRunStatusInput = Schema.Struct({
       Schema.isMaxCodePoints(20).annotate({ expected: "a string with at most 20 code points" }),
     )
     .check(
-      Schema.isPattern(new RegExp("^[a-z]+$", "u")).annotate({
-        expected: "a string matching the RegExp ^[a-z]+$",
+      Schema.isPattern(new RegExp("^(?:[a-z]{20}|[a-f0-9]{20})$", "u")).annotate({
+        expected: "a string matching the RegExp ^(?:[a-z]{20}|[a-f0-9]{20})$",
       }),
     ),
   run_id: Schema.String,
@@ -8735,8 +8735,8 @@ export const V1UpdateAuthServiceConfigInput = Schema.Struct({
       Schema.isMaxCodePoints(20).annotate({ expected: "a string with at most 20 code points" }),
     )
     .check(
-      Schema.isPattern(new RegExp("^[a-z]+$", "u")).annotate({
-        expected: "a string matching the RegExp ^[a-z]+$",
+      Schema.isPattern(new RegExp("^(?:[a-z]{20}|[a-f0-9]{20})$", "u")).annotate({
+        expected: "a string matching the RegExp ^(?:[a-z]{20}|[a-f0-9]{20})$",
       }),
     ),
   site_url: Schema.optionalKey(
@@ -10064,8 +10064,8 @@ export const V1UpdateBackupScheduleInput = Schema.Struct({
       Schema.isMaxCodePoints(20).annotate({ expected: "a string with at most 20 code points" }),
     )
     .check(
-      Schema.isPattern(new RegExp("^[a-z]+$", "u")).annotate({
-        expected: "a string matching the RegExp ^[a-z]+$",
+      Schema.isPattern(new RegExp("^(?:[a-z]{20}|[a-f0-9]{20})$", "u")).annotate({
+        expected: "a string matching the RegExp ^(?:[a-z]{20}|[a-f0-9]{20})$",
       }),
     ),
   schedule_for: Schema.String.annotate({
@@ -10103,8 +10103,8 @@ export const V1UpdateDatabasePasswordInput = Schema.Struct({
       Schema.isMaxCodePoints(20).annotate({ expected: "a string with at most 20 code points" }),
     )
     .check(
-      Schema.isPattern(new RegExp("^[a-z]+$", "u")).annotate({
-        expected: "a string matching the RegExp ^[a-z]+$",
+      Schema.isPattern(new RegExp("^(?:[a-z]{20}|[a-f0-9]{20})$", "u")).annotate({
+        expected: "a string matching the RegExp ^(?:[a-z]{20}|[a-f0-9]{20})$",
       }),
     ),
   password: Schema.String.check(
@@ -10120,8 +10120,8 @@ export const V1UpdateHostnameConfigInput = Schema.Struct({
       Schema.isMaxCodePoints(20).annotate({ expected: "a string with at most 20 code points" }),
     )
     .check(
-      Schema.isPattern(new RegExp("^[a-z]+$", "u")).annotate({
-        expected: "a string matching the RegExp ^[a-z]+$",
+      Schema.isPattern(new RegExp("^(?:[a-z]{20}|[a-f0-9]{20})$", "u")).annotate({
+        expected: "a string matching the RegExp ^(?:[a-z]{20}|[a-f0-9]{20})$",
       }),
     ),
   custom_hostname: Schema.String.check(
@@ -10188,8 +10188,8 @@ export const V1UpdateJitAccessInput = Schema.Struct({
       Schema.isMaxCodePoints(20).annotate({ expected: "a string with at most 20 code points" }),
     )
     .check(
-      Schema.isPattern(new RegExp("^[a-z]+$", "u")).annotate({
-        expected: "a string matching the RegExp ^[a-z]+$",
+      Schema.isPattern(new RegExp("^(?:[a-z]{20}|[a-f0-9]{20})$", "u")).annotate({
+        expected: "a string matching the RegExp ^(?:[a-z]{20}|[a-f0-9]{20})$",
       }),
     ),
   user_id: Schema.String.annotate({ format: "uuid" })
@@ -10325,8 +10325,8 @@ export const V1UpdateJitAccessConfigInput = Schema.Struct({
       Schema.isMaxCodePoints(20).annotate({ expected: "a string with at most 20 code points" }),
     )
     .check(
-      Schema.isPattern(new RegExp("^[a-z]+$", "u")).annotate({
-        expected: "a string matching the RegExp ^[a-z]+$",
+      Schema.isPattern(new RegExp("^(?:[a-z]{20}|[a-f0-9]{20})$", "u")).annotate({
+        expected: "a string matching the RegExp ^(?:[a-z]{20}|[a-f0-9]{20})$",
       }),
     ),
   state: Schema.Literals(["enabled", "disabled"]),
@@ -10360,8 +10360,8 @@ export const V1UpdateNetworkRestrictionsInput = Schema.Struct({
       Schema.isMaxCodePoints(20).annotate({ expected: "a string with at most 20 code points" }),
     )
     .check(
-      Schema.isPattern(new RegExp("^[a-z]+$", "u")).annotate({
-        expected: "a string matching the RegExp ^[a-z]+$",
+      Schema.isPattern(new RegExp("^(?:[a-z]{20}|[a-f0-9]{20})$", "u")).annotate({
+        expected: "a string matching the RegExp ^(?:[a-z]{20}|[a-f0-9]{20})$",
       }),
     ),
   dbAllowedCidrs: Schema.optionalKey(Schema.Array(Schema.String)),
@@ -10413,8 +10413,8 @@ export const V1UpdatePgsodiumConfigInput = Schema.Struct({
       Schema.isMaxCodePoints(20).annotate({ expected: "a string with at most 20 code points" }),
     )
     .check(
-      Schema.isPattern(new RegExp("^[a-z]+$", "u")).annotate({
-        expected: "a string matching the RegExp ^[a-z]+$",
+      Schema.isPattern(new RegExp("^(?:[a-z]{20}|[a-f0-9]{20})$", "u")).annotate({
+        expected: "a string matching the RegExp ^(?:[a-z]{20}|[a-f0-9]{20})$",
       }),
     ),
   root_key: Schema.String.annotate({
@@ -10434,8 +10434,8 @@ export const V1UpdatePoolerConfigInput = Schema.Struct({
       Schema.isMaxCodePoints(20).annotate({ expected: "a string with at most 20 code points" }),
     )
     .check(
-      Schema.isPattern(new RegExp("^[a-z]+$", "u")).annotate({
-        expected: "a string matching the RegExp ^[a-z]+$",
+      Schema.isPattern(new RegExp("^(?:[a-z]{20}|[a-f0-9]{20})$", "u")).annotate({
+        expected: "a string matching the RegExp ^(?:[a-z]{20}|[a-f0-9]{20})$",
       }),
     ),
   default_pool_size: Schema.optionalKey(
@@ -10485,8 +10485,8 @@ export const V1UpdatePostgresConfigInput = Schema.Struct({
       Schema.isMaxCodePoints(20).annotate({ expected: "a string with at most 20 code points" }),
     )
     .check(
-      Schema.isPattern(new RegExp("^[a-z]+$", "u")).annotate({
-        expected: "a string matching the RegExp ^[a-z]+$",
+      Schema.isPattern(new RegExp("^(?:[a-z]{20}|[a-f0-9]{20})$", "u")).annotate({
+        expected: "a string matching the RegExp ^(?:[a-z]{20}|[a-f0-9]{20})$",
       }),
     ),
   effective_cache_size: Schema.optionalKey(Schema.String),
@@ -10959,8 +10959,8 @@ export const V1UpdatePostgrestServiceConfigInput = Schema.Struct({
       Schema.isMaxCodePoints(20).annotate({ expected: "a string with at most 20 code points" }),
     )
     .check(
-      Schema.isPattern(new RegExp("^[a-z]+$", "u")).annotate({
-        expected: "a string matching the RegExp ^[a-z]+$",
+      Schema.isPattern(new RegExp("^(?:[a-z]{20}|[a-f0-9]{20})$", "u")).annotate({
+        expected: "a string matching the RegExp ^(?:[a-z]{20}|[a-f0-9]{20})$",
       }),
     ),
   db_extra_search_path: Schema.optionalKey(Schema.String),
@@ -11116,8 +11116,8 @@ export const V1UpdateProjectApiKeyInput = Schema.Struct({
       Schema.isMaxCodePoints(20).annotate({ expected: "a string with at most 20 code points" }),
     )
     .check(
-      Schema.isPattern(new RegExp("^[a-z]+$", "u")).annotate({
-        expected: "a string matching the RegExp ^[a-z]+$",
+      Schema.isPattern(new RegExp("^(?:[a-z]{20}|[a-f0-9]{20})$", "u")).annotate({
+        expected: "a string matching the RegExp ^(?:[a-z]{20}|[a-f0-9]{20})$",
       }),
     ),
   id: Schema.String.annotate({ format: "uuid" }).check(
@@ -11187,8 +11187,8 @@ export const V1UpdateProjectLegacyApiKeysInput = Schema.Struct({
       Schema.isMaxCodePoints(20).annotate({ expected: "a string with at most 20 code points" }),
     )
     .check(
-      Schema.isPattern(new RegExp("^[a-z]+$", "u")).annotate({
-        expected: "a string matching the RegExp ^[a-z]+$",
+      Schema.isPattern(new RegExp("^(?:[a-z]{20}|[a-f0-9]{20})$", "u")).annotate({
+        expected: "a string matching the RegExp ^(?:[a-z]{20}|[a-f0-9]{20})$",
       }),
     ),
   enabled: Schema.Union([Schema.String, Schema.Boolean]),
@@ -11213,8 +11213,8 @@ export const V1UpdateProjectSigningKeyInput = Schema.Struct({
       Schema.isMaxCodePoints(20).annotate({ expected: "a string with at most 20 code points" }),
     )
     .check(
-      Schema.isPattern(new RegExp("^[a-z]+$", "u")).annotate({
-        expected: "a string matching the RegExp ^[a-z]+$",
+      Schema.isPattern(new RegExp("^(?:[a-z]{20}|[a-f0-9]{20})$", "u")).annotate({
+        expected: "a string matching the RegExp ^(?:[a-z]{20}|[a-f0-9]{20})$",
       }),
     ),
   status: Schema.Literals(["in_use", "previously_used", "revoked", "standby"]),
@@ -11248,8 +11248,8 @@ export const V1UpdateRealtimeConfigInput = Schema.Struct({
       Schema.isMaxCodePoints(20).annotate({ expected: "a string with at most 20 code points" }),
     )
     .check(
-      Schema.isPattern(new RegExp("^[a-z]+$", "u")).annotate({
-        expected: "a string matching the RegExp ^[a-z]+$",
+      Schema.isPattern(new RegExp("^(?:[a-z]{20}|[a-f0-9]{20})$", "u")).annotate({
+        expected: "a string matching the RegExp ^(?:[a-z]{20}|[a-f0-9]{20})$",
       }),
     ),
   private_only: Schema.optionalKey(
@@ -11403,8 +11403,8 @@ export const V1UpdateSslEnforcementConfigInput = Schema.Struct({
       Schema.isMaxCodePoints(20).annotate({ expected: "a string with at most 20 code points" }),
     )
     .check(
-      Schema.isPattern(new RegExp("^[a-z]+$", "u")).annotate({
-        expected: "a string matching the RegExp ^[a-z]+$",
+      Schema.isPattern(new RegExp("^(?:[a-z]{20}|[a-f0-9]{20})$", "u")).annotate({
+        expected: "a string matching the RegExp ^(?:[a-z]{20}|[a-f0-9]{20})$",
       }),
     ),
   requestedConfig: Schema.Struct({ database: Schema.Boolean }),
@@ -11421,8 +11421,8 @@ export const V1UpdateStorageConfigInput = Schema.Struct({
       Schema.isMaxCodePoints(20).annotate({ expected: "a string with at most 20 code points" }),
     )
     .check(
-      Schema.isPattern(new RegExp("^[a-z]+$", "u")).annotate({
-        expected: "a string matching the RegExp ^[a-z]+$",
+      Schema.isPattern(new RegExp("^(?:[a-z]{20}|[a-f0-9]{20})$", "u")).annotate({
+        expected: "a string matching the RegExp ^(?:[a-z]{20}|[a-f0-9]{20})$",
       }),
     ),
   fileSizeLimit: Schema.optionalKey(
@@ -11523,8 +11523,8 @@ export const V1UpgradePostgresVersionInput = Schema.Struct({
       Schema.isMaxCodePoints(20).annotate({ expected: "a string with at most 20 code points" }),
     )
     .check(
-      Schema.isPattern(new RegExp("^[a-z]+$", "u")).annotate({
-        expected: "a string matching the RegExp ^[a-z]+$",
+      Schema.isPattern(new RegExp("^(?:[a-z]{20}|[a-f0-9]{20})$", "u")).annotate({
+        expected: "a string matching the RegExp ^(?:[a-z]{20}|[a-f0-9]{20})$",
       }),
     ),
   target_version: Schema.String,
@@ -11541,8 +11541,8 @@ export const V1UpsertAMigrationInput = Schema.Struct({
       Schema.isMaxCodePoints(20).annotate({ expected: "a string with at most 20 code points" }),
     )
     .check(
-      Schema.isPattern(new RegExp("^[a-z]+$", "u")).annotate({
-        expected: "a string matching the RegExp ^[a-z]+$",
+      Schema.isPattern(new RegExp("^(?:[a-z]{20}|[a-f0-9]{20})$", "u")).annotate({
+        expected: "a string matching the RegExp ^(?:[a-z]{20}|[a-f0-9]{20})$",
       }),
     ),
   "Idempotency-Key": Schema.optionalKey(Schema.String),
@@ -11560,8 +11560,8 @@ export const V1VerifyDnsConfigInput = Schema.Struct({
       Schema.isMaxCodePoints(20).annotate({ expected: "a string with at most 20 code points" }),
     )
     .check(
-      Schema.isPattern(new RegExp("^[a-z]+$", "u")).annotate({
-        expected: "a string matching the RegExp ^[a-z]+$",
+      Schema.isPattern(new RegExp("^(?:[a-z]{20}|[a-f0-9]{20})$", "u")).annotate({
+        expected: "a string matching the RegExp ^(?:[a-z]{20}|[a-f0-9]{20})$",
       }),
     ),
 });
@@ -11623,8 +11623,8 @@ export const V2AddWarehouseReplicationInput = Schema.Struct({
       Schema.isMaxCodePoints(20).annotate({ expected: "a string with at most 20 code points" }),
     )
     .check(
-      Schema.isPattern(new RegExp("^[a-z]+$", "u")).annotate({
-        expected: "a string matching the RegExp ^[a-z]+$",
+      Schema.isPattern(new RegExp("^(?:[a-z]{20}|[a-f0-9]{20})$", "u")).annotate({
+        expected: "a string matching the RegExp ^(?:[a-z]{20}|[a-f0-9]{20})$",
       }),
     ),
   data: Schema.Struct({
@@ -11822,8 +11822,8 @@ export const V2CreateABranchInput = Schema.Struct({
       Schema.isMaxCodePoints(20).annotate({ expected: "a string with at most 20 code points" }),
     )
     .check(
-      Schema.isPattern(new RegExp("^[a-z]+$", "u")).annotate({
-        expected: "a string matching the RegExp ^[a-z]+$",
+      Schema.isPattern(new RegExp("^(?:[a-z]{20}|[a-f0-9]{20})$", "u")).annotate({
+        expected: "a string matching the RegExp ^(?:[a-z]{20}|[a-f0-9]{20})$",
       }),
     ),
   data: Schema.Struct({
@@ -11969,8 +11969,8 @@ export const V2CreateComputeInstanceUploadInput = Schema.Struct({
       Schema.isMaxCodePoints(20).annotate({ expected: "a string with at most 20 code points" }),
     )
     .check(
-      Schema.isPattern(new RegExp("^[a-z]+$", "u")).annotate({
-        expected: "a string matching the RegExp ^[a-z]+$",
+      Schema.isPattern(new RegExp("^(?:[a-z]{20}|[a-f0-9]{20})$", "u")).annotate({
+        expected: "a string matching the RegExp ^(?:[a-z]{20}|[a-f0-9]{20})$",
       }),
     ),
   name: Schema.String.check(
@@ -12006,8 +12006,8 @@ export const V2CreateLogDrainInput = Schema.Struct({
       Schema.isMaxCodePoints(20).annotate({ expected: "a string with at most 20 code points" }),
     )
     .check(
-      Schema.isPattern(new RegExp("^[a-z]+$", "u")).annotate({
-        expected: "a string matching the RegExp ^[a-z]+$",
+      Schema.isPattern(new RegExp("^(?:[a-z]{20}|[a-f0-9]{20})$", "u")).annotate({
+        expected: "a string matching the RegExp ^(?:[a-z]{20}|[a-f0-9]{20})$",
       }),
     ),
   data: Schema.Struct({
@@ -12222,8 +12222,8 @@ export const V2CreateNotebookInput = Schema.Struct({
       Schema.isMaxCodePoints(20).annotate({ expected: "a string with at most 20 code points" }),
     )
     .check(
-      Schema.isPattern(new RegExp("^[a-z]+$", "u")).annotate({
-        expected: "a string matching the RegExp ^[a-z]+$",
+      Schema.isPattern(new RegExp("^(?:[a-z]{20}|[a-f0-9]{20})$", "u")).annotate({
+        expected: "a string matching the RegExp ^(?:[a-z]{20}|[a-f0-9]{20})$",
       }),
     ),
   data: Schema.Struct({
@@ -12790,8 +12790,8 @@ export const V2CreatePrivateLinkAssociationInput = Schema.Struct({
       Schema.isMaxCodePoints(20).annotate({ expected: "a string with at most 20 code points" }),
     )
     .check(
-      Schema.isPattern(new RegExp("^[a-z]+$", "u")).annotate({
-        expected: "a string matching the RegExp ^[a-z]+$",
+      Schema.isPattern(new RegExp("^(?:[a-z]{20}|[a-f0-9]{20})$", "u")).annotate({
+        expected: "a string matching the RegExp ^(?:[a-z]{20}|[a-f0-9]{20})$",
       }),
     ),
   data: Schema.Struct({
@@ -12921,8 +12921,8 @@ export const V2CreateWarehouseSetupInput = Schema.Struct({
       Schema.isMaxCodePoints(20).annotate({ expected: "a string with at most 20 code points" }),
     )
     .check(
-      Schema.isPattern(new RegExp("^[a-z]+$", "u")).annotate({
-        expected: "a string matching the RegExp ^[a-z]+$",
+      Schema.isPattern(new RegExp("^(?:[a-z]{20}|[a-f0-9]{20})$", "u")).annotate({
+        expected: "a string matching the RegExp ^(?:[a-z]{20}|[a-f0-9]{20})$",
       }),
     ),
   data: Schema.Struct({
@@ -13086,8 +13086,8 @@ export const V2DeleteAComputeInstanceInput = Schema.Struct({
       Schema.isMaxCodePoints(20).annotate({ expected: "a string with at most 20 code points" }),
     )
     .check(
-      Schema.isPattern(new RegExp("^[a-z]+$", "u")).annotate({
-        expected: "a string matching the RegExp ^[a-z]+$",
+      Schema.isPattern(new RegExp("^(?:[a-z]{20}|[a-f0-9]{20})$", "u")).annotate({
+        expected: "a string matching the RegExp ^(?:[a-z]{20}|[a-f0-9]{20})$",
       }),
     ),
   name: Schema.String.check(
@@ -13104,8 +13104,8 @@ export const V2DeleteEnvironmentSecretInput = Schema.Struct({
       Schema.isMaxCodePoints(20).annotate({ expected: "a string with at most 20 code points" }),
     )
     .check(
-      Schema.isPattern(new RegExp("^[a-z]+$", "u")).annotate({
-        expected: "a string matching the RegExp ^[a-z]+$",
+      Schema.isPattern(new RegExp("^(?:[a-z]{20}|[a-f0-9]{20})$", "u")).annotate({
+        expected: "a string matching the RegExp ^(?:[a-z]{20}|[a-f0-9]{20})$",
       }),
     ),
   environment: Schema.Literals(["production", "development"]),
@@ -13125,8 +13125,8 @@ export const V2DeleteEnvironmentVariableInput = Schema.Struct({
       Schema.isMaxCodePoints(20).annotate({ expected: "a string with at most 20 code points" }),
     )
     .check(
-      Schema.isPattern(new RegExp("^[a-z]+$", "u")).annotate({
-        expected: "a string matching the RegExp ^[a-z]+$",
+      Schema.isPattern(new RegExp("^(?:[a-z]{20}|[a-f0-9]{20})$", "u")).annotate({
+        expected: "a string matching the RegExp ^(?:[a-z]{20}|[a-f0-9]{20})$",
       }),
     ),
   environment: Schema.Literals(["production", "development"]),
@@ -13146,8 +13146,8 @@ export const V2DeleteLogDrainInput = Schema.Struct({
       Schema.isMaxCodePoints(20).annotate({ expected: "a string with at most 20 code points" }),
     )
     .check(
-      Schema.isPattern(new RegExp("^[a-z]+$", "u")).annotate({
-        expected: "a string matching the RegExp ^[a-z]+$",
+      Schema.isPattern(new RegExp("^(?:[a-z]{20}|[a-f0-9]{20})$", "u")).annotate({
+        expected: "a string matching the RegExp ^(?:[a-z]{20}|[a-f0-9]{20})$",
       }),
     ),
   id: Schema.String.annotate({ format: "uuid" }).check(
@@ -13170,8 +13170,8 @@ export const V2DeleteNotebookInput = Schema.Struct({
       Schema.isMaxCodePoints(20).annotate({ expected: "a string with at most 20 code points" }),
     )
     .check(
-      Schema.isPattern(new RegExp("^[a-z]+$", "u")).annotate({
-        expected: "a string matching the RegExp ^[a-z]+$",
+      Schema.isPattern(new RegExp("^(?:[a-z]{20}|[a-f0-9]{20})$", "u")).annotate({
+        expected: "a string matching the RegExp ^(?:[a-z]{20}|[a-f0-9]{20})$",
       }),
     ),
   id: Schema.String.annotate({ format: "uuid" }).check(
@@ -13247,8 +13247,8 @@ export const V2DeletePrivateLinkAssociationInput = Schema.Struct({
       Schema.isMaxCodePoints(20).annotate({ expected: "a string with at most 20 code points" }),
     )
     .check(
-      Schema.isPattern(new RegExp("^[a-z]+$", "u")).annotate({
-        expected: "a string matching the RegExp ^[a-z]+$",
+      Schema.isPattern(new RegExp("^(?:[a-z]{20}|[a-f0-9]{20})$", "u")).annotate({
+        expected: "a string matching the RegExp ^(?:[a-z]{20}|[a-f0-9]{20})$",
       }),
     ),
   aws_account_id: Schema.String,
@@ -13261,8 +13261,8 @@ export const V2DeletePrivateLinkAssociationForDatabaseInput = Schema.Struct({
       Schema.isMaxCodePoints(20).annotate({ expected: "a string with at most 20 code points" }),
     )
     .check(
-      Schema.isPattern(new RegExp("^[a-z]+$", "u")).annotate({
-        expected: "a string matching the RegExp ^[a-z]+$",
+      Schema.isPattern(new RegExp("^(?:[a-z]{20}|[a-f0-9]{20})$", "u")).annotate({
+        expected: "a string matching the RegExp ^(?:[a-z]{20}|[a-f0-9]{20})$",
       }),
     ),
   aws_account_id: Schema.String,
@@ -13276,8 +13276,8 @@ export const V2DeleteProjectFunctionInput = Schema.Struct({
       Schema.isMaxCodePoints(20).annotate({ expected: "a string with at most 20 code points" }),
     )
     .check(
-      Schema.isPattern(new RegExp("^[a-z]+$", "u")).annotate({
-        expected: "a string matching the RegExp ^[a-z]+$",
+      Schema.isPattern(new RegExp("^(?:[a-z]{20}|[a-f0-9]{20})$", "u")).annotate({
+        expected: "a string matching the RegExp ^(?:[a-z]{20}|[a-f0-9]{20})$",
       }),
     ),
 });
@@ -13289,8 +13289,8 @@ export const V2DeployAComputeInstanceInput = Schema.Struct({
       Schema.isMaxCodePoints(20).annotate({ expected: "a string with at most 20 code points" }),
     )
     .check(
-      Schema.isPattern(new RegExp("^[a-z]+$", "u")).annotate({
-        expected: "a string matching the RegExp ^[a-z]+$",
+      Schema.isPattern(new RegExp("^(?:[a-z]{20}|[a-f0-9]{20})$", "u")).annotate({
+        expected: "a string matching the RegExp ^(?:[a-z]{20}|[a-f0-9]{20})$",
       }),
     ),
   name: Schema.String.check(
@@ -13426,8 +13426,8 @@ export const V2DeployEnvironmentInput = Schema.Struct({
       Schema.isMaxCodePoints(20).annotate({ expected: "a string with at most 20 code points" }),
     )
     .check(
-      Schema.isPattern(new RegExp("^[a-z]+$", "u")).annotate({
-        expected: "a string matching the RegExp ^[a-z]+$",
+      Schema.isPattern(new RegExp("^(?:[a-z]{20}|[a-f0-9]{20})$", "u")).annotate({
+        expected: "a string matching the RegExp ^(?:[a-z]{20}|[a-f0-9]{20})$",
       }),
     ),
   environment: Schema.Literals(["production", "development"]),
@@ -13618,8 +13618,8 @@ export const V2DisableWarehouseInput = Schema.Struct({
       Schema.isMaxCodePoints(20).annotate({ expected: "a string with at most 20 code points" }),
     )
     .check(
-      Schema.isPattern(new RegExp("^[a-z]+$", "u")).annotate({
-        expected: "a string matching the RegExp ^[a-z]+$",
+      Schema.isPattern(new RegExp("^(?:[a-z]{20}|[a-f0-9]{20})$", "u")).annotate({
+        expected: "a string matching the RegExp ^(?:[a-z]{20}|[a-f0-9]{20})$",
       }),
     ),
   delete_data: Schema.optionalKey(Schema.Boolean),
@@ -13666,8 +13666,8 @@ export const V2DownloadProjectBackupInput = Schema.Struct({
       Schema.isMaxCodePoints(20).annotate({ expected: "a string with at most 20 code points" }),
     )
     .check(
-      Schema.isPattern(new RegExp("^[a-z]+$", "u")).annotate({
-        expected: "a string matching the RegExp ^[a-z]+$",
+      Schema.isPattern(new RegExp("^(?:[a-z]{20}|[a-f0-9]{20})$", "u")).annotate({
+        expected: "a string matching the RegExp ^(?:[a-z]{20}|[a-f0-9]{20})$",
       }),
     ),
   data: Schema.Struct({
@@ -13690,8 +13690,8 @@ export const V2EnableWarehouseInput = Schema.Struct({
       Schema.isMaxCodePoints(20).annotate({ expected: "a string with at most 20 code points" }),
     )
     .check(
-      Schema.isPattern(new RegExp("^[a-z]+$", "u")).annotate({
-        expected: "a string matching the RegExp ^[a-z]+$",
+      Schema.isPattern(new RegExp("^(?:[a-z]{20}|[a-f0-9]{20})$", "u")).annotate({
+        expected: "a string matching the RegExp ^(?:[a-z]{20}|[a-f0-9]{20})$",
       }),
     ),
   data: Schema.Struct({
@@ -13854,8 +13854,8 @@ export const V2GetAComputeInstanceInput = Schema.Struct({
       Schema.isMaxCodePoints(20).annotate({ expected: "a string with at most 20 code points" }),
     )
     .check(
-      Schema.isPattern(new RegExp("^[a-z]+$", "u")).annotate({
-        expected: "a string matching the RegExp ^[a-z]+$",
+      Schema.isPattern(new RegExp("^(?:[a-z]{20}|[a-f0-9]{20})$", "u")).annotate({
+        expected: "a string matching the RegExp ^(?:[a-z]{20}|[a-f0-9]{20})$",
       }),
     ),
   name: Schema.String.check(
@@ -13957,8 +13957,8 @@ export const V2GetNotebookInput = Schema.Struct({
       Schema.isMaxCodePoints(20).annotate({ expected: "a string with at most 20 code points" }),
     )
     .check(
-      Schema.isPattern(new RegExp("^[a-z]+$", "u")).annotate({
-        expected: "a string matching the RegExp ^[a-z]+$",
+      Schema.isPattern(new RegExp("^(?:[a-z]{20}|[a-f0-9]{20})$", "u")).annotate({
+        expected: "a string matching the RegExp ^(?:[a-z]{20}|[a-f0-9]{20})$",
       }),
     ),
   id: Schema.String.annotate({ format: "uuid" }).check(
@@ -14131,8 +14131,8 @@ export const V2GetProjectConfigInput = Schema.Struct({
       Schema.isMaxCodePoints(20).annotate({ expected: "a string with at most 20 code points" }),
     )
     .check(
-      Schema.isPattern(new RegExp("^[a-z]+$", "u")).annotate({
-        expected: "a string matching the RegExp ^[a-z]+$",
+      Schema.isPattern(new RegExp("^(?:[a-z]{20}|[a-f0-9]{20})$", "u")).annotate({
+        expected: "a string matching the RegExp ^(?:[a-z]{20}|[a-f0-9]{20})$",
       }),
     ),
 });
@@ -14834,8 +14834,8 @@ export const V2GetTraceInput = Schema.Struct({
       Schema.isMaxCodePoints(20).annotate({ expected: "a string with at most 20 code points" }),
     )
     .check(
-      Schema.isPattern(new RegExp("^[a-z]+$", "u")).annotate({
-        expected: "a string matching the RegExp ^[a-z]+$",
+      Schema.isPattern(new RegExp("^(?:[a-z]{20}|[a-f0-9]{20})$", "u")).annotate({
+        expected: "a string matching the RegExp ^(?:[a-z]{20}|[a-f0-9]{20})$",
       }),
     ),
   trace_id: Schema.String.check(
@@ -14884,8 +14884,8 @@ export const V2GetWarehouseCapacityInput = Schema.Struct({
       Schema.isMaxCodePoints(20).annotate({ expected: "a string with at most 20 code points" }),
     )
     .check(
-      Schema.isPattern(new RegExp("^[a-z]+$", "u")).annotate({
-        expected: "a string matching the RegExp ^[a-z]+$",
+      Schema.isPattern(new RegExp("^(?:[a-z]{20}|[a-f0-9]{20})$", "u")).annotate({
+        expected: "a string matching the RegExp ^(?:[a-z]{20}|[a-f0-9]{20})$",
       }),
     ),
   since: Schema.optionalKey(
@@ -15039,8 +15039,8 @@ export const V2GetWarehouseConnectionInput = Schema.Struct({
       Schema.isMaxCodePoints(20).annotate({ expected: "a string with at most 20 code points" }),
     )
     .check(
-      Schema.isPattern(new RegExp("^[a-z]+$", "u")).annotate({
-        expected: "a string matching the RegExp ^[a-z]+$",
+      Schema.isPattern(new RegExp("^(?:[a-z]{20}|[a-f0-9]{20})$", "u")).annotate({
+        expected: "a string matching the RegExp ^(?:[a-z]{20}|[a-f0-9]{20})$",
       }),
     ),
 });
@@ -15182,8 +15182,8 @@ export const V2GetWarehouseIngestionStatsInput = Schema.Struct({
       Schema.isMaxCodePoints(20).annotate({ expected: "a string with at most 20 code points" }),
     )
     .check(
-      Schema.isPattern(new RegExp("^[a-z]+$", "u")).annotate({
-        expected: "a string matching the RegExp ^[a-z]+$",
+      Schema.isPattern(new RegExp("^(?:[a-z]{20}|[a-f0-9]{20})$", "u")).annotate({
+        expected: "a string matching the RegExp ^(?:[a-z]{20}|[a-f0-9]{20})$",
       }),
     ),
   since: Schema.optionalKey(
@@ -15319,8 +15319,8 @@ export const V2GetWarehouseQueryStatsInput = Schema.Struct({
       Schema.isMaxCodePoints(20).annotate({ expected: "a string with at most 20 code points" }),
     )
     .check(
-      Schema.isPattern(new RegExp("^[a-z]+$", "u")).annotate({
-        expected: "a string matching the RegExp ^[a-z]+$",
+      Schema.isPattern(new RegExp("^(?:[a-z]{20}|[a-f0-9]{20})$", "u")).annotate({
+        expected: "a string matching the RegExp ^(?:[a-z]{20}|[a-f0-9]{20})$",
       }),
     ),
   since: Schema.optionalKey(
@@ -15474,8 +15474,8 @@ export const V2GetWarehouseSetupInput = Schema.Struct({
       Schema.isMaxCodePoints(20).annotate({ expected: "a string with at most 20 code points" }),
     )
     .check(
-      Schema.isPattern(new RegExp("^[a-z]+$", "u")).annotate({
-        expected: "a string matching the RegExp ^[a-z]+$",
+      Schema.isPattern(new RegExp("^(?:[a-z]{20}|[a-f0-9]{20})$", "u")).annotate({
+        expected: "a string matching the RegExp ^(?:[a-z]{20}|[a-f0-9]{20})$",
       }),
     ),
   selection_id: Schema.optionalKey(
@@ -15645,8 +15645,8 @@ export const V2GetWarehouseStatusInput = Schema.Struct({
       Schema.isMaxCodePoints(20).annotate({ expected: "a string with at most 20 code points" }),
     )
     .check(
-      Schema.isPattern(new RegExp("^[a-z]+$", "u")).annotate({
-        expected: "a string matching the RegExp ^[a-z]+$",
+      Schema.isPattern(new RegExp("^(?:[a-z]{20}|[a-f0-9]{20})$", "u")).annotate({
+        expected: "a string matching the RegExp ^(?:[a-z]{20}|[a-f0-9]{20})$",
       }),
     ),
 });
@@ -16169,8 +16169,8 @@ export const V2GetWarehouseStorageStatsInput = Schema.Struct({
       Schema.isMaxCodePoints(20).annotate({ expected: "a string with at most 20 code points" }),
     )
     .check(
-      Schema.isPattern(new RegExp("^[a-z]+$", "u")).annotate({
-        expected: "a string matching the RegExp ^[a-z]+$",
+      Schema.isPattern(new RegExp("^(?:[a-z]{20}|[a-f0-9]{20})$", "u")).annotate({
+        expected: "a string matching the RegExp ^(?:[a-z]{20}|[a-f0-9]{20})$",
       }),
     ),
   since: Schema.optionalKey(
@@ -16381,8 +16381,8 @@ export const V2GetWarehouseTableInput = Schema.Struct({
       Schema.isMaxCodePoints(20).annotate({ expected: "a string with at most 20 code points" }),
     )
     .check(
-      Schema.isPattern(new RegExp("^[a-z]+$", "u")).annotate({
-        expected: "a string matching the RegExp ^[a-z]+$",
+      Schema.isPattern(new RegExp("^(?:[a-z]{20}|[a-f0-9]{20})$", "u")).annotate({
+        expected: "a string matching the RegExp ^(?:[a-z]{20}|[a-f0-9]{20})$",
       }),
     ),
   table_id: Schema.String.check(
@@ -16523,8 +16523,8 @@ export const V2GetWarehouseTableLayoutInput = Schema.Struct({
       Schema.isMaxCodePoints(20).annotate({ expected: "a string with at most 20 code points" }),
     )
     .check(
-      Schema.isPattern(new RegExp("^[a-z]+$", "u")).annotate({
-        expected: "a string matching the RegExp ^[a-z]+$",
+      Schema.isPattern(new RegExp("^(?:[a-z]{20}|[a-f0-9]{20})$", "u")).annotate({
+        expected: "a string matching the RegExp ^(?:[a-z]{20}|[a-f0-9]{20})$",
       }),
     ),
   table_id: Schema.String.check(
@@ -16675,8 +16675,8 @@ export const V2GetWarehouseTeardownInput = Schema.Struct({
       Schema.isMaxCodePoints(20).annotate({ expected: "a string with at most 20 code points" }),
     )
     .check(
-      Schema.isPattern(new RegExp("^[a-z]+$", "u")).annotate({
-        expected: "a string matching the RegExp ^[a-z]+$",
+      Schema.isPattern(new RegExp("^(?:[a-z]{20}|[a-f0-9]{20})$", "u")).annotate({
+        expected: "a string matching the RegExp ^(?:[a-z]{20}|[a-f0-9]{20})$",
       }),
     ),
   operation_id: Schema.optionalKey(
@@ -16735,8 +16735,8 @@ export const V2ListAllComputeInstancesInput = Schema.Struct({
       Schema.isMaxCodePoints(20).annotate({ expected: "a string with at most 20 code points" }),
     )
     .check(
-      Schema.isPattern(new RegExp("^[a-z]+$", "u")).annotate({
-        expected: "a string matching the RegExp ^[a-z]+$",
+      Schema.isPattern(new RegExp("^(?:[a-z]{20}|[a-f0-9]{20})$", "u")).annotate({
+        expected: "a string matching the RegExp ^(?:[a-z]{20}|[a-f0-9]{20})$",
       }),
     ),
 });
@@ -16835,8 +16835,8 @@ export const V2ListEnvironmentSecretsInput = Schema.Struct({
       Schema.isMaxCodePoints(20).annotate({ expected: "a string with at most 20 code points" }),
     )
     .check(
-      Schema.isPattern(new RegExp("^[a-z]+$", "u")).annotate({
-        expected: "a string matching the RegExp ^[a-z]+$",
+      Schema.isPattern(new RegExp("^(?:[a-z]{20}|[a-f0-9]{20})$", "u")).annotate({
+        expected: "a string matching the RegExp ^(?:[a-z]{20}|[a-f0-9]{20})$",
       }),
     ),
   environment: Schema.Literals(["production", "development"]),
@@ -16861,8 +16861,8 @@ export const V2ListEnvironmentVariablesInput = Schema.Struct({
       Schema.isMaxCodePoints(20).annotate({ expected: "a string with at most 20 code points" }),
     )
     .check(
-      Schema.isPattern(new RegExp("^[a-z]+$", "u")).annotate({
-        expected: "a string matching the RegExp ^[a-z]+$",
+      Schema.isPattern(new RegExp("^(?:[a-z]{20}|[a-f0-9]{20})$", "u")).annotate({
+        expected: "a string matching the RegExp ^(?:[a-z]{20}|[a-f0-9]{20})$",
       }),
     ),
   environment: Schema.Literals(["production", "development"]),
@@ -16896,8 +16896,8 @@ export const V2ListLogDrainsInput = Schema.Struct({
       Schema.isMaxCodePoints(20).annotate({ expected: "a string with at most 20 code points" }),
     )
     .check(
-      Schema.isPattern(new RegExp("^[a-z]+$", "u")).annotate({
-        expected: "a string matching the RegExp ^[a-z]+$",
+      Schema.isPattern(new RegExp("^(?:[a-z]{20}|[a-f0-9]{20})$", "u")).annotate({
+        expected: "a string matching the RegExp ^(?:[a-z]{20}|[a-f0-9]{20})$",
       }),
     ),
 });
@@ -17016,8 +17016,8 @@ export const V2ListNotebooksInput = Schema.Struct({
       Schema.isMaxCodePoints(20).annotate({ expected: "a string with at most 20 code points" }),
     )
     .check(
-      Schema.isPattern(new RegExp("^[a-z]+$", "u")).annotate({
-        expected: "a string matching the RegExp ^[a-z]+$",
+      Schema.isPattern(new RegExp("^(?:[a-z]{20}|[a-f0-9]{20})$", "u")).annotate({
+        expected: "a string matching the RegExp ^(?:[a-z]{20}|[a-f0-9]{20})$",
       }),
     ),
   page: Schema.optionalKey(
@@ -17839,8 +17839,8 @@ export const V2ListPrivateLinkAssociationsInput = Schema.Struct({
       Schema.isMaxCodePoints(20).annotate({ expected: "a string with at most 20 code points" }),
     )
     .check(
-      Schema.isPattern(new RegExp("^[a-z]+$", "u")).annotate({
-        expected: "a string matching the RegExp ^[a-z]+$",
+      Schema.isPattern(new RegExp("^(?:[a-z]{20}|[a-f0-9]{20})$", "u")).annotate({
+        expected: "a string matching the RegExp ^(?:[a-z]{20}|[a-f0-9]{20})$",
       }),
     ),
 });
@@ -17938,8 +17938,8 @@ export const V2ListWarehouseTablesInput = Schema.Struct({
       Schema.isMaxCodePoints(20).annotate({ expected: "a string with at most 20 code points" }),
     )
     .check(
-      Schema.isPattern(new RegExp("^[a-z]+$", "u")).annotate({
-        expected: "a string matching the RegExp ^[a-z]+$",
+      Schema.isPattern(new RegExp("^(?:[a-z]{20}|[a-f0-9]{20})$", "u")).annotate({
+        expected: "a string matching the RegExp ^(?:[a-z]{20}|[a-f0-9]{20})$",
       }),
     ),
 });
@@ -19554,8 +19554,8 @@ export const V2PreviewAProjectTransferInput = Schema.Struct({
       Schema.isMaxCodePoints(20).annotate({ expected: "a string with at most 20 code points" }),
     )
     .check(
-      Schema.isPattern(new RegExp("^[a-z]+$", "u")).annotate({
-        expected: "a string matching the RegExp ^[a-z]+$",
+      Schema.isPattern(new RegExp("^(?:[a-z]{20}|[a-f0-9]{20})$", "u")).annotate({
+        expected: "a string matching the RegExp ^(?:[a-z]{20}|[a-f0-9]{20})$",
       }),
     ),
   data: Schema.Struct({
@@ -19582,8 +19582,8 @@ export const V2ProjectGetDownloadableBackupsInput = Schema.Struct({
       Schema.isMaxCodePoints(20).annotate({ expected: "a string with at most 20 code points" }),
     )
     .check(
-      Schema.isPattern(new RegExp("^[a-z]+$", "u")).annotate({
-        expected: "a string matching the RegExp ^[a-z]+$",
+      Schema.isPattern(new RegExp("^(?:[a-z]{20}|[a-f0-9]{20})$", "u")).annotate({
+        expected: "a string matching the RegExp ^(?:[a-z]{20}|[a-f0-9]{20})$",
       }),
     ),
 });
@@ -19614,8 +19614,8 @@ export const V2ProjectsDatabaseCloneStatusInput = Schema.Struct({
       Schema.isMaxCodePoints(20).annotate({ expected: "a string with at most 20 code points" }),
     )
     .check(
-      Schema.isPattern(new RegExp("^[a-z]+$", "u")).annotate({
-        expected: "a string matching the RegExp ^[a-z]+$",
+      Schema.isPattern(new RegExp("^(?:[a-z]{20}|[a-f0-9]{20})$", "u")).annotate({
+        expected: "a string matching the RegExp ^(?:[a-z]{20}|[a-f0-9]{20})$",
       }),
     ),
 });
@@ -19647,8 +19647,8 @@ export const V2ProjectsDatabaseCloneableBackupsInput = Schema.Struct({
       Schema.isMaxCodePoints(20).annotate({ expected: "a string with at most 20 code points" }),
     )
     .check(
-      Schema.isPattern(new RegExp("^[a-z]+$", "u")).annotate({
-        expected: "a string matching the RegExp ^[a-z]+$",
+      Schema.isPattern(new RegExp("^(?:[a-z]{20}|[a-f0-9]{20})$", "u")).annotate({
+        expected: "a string matching the RegExp ^(?:[a-z]{20}|[a-f0-9]{20})$",
       }),
     ),
 });
@@ -19677,8 +19677,8 @@ export const V2ProjectsRefWebhooksDeliveriesIdGetInput = Schema.Struct({
       Schema.isMaxCodePoints(20).annotate({ expected: "a string with at most 20 code points" }),
     )
     .check(
-      Schema.isPattern(new RegExp("^[a-z]+$", "u")).annotate({
-        expected: "a string matching the RegExp ^[a-z]+$",
+      Schema.isPattern(new RegExp("^(?:[a-z]{20}|[a-f0-9]{20})$", "u")).annotate({
+        expected: "a string matching the RegExp ^(?:[a-z]{20}|[a-f0-9]{20})$",
       }),
     ),
   id: Schema.String.annotate({ format: "uuid" }).check(
@@ -19850,8 +19850,8 @@ export const V2ProjectsRefWebhooksDeliveriesIdRetryPostInput = Schema.Struct({
       Schema.isMaxCodePoints(20).annotate({ expected: "a string with at most 20 code points" }),
     )
     .check(
-      Schema.isPattern(new RegExp("^[a-z]+$", "u")).annotate({
-        expected: "a string matching the RegExp ^[a-z]+$",
+      Schema.isPattern(new RegExp("^(?:[a-z]{20}|[a-f0-9]{20})$", "u")).annotate({
+        expected: "a string matching the RegExp ^(?:[a-z]{20}|[a-f0-9]{20})$",
       }),
     ),
   id: Schema.String.annotate({ format: "uuid" }).check(
@@ -19880,8 +19880,8 @@ export const V2ProjectsRefWebhooksEndpointsDeleteInput = Schema.Struct({
       Schema.isMaxCodePoints(20).annotate({ expected: "a string with at most 20 code points" }),
     )
     .check(
-      Schema.isPattern(new RegExp("^[a-z]+$", "u")).annotate({
-        expected: "a string matching the RegExp ^[a-z]+$",
+      Schema.isPattern(new RegExp("^(?:[a-z]{20}|[a-f0-9]{20})$", "u")).annotate({
+        expected: "a string matching the RegExp ^(?:[a-z]{20}|[a-f0-9]{20})$",
       }),
     ),
 });
@@ -20009,8 +20009,8 @@ export const V2ProjectsRefWebhooksEndpointsGetInput = Schema.Struct({
       Schema.isMaxCodePoints(20).annotate({ expected: "a string with at most 20 code points" }),
     )
     .check(
-      Schema.isPattern(new RegExp("^[a-z]+$", "u")).annotate({
-        expected: "a string matching the RegExp ^[a-z]+$",
+      Schema.isPattern(new RegExp("^(?:[a-z]{20}|[a-f0-9]{20})$", "u")).annotate({
+        expected: "a string matching the RegExp ^(?:[a-z]{20}|[a-f0-9]{20})$",
       }),
     ),
   page: Schema.optionalKey(
@@ -20181,8 +20181,8 @@ export const V2ProjectsRefWebhooksEndpointsIdDeleteInput = Schema.Struct({
       Schema.isMaxCodePoints(20).annotate({ expected: "a string with at most 20 code points" }),
     )
     .check(
-      Schema.isPattern(new RegExp("^[a-z]+$", "u")).annotate({
-        expected: "a string matching the RegExp ^[a-z]+$",
+      Schema.isPattern(new RegExp("^(?:[a-z]{20}|[a-f0-9]{20})$", "u")).annotate({
+        expected: "a string matching the RegExp ^(?:[a-z]{20}|[a-f0-9]{20})$",
       }),
     ),
   id: Schema.String.annotate({ format: "uuid" }).check(
@@ -20317,8 +20317,8 @@ export const V2ProjectsRefWebhooksEndpointsIdDeliveriesGetInput = Schema.Struct(
       Schema.isMaxCodePoints(20).annotate({ expected: "a string with at most 20 code points" }),
     )
     .check(
-      Schema.isPattern(new RegExp("^[a-z]+$", "u")).annotate({
-        expected: "a string matching the RegExp ^[a-z]+$",
+      Schema.isPattern(new RegExp("^(?:[a-z]{20}|[a-f0-9]{20})$", "u")).annotate({
+        expected: "a string matching the RegExp ^(?:[a-z]{20}|[a-f0-9]{20})$",
       }),
     ),
   id: Schema.String.annotate({ format: "uuid" }).check(
@@ -20590,8 +20590,8 @@ export const V2ProjectsRefWebhooksEndpointsIdGetInput = Schema.Struct({
       Schema.isMaxCodePoints(20).annotate({ expected: "a string with at most 20 code points" }),
     )
     .check(
-      Schema.isPattern(new RegExp("^[a-z]+$", "u")).annotate({
-        expected: "a string matching the RegExp ^[a-z]+$",
+      Schema.isPattern(new RegExp("^(?:[a-z]{20}|[a-f0-9]{20})$", "u")).annotate({
+        expected: "a string matching the RegExp ^(?:[a-z]{20}|[a-f0-9]{20})$",
       }),
     ),
   id: Schema.String.annotate({ format: "uuid" }).check(
@@ -20726,8 +20726,8 @@ export const V2ProjectsRefWebhooksEndpointsIdPatchInput = Schema.Struct({
       Schema.isMaxCodePoints(20).annotate({ expected: "a string with at most 20 code points" }),
     )
     .check(
-      Schema.isPattern(new RegExp("^[a-z]+$", "u")).annotate({
-        expected: "a string matching the RegExp ^[a-z]+$",
+      Schema.isPattern(new RegExp("^(?:[a-z]{20}|[a-f0-9]{20})$", "u")).annotate({
+        expected: "a string matching the RegExp ^(?:[a-z]{20}|[a-f0-9]{20})$",
       }),
     ),
   id: Schema.String.annotate({ format: "uuid" }).check(
@@ -20949,8 +20949,8 @@ export const V2ProjectsRefWebhooksEndpointsIdTestPostInput = Schema.Struct({
       Schema.isMaxCodePoints(20).annotate({ expected: "a string with at most 20 code points" }),
     )
     .check(
-      Schema.isPattern(new RegExp("^[a-z]+$", "u")).annotate({
-        expected: "a string matching the RegExp ^[a-z]+$",
+      Schema.isPattern(new RegExp("^(?:[a-z]{20}|[a-f0-9]{20})$", "u")).annotate({
+        expected: "a string matching the RegExp ^(?:[a-z]{20}|[a-f0-9]{20})$",
       }),
     ),
   id: Schema.String.annotate({ format: "uuid" }).check(
@@ -21010,8 +21010,8 @@ export const V2ProjectsRefWebhooksEndpointsPostInput = Schema.Struct({
       Schema.isMaxCodePoints(20).annotate({ expected: "a string with at most 20 code points" }),
     )
     .check(
-      Schema.isPattern(new RegExp("^[a-z]+$", "u")).annotate({
-        expected: "a string matching the RegExp ^[a-z]+$",
+      Schema.isPattern(new RegExp("^(?:[a-z]{20}|[a-f0-9]{20})$", "u")).annotate({
+        expected: "a string matching the RegExp ^(?:[a-z]{20}|[a-f0-9]{20})$",
       }),
     ),
   data: Schema.Struct({
@@ -21228,8 +21228,8 @@ export const V2RemoveWarehouseReplicationInput = Schema.Struct({
       Schema.isMaxCodePoints(20).annotate({ expected: "a string with at most 20 code points" }),
     )
     .check(
-      Schema.isPattern(new RegExp("^[a-z]+$", "u")).annotate({
-        expected: "a string matching the RegExp ^[a-z]+$",
+      Schema.isPattern(new RegExp("^(?:[a-z]{20}|[a-f0-9]{20})$", "u")).annotate({
+        expected: "a string matching the RegExp ^(?:[a-z]{20}|[a-f0-9]{20})$",
       }),
     ),
   data: Schema.Struct({
@@ -21364,8 +21364,8 @@ export const V2RestartWarehouseReplicationInput = Schema.Struct({
       Schema.isMaxCodePoints(20).annotate({ expected: "a string with at most 20 code points" }),
     )
     .check(
-      Schema.isPattern(new RegExp("^[a-z]+$", "u")).annotate({
-        expected: "a string matching the RegExp ^[a-z]+$",
+      Schema.isPattern(new RegExp("^(?:[a-z]{20}|[a-f0-9]{20})$", "u")).annotate({
+        expected: "a string matching the RegExp ^(?:[a-z]{20}|[a-f0-9]{20})$",
       }),
     ),
 });
@@ -21394,8 +21394,8 @@ export const V2ResyncWarehouseReplicationInput = Schema.Struct({
       Schema.isMaxCodePoints(20).annotate({ expected: "a string with at most 20 code points" }),
     )
     .check(
-      Schema.isPattern(new RegExp("^[a-z]+$", "u")).annotate({
-        expected: "a string matching the RegExp ^[a-z]+$",
+      Schema.isPattern(new RegExp("^(?:[a-z]{20}|[a-f0-9]{20})$", "u")).annotate({
+        expected: "a string matching the RegExp ^(?:[a-z]{20}|[a-f0-9]{20})$",
       }),
     ),
   data: Schema.Struct({
@@ -21496,8 +21496,8 @@ export const V2RunProjectAdvisorsInput = Schema.Struct({
       Schema.isMaxCodePoints(20).annotate({ expected: "a string with at most 20 code points" }),
     )
     .check(
-      Schema.isPattern(new RegExp("^[a-z]+$", "u")).annotate({
-        expected: "a string matching the RegExp ^[a-z]+$",
+      Schema.isPattern(new RegExp("^(?:[a-z]{20}|[a-f0-9]{20})$", "u")).annotate({
+        expected: "a string matching the RegExp ^(?:[a-z]{20}|[a-f0-9]{20})$",
       }),
     ),
   data: Schema.StructWithRest(
@@ -21678,8 +21678,8 @@ export const V2SetEnvironmentSecretInput = Schema.Struct({
       Schema.isMaxCodePoints(20).annotate({ expected: "a string with at most 20 code points" }),
     )
     .check(
-      Schema.isPattern(new RegExp("^[a-z]+$", "u")).annotate({
-        expected: "a string matching the RegExp ^[a-z]+$",
+      Schema.isPattern(new RegExp("^(?:[a-z]{20}|[a-f0-9]{20})$", "u")).annotate({
+        expected: "a string matching the RegExp ^(?:[a-z]{20}|[a-f0-9]{20})$",
       }),
     ),
   environment: Schema.Literals(["production", "development"]),
@@ -21729,8 +21729,8 @@ export const V2SetEnvironmentVariableInput = Schema.Struct({
       Schema.isMaxCodePoints(20).annotate({ expected: "a string with at most 20 code points" }),
     )
     .check(
-      Schema.isPattern(new RegExp("^[a-z]+$", "u")).annotate({
-        expected: "a string matching the RegExp ^[a-z]+$",
+      Schema.isPattern(new RegExp("^(?:[a-z]{20}|[a-f0-9]{20})$", "u")).annotate({
+        expected: "a string matching the RegExp ^(?:[a-z]{20}|[a-f0-9]{20})$",
       }),
     ),
   environment: Schema.Literals(["production", "development"]),
@@ -21787,8 +21787,8 @@ export const V2TransferAProjectInput = Schema.Struct({
       Schema.isMaxCodePoints(20).annotate({ expected: "a string with at most 20 code points" }),
     )
     .check(
-      Schema.isPattern(new RegExp("^[a-z]+$", "u")).annotate({
-        expected: "a string matching the RegExp ^[a-z]+$",
+      Schema.isPattern(new RegExp("^(?:[a-z]{20}|[a-f0-9]{20})$", "u")).annotate({
+        expected: "a string matching the RegExp ^(?:[a-z]{20}|[a-f0-9]{20})$",
       }),
     ),
   data: Schema.Struct({
@@ -21804,8 +21804,8 @@ export const V2UpdateLogDrainInput = Schema.Struct({
       Schema.isMaxCodePoints(20).annotate({ expected: "a string with at most 20 code points" }),
     )
     .check(
-      Schema.isPattern(new RegExp("^[a-z]+$", "u")).annotate({
-        expected: "a string matching the RegExp ^[a-z]+$",
+      Schema.isPattern(new RegExp("^(?:[a-z]{20}|[a-f0-9]{20})$", "u")).annotate({
+        expected: "a string matching the RegExp ^(?:[a-z]{20}|[a-f0-9]{20})$",
       }),
     ),
   id: Schema.String.annotate({ format: "uuid" }).check(
@@ -22033,8 +22033,8 @@ export const V2UpdateNotebookInput = Schema.Struct({
       Schema.isMaxCodePoints(20).annotate({ expected: "a string with at most 20 code points" }),
     )
     .check(
-      Schema.isPattern(new RegExp("^[a-z]+$", "u")).annotate({
-        expected: "a string matching the RegExp ^[a-z]+$",
+      Schema.isPattern(new RegExp("^(?:[a-z]{20}|[a-f0-9]{20})$", "u")).annotate({
+        expected: "a string matching the RegExp ^(?:[a-z]{20}|[a-f0-9]{20})$",
       }),
     ),
   id: Schema.String.annotate({ format: "uuid" }).check(
@@ -22426,8 +22426,8 @@ export const V2UpdateWarehouseTableLayoutInput = Schema.Struct({
       Schema.isMaxCodePoints(20).annotate({ expected: "a string with at most 20 code points" }),
     )
     .check(
-      Schema.isPattern(new RegExp("^[a-z]+$", "u")).annotate({
-        expected: "a string matching the RegExp ^[a-z]+$",
+      Schema.isPattern(new RegExp("^(?:[a-z]{20}|[a-f0-9]{20})$", "u")).annotate({
+        expected: "a string matching the RegExp ^(?:[a-z]{20}|[a-f0-9]{20})$",
       }),
     ),
   table_id: Schema.String.check(

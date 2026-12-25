@@ -44,7 +44,7 @@ const loggedIn = "You are now logged in. Happy coding!\n";
 const claudeHint =
   '<claude-code-hint v="1" type="plugin" value="supabase@claude-plugins-official" />\n';
 const openBrowserBanner =
-  "Hello from Supabase! Press Enter to open browser and login automatically.\n";
+  "Hello from Openstead! Press Enter to open browser and login automatically.\n";
 const loginUrl = (name: string) =>
   `https://supabase.com/dashboard/cli/login?session_id=test-session-id&token_name=${name}&public_key=04abcd`;
 

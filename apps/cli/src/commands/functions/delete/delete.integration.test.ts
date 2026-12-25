@@ -44,46 +44,49 @@ const approvedHostedMutation = Layer.mergeAll(
 );
 
 describe("functions delete", () => {
-  it.effect("deletes a function natively through the Management API", () => {
-    const out = mockOutput({ format: "text" });
-    const api = mockCommandPlatformApi({ response: { status: 200, body: null } });
-    const linkedProjectCache = mockLinkedProjectCacheTracked();
-    const telemetry = mockTelemetryStateTracked();
-    const layer = Layer.mergeAll(
-      buildTestRuntime({
-        out,
-        api,
-        cliSettings: mockCommandSettings({ workdir: tempRoot.current }),
-        linkedProjectCache: linkedProjectCache.layer,
-        telemetry: telemetry.layer,
-      }),
-      approvedHostedMutation,
-    );
-
-    return Effect.gen(function* () {
-      yield* functionsDelete({
-        functionName: "hello-world",
-        remote: Option.none(),
-        projectRef: Option.none(),
-      });
-
-      expect(api.requests).toHaveLength(1);
-      expect(api.requests[0]?.method).toBe("DELETE");
-      expect(api.requests[0]?.url).toBe(
-        "https://api.supabase.com/v1/projects/abcdefghijklmnopqrst/functions/hello-world",
+  it.effect.each([200, 204])(
+    "deletes a function through the Management API with status %s",
+    (status) => {
+      const out = mockOutput({ format: "text" });
+      const api = mockCommandPlatformApi({ response: { status, body: null } });
+      const linkedProjectCache = mockLinkedProjectCacheTracked();
+      const telemetry = mockTelemetryStateTracked();
+      const layer = Layer.mergeAll(
+        buildTestRuntime({
+          out,
+          api,
+          cliSettings: mockCommandSettings({ workdir: tempRoot.current }),
+          linkedProjectCache: linkedProjectCache.layer,
+          telemetry: telemetry.layer,
+        }),
+        approvedHostedMutation,
       );
-      expect(stripControlSequences(out.stdoutText)).toBe(
-        "Deleted Function hello-world from project abcdefghijklmnopqrst.\n",
-      );
-      expect(linkedProjectCache.cached).toBe(true);
-      expect(telemetry.flushed).toBe(true);
-      assertPermissionDrift({
-        command: "functions delete",
-        requests: api.requests,
-        exact: true,
-      });
-    }).pipe(Effect.provide(layer));
-  });
+
+      return Effect.gen(function* () {
+        yield* functionsDelete({
+          functionName: "hello-world",
+          remote: Option.none(),
+          projectRef: Option.none(),
+        });
+
+        expect(api.requests).toHaveLength(1);
+        expect(api.requests[0]?.method).toBe("DELETE");
+        expect(api.requests[0]?.url).toBe(
+          "https://api.supabase.com/v1/projects/abcdefghijklmnopqrst/functions/hello-world",
+        );
+        expect(stripControlSequences(out.stdoutText)).toBe(
+          "Deleted Function hello-world from project abcdefghijklmnopqrst.\n",
+        );
+        expect(linkedProjectCache.cached).toBe(true);
+        expect(telemetry.flushed).toBe(true);
+        assertPermissionDrift({
+          command: "functions delete",
+          requests: api.requests,
+          exact: true,
+        });
+      }).pipe(Effect.provide(layer));
+    },
+  );
 
   it.effect("uses an explicit --remote=<ref>", () => {
     const out = mockOutput({ format: "text" });

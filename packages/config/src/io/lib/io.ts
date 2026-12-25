@@ -164,8 +164,8 @@ export function remoteNameForProjectRef(
   return remoteProjectIdEntries(remotes).find((entry) => entry.projectId === projectRef)?.name;
 }
 
-/** Valid project ref format: exactly 20 lowercase ASCII letters. */
-const REMOTE_PROJECT_ID_PATTERN = /^[a-z]{20}$/;
+/** Valid project ref format: 20 lowercase letters or 20 lowercase hexadecimal characters. */
+const REMOTE_PROJECT_ID_PATTERN = /^(?:[a-z]{20}|[a-f0-9]{20})$/;
 
 /**
  * Rejects the first `[remotes.*]` block whose `project_id` is not a valid project ref, across

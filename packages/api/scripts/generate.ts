@@ -160,6 +160,22 @@ function isRecord(value: unknown): value is Record<string, unknown> {
   return typeof value === "object" && value !== null;
 }
 
+/** Preserve protocol compatibility while accepting Openstead's hexadecimal project IDs. */
+export function adaptOpensteadProjectRefs(value: unknown): unknown {
+  if (Array.isArray(value)) return value.map(adaptOpensteadProjectRefs);
+  if (!isRecord(value)) return value;
+  const result: Record<string, unknown> = {};
+  for (const [key, item] of Object.entries(value)) result[key] = adaptOpensteadProjectRefs(item);
+  if (
+    (result.name === "ref" || result.name === "project_ref") &&
+    result.in === "path" &&
+    isRecord(result.schema)
+  ) {
+    result.schema = { ...result.schema, pattern: "^(?:[a-z]{20}|[a-f0-9]{20})$" };
+  }
+  return result;
+}
+
 export const loadSpec = Effect.gen(function* () {
   const fs = yield* FileSystem.FileSystem;
   const source = new TextDecoder("utf-8", { ignoreBOM: true }).decode(
@@ -169,7 +185,7 @@ export const loadSpec = Effect.gen(function* () {
 });
 
 function parseSpec(source: string): OpenApiDocument {
-  const parsed = JSON.parse(source);
+  const parsed = adaptOpensteadProjectRefs(JSON.parse(source));
   if (!isRecord(parsed) || !isRecord(parsed.paths)) {
     throw new Error(`Invalid OpenAPI document at ${sourceSpecPath}`);
   }

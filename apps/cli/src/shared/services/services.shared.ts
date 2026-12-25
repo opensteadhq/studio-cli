@@ -74,7 +74,7 @@ export interface LocalServiceImageOptions {
 // Validates the ref before it reaches the management API path param or the tenant gateway
 // hostname, so a tampered/malformed value can't redirect the service-role key to an
 // attacker-controlled host.
-const PROJECT_REF_PATTERN = /^[a-z]{20}$/;
+const PROJECT_REF_PATTERN = /^(?:[a-z]{20}|[a-f0-9]{20})$/;
 
 interface ServiceImageSpec {
   readonly alias: string;

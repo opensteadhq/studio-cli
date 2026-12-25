@@ -60,6 +60,7 @@ export const deleteFunction = Effect.fn("functions.delete")(function* (
 
   switch (response.status) {
     case 200:
+    case 204:
       break;
     case 404:
       return yield* new FunctionNotFoundError({

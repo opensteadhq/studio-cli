@@ -1512,7 +1512,7 @@
             "schema": {
               "minLength": 20,
               "maxLength": 20,
-              "pattern": "^[a-z]+$",
+              "pattern": "^(?:[a-z]{20}|[a-f0-9]{20})$",
               "example": "abcdefghijklmnopqrst",
               "type": "string"
             }
@@ -1573,7 +1573,7 @@
             "schema": {
               "minLength": 20,
               "maxLength": 20,
-              "pattern": "^[a-z]+$",
+              "pattern": "^(?:[a-z]{20}|[a-f0-9]{20})$",
               "example": "abcdefghijklmnopqrst",
               "type": "string"
             }
@@ -1654,7 +1654,7 @@
             "schema": {
               "minLength": 20,
               "maxLength": 20,
-              "pattern": "^[a-z]+$",
+              "pattern": "^(?:[a-z]{20}|[a-f0-9]{20})$",
               "example": "abcdefghijklmnopqrst",
               "type": "string"
             }
@@ -1725,7 +1725,7 @@
             "schema": {
               "minLength": 20,
               "maxLength": 20,
-              "pattern": "^[a-z]+$",
+              "pattern": "^(?:[a-z]{20}|[a-f0-9]{20})$",
               "example": "abcdefghijklmnopqrst",
               "type": "string"
             }
@@ -1806,7 +1806,7 @@
             "schema": {
               "minLength": 20,
               "maxLength": 20,
-              "pattern": "^[a-z]+$",
+              "pattern": "^(?:[a-z]{20}|[a-f0-9]{20})$",
               "example": "abcdefghijklmnopqrst",
               "type": "string"
             }
@@ -1876,7 +1876,7 @@
             "schema": {
               "minLength": 20,
               "maxLength": 20,
-              "pattern": "^[a-z]+$",
+              "pattern": "^(?:[a-z]{20}|[a-f0-9]{20})$",
               "example": "abcdefghijklmnopqrst",
               "type": "string"
             }
@@ -1947,7 +1947,7 @@
             "schema": {
               "minLength": 20,
               "maxLength": 20,
-              "pattern": "^[a-z]+$",
+              "pattern": "^(?:[a-z]{20}|[a-f0-9]{20})$",
               "example": "abcdefghijklmnopqrst",
               "type": "string"
             }
@@ -2034,7 +2034,7 @@
             "schema": {
               "minLength": 20,
               "maxLength": 20,
-              "pattern": "^[a-z]+$",
+              "pattern": "^(?:[a-z]{20}|[a-f0-9]{20})$",
               "example": "abcdefghijklmnopqrst",
               "type": "string"
             }
@@ -2089,7 +2089,7 @@
             "schema": {
               "minLength": 20,
               "maxLength": 20,
-              "pattern": "^[a-z]+$",
+              "pattern": "^(?:[a-z]{20}|[a-f0-9]{20})$",
               "example": "abcdefghijklmnopqrst",
               "type": "string"
             }
@@ -2156,7 +2156,7 @@
             "schema": {
               "minLength": 20,
               "maxLength": 20,
-              "pattern": "^[a-z]+$",
+              "pattern": "^(?:[a-z]{20}|[a-f0-9]{20})$",
               "example": "abcdefghijklmnopqrst",
               "type": "string"
             }
@@ -2255,7 +2255,7 @@
             "schema": {
               "minLength": 20,
               "maxLength": 20,
-              "pattern": "^[a-z]+$",
+              "pattern": "^(?:[a-z]{20}|[a-f0-9]{20})$",
               "example": "abcdefghijklmnopqrst",
               "type": "string"
             }
@@ -2337,7 +2337,7 @@
             "schema": {
               "minLength": 20,
               "maxLength": 20,
-              "pattern": "^[a-z]+$",
+              "pattern": "^(?:[a-z]{20}|[a-f0-9]{20})$",
               "example": "abcdefghijklmnopqrst",
               "type": "string"
             }
@@ -2438,7 +2438,7 @@
             "schema": {
               "minLength": 20,
               "maxLength": 20,
-              "pattern": "^[a-z]+$",
+              "pattern": "^(?:[a-z]{20}|[a-f0-9]{20})$",
               "example": "abcdefghijklmnopqrst",
               "type": "string"
             }
@@ -2500,7 +2500,7 @@
             "schema": {
               "minLength": 20,
               "maxLength": 20,
-              "pattern": "^[a-z]+$",
+              "pattern": "^(?:[a-z]{20}|[a-f0-9]{20})$",
               "example": "abcdefghijklmnopqrst",
               "type": "string"
             }
@@ -2579,7 +2579,7 @@
             "schema": {
               "minLength": 20,
               "maxLength": 20,
-              "pattern": "^[a-z]+$",
+              "pattern": "^(?:[a-z]{20}|[a-f0-9]{20})$",
               "example": "abcdefghijklmnopqrst",
               "type": "string"
             }
@@ -2633,7 +2633,7 @@
             "schema": {
               "minLength": 20,
               "maxLength": 20,
-              "pattern": "^[a-z]+$",
+              "pattern": "^(?:[a-z]{20}|[a-f0-9]{20})$",
               "example": "abcdefghijklmnopqrst",
               "type": "string"
             }
@@ -2703,7 +2703,7 @@
             "schema": {
               "minLength": 20,
               "maxLength": 20,
-              "pattern": "^[a-z]+$",
+              "pattern": "^(?:[a-z]{20}|[a-f0-9]{20})$",
               "example": "abcdefghijklmnopqrst",
               "type": "string"
             }
@@ -2767,7 +2767,7 @@
             "schema": {
               "minLength": 20,
               "maxLength": 20,
-              "pattern": "^[a-z]+$",
+              "pattern": "^(?:[a-z]{20}|[a-f0-9]{20})$",
               "example": "abcdefghijklmnopqrst",
               "type": "string"
             }
@@ -2835,7 +2835,7 @@
             "schema": {
               "minLength": 20,
               "maxLength": 20,
-              "pattern": "^[a-z]+$",
+              "pattern": "^(?:[a-z]{20}|[a-f0-9]{20})$",
               "example": "abcdefghijklmnopqrst",
               "type": "string"
             }
@@ -2911,7 +2911,7 @@
             "schema": {
               "minLength": 20,
               "maxLength": 20,
-              "pattern": "^[a-z]+$",
+              "pattern": "^(?:[a-z]{20}|[a-f0-9]{20})$",
               "example": "abcdefghijklmnopqrst",
               "type": "string"
             }
@@ -2977,7 +2977,7 @@
             "schema": {
               "minLength": 20,
               "maxLength": 20,
-              "pattern": "^[a-z]+$",
+              "pattern": "^(?:[a-z]{20}|[a-f0-9]{20})$",
               "example": "abcdefghijklmnopqrst",
               "type": "string"
             }
@@ -3043,7 +3043,7 @@
             "schema": {
               "minLength": 20,
               "maxLength": 20,
-              "pattern": "^[a-z]+$",
+              "pattern": "^(?:[a-z]{20}|[a-f0-9]{20})$",
               "example": "abcdefghijklmnopqrst",
               "type": "string"
             }
@@ -3141,7 +3141,7 @@
             "schema": {
               "minLength": 20,
               "maxLength": 20,
-              "pattern": "^[a-z]+$",
+              "pattern": "^(?:[a-z]{20}|[a-f0-9]{20})$",
               "example": "abcdefghijklmnopqrst",
               "type": "string"
             }
@@ -3251,7 +3251,7 @@
             "schema": {
               "minLength": 20,
               "maxLength": 20,
-              "pattern": "^[a-z]+$",
+              "pattern": "^(?:[a-z]{20}|[a-f0-9]{20})$",
               "example": "abcdefghijklmnopqrst",
               "type": "string"
             }
@@ -3317,7 +3317,7 @@
             "schema": {
               "minLength": 20,
               "maxLength": 20,
-              "pattern": "^[a-z]+$",
+              "pattern": "^(?:[a-z]{20}|[a-f0-9]{20})$",
               "example": "abcdefghijklmnopqrst",
               "type": "string"
             }
@@ -3383,7 +3383,7 @@
             "schema": {
               "minLength": 20,
               "maxLength": 20,
-              "pattern": "^[a-z]+$",
+              "pattern": "^(?:[a-z]{20}|[a-f0-9]{20})$",
               "example": "abcdefghijklmnopqrst",
               "type": "string"
             }
@@ -3452,7 +3452,7 @@
             "schema": {
               "minLength": 20,
               "maxLength": 20,
-              "pattern": "^[a-z]+$",
+              "pattern": "^(?:[a-z]{20}|[a-f0-9]{20})$",
               "example": "abcdefghijklmnopqrst",
               "type": "string"
             }
@@ -3516,7 +3516,7 @@
             "schema": {
               "minLength": 20,
               "maxLength": 20,
-              "pattern": "^[a-z]+$",
+              "pattern": "^(?:[a-z]{20}|[a-f0-9]{20})$",
               "example": "abcdefghijklmnopqrst",
               "type": "string"
             }
@@ -3592,7 +3592,7 @@
             "schema": {
               "minLength": 20,
               "maxLength": 20,
-              "pattern": "^[a-z]+$",
+              "pattern": "^(?:[a-z]{20}|[a-f0-9]{20})$",
               "example": "abcdefghijklmnopqrst",
               "type": "string"
             }
@@ -3668,7 +3668,7 @@
             "schema": {
               "minLength": 20,
               "maxLength": 20,
-              "pattern": "^[a-z]+$",
+              "pattern": "^(?:[a-z]{20}|[a-f0-9]{20})$",
               "example": "abcdefghijklmnopqrst",
               "type": "string"
             }
@@ -3744,7 +3744,7 @@
             "schema": {
               "minLength": 20,
               "maxLength": 20,
-              "pattern": "^[a-z]+$",
+              "pattern": "^(?:[a-z]{20}|[a-f0-9]{20})$",
               "example": "abcdefghijklmnopqrst",
               "type": "string"
             }
@@ -3808,7 +3808,7 @@
             "schema": {
               "minLength": 20,
               "maxLength": 20,
-              "pattern": "^[a-z]+$",
+              "pattern": "^(?:[a-z]{20}|[a-f0-9]{20})$",
               "example": "abcdefghijklmnopqrst",
               "type": "string"
             }
@@ -3883,7 +3883,7 @@
             "schema": {
               "minLength": 20,
               "maxLength": 20,
-              "pattern": "^[a-z]+$",
+              "pattern": "^(?:[a-z]{20}|[a-f0-9]{20})$",
               "example": "abcdefghijklmnopqrst",
               "type": "string"
             }
@@ -3944,7 +3944,7 @@
             "schema": {
               "minLength": 20,
               "maxLength": 20,
-              "pattern": "^[a-z]+$",
+              "pattern": "^(?:[a-z]{20}|[a-f0-9]{20})$",
               "example": "abcdefghijklmnopqrst",
               "type": "string"
             }
@@ -4014,7 +4014,7 @@
             "schema": {
               "minLength": 20,
               "maxLength": 20,
-              "pattern": "^[a-z]+$",
+              "pattern": "^(?:[a-z]{20}|[a-f0-9]{20})$",
               "example": "abcdefghijklmnopqrst",
               "type": "string"
             }
@@ -4072,7 +4072,7 @@
             "schema": {
               "minLength": 20,
               "maxLength": 20,
-              "pattern": "^[a-z]+$",
+              "pattern": "^(?:[a-z]{20}|[a-f0-9]{20})$",
               "example": "abcdefghijklmnopqrst",
               "type": "string"
             }
@@ -4127,7 +4127,7 @@
             "schema": {
               "minLength": 20,
               "maxLength": 20,
-              "pattern": "^[a-z]+$",
+              "pattern": "^(?:[a-z]{20}|[a-f0-9]{20})$",
               "example": "abcdefghijklmnopqrst",
               "type": "string"
             }
@@ -4198,7 +4198,7 @@
             "schema": {
               "minLength": 20,
               "maxLength": 20,
-              "pattern": "^[a-z]+$",
+              "pattern": "^(?:[a-z]{20}|[a-f0-9]{20})$",
               "example": "abcdefghijklmnopqrst",
               "type": "string"
             }
@@ -4260,7 +4260,7 @@
             "schema": {
               "minLength": 20,
               "maxLength": 20,
-              "pattern": "^[a-z]+$",
+              "pattern": "^(?:[a-z]{20}|[a-f0-9]{20})$",
               "example": "abcdefghijklmnopqrst",
               "type": "string"
             }
@@ -4322,7 +4322,7 @@
             "schema": {
               "minLength": 20,
               "maxLength": 20,
-              "pattern": "^[a-z]+$",
+              "pattern": "^(?:[a-z]{20}|[a-f0-9]{20})$",
               "example": "abcdefghijklmnopqrst",
               "type": "string"
             }
@@ -4386,7 +4386,7 @@
             "schema": {
               "minLength": 20,
               "maxLength": 20,
-              "pattern": "^[a-z]+$",
+              "pattern": "^(?:[a-z]{20}|[a-f0-9]{20})$",
               "example": "abcdefghijklmnopqrst",
               "type": "string"
             }
@@ -4450,7 +4450,7 @@
             "schema": {
               "minLength": 20,
               "maxLength": 20,
-              "pattern": "^[a-z]+$",
+              "pattern": "^(?:[a-z]{20}|[a-f0-9]{20})$",
               "example": "abcdefghijklmnopqrst",
               "type": "string"
             }
@@ -4536,7 +4536,7 @@
             "schema": {
               "minLength": 20,
               "maxLength": 20,
-              "pattern": "^[a-z]+$",
+              "pattern": "^(?:[a-z]{20}|[a-f0-9]{20})$",
               "example": "abcdefghijklmnopqrst",
               "type": "string"
             }
@@ -4597,7 +4597,7 @@
             "schema": {
               "minLength": 20,
               "maxLength": 20,
-              "pattern": "^[a-z]+$",
+              "pattern": "^(?:[a-z]{20}|[a-f0-9]{20})$",
               "example": "abcdefghijklmnopqrst",
               "type": "string"
             }
@@ -4676,7 +4676,7 @@
             "schema": {
               "minLength": 20,
               "maxLength": 20,
-              "pattern": "^[a-z]+$",
+              "pattern": "^(?:[a-z]{20}|[a-f0-9]{20})$",
               "example": "abcdefghijklmnopqrst",
               "type": "string"
             }
@@ -4735,7 +4735,7 @@
             "schema": {
               "minLength": 20,
               "maxLength": 20,
-              "pattern": "^[a-z]+$",
+              "pattern": "^(?:[a-z]{20}|[a-f0-9]{20})$",
               "example": "abcdefghijklmnopqrst",
               "type": "string"
             }
@@ -4826,7 +4826,7 @@
             "schema": {
               "minLength": 20,
               "maxLength": 20,
-              "pattern": "^[a-z]+$",
+              "pattern": "^(?:[a-z]{20}|[a-f0-9]{20})$",
               "example": "abcdefghijklmnopqrst",
               "type": "string"
             }
@@ -4917,7 +4917,7 @@
             "schema": {
               "minLength": 20,
               "maxLength": 20,
-              "pattern": "^[a-z]+$",
+              "pattern": "^(?:[a-z]{20}|[a-f0-9]{20})$",
               "example": "abcdefghijklmnopqrst",
               "type": "string"
             }
@@ -4993,7 +4993,7 @@
             "schema": {
               "minLength": 20,
               "maxLength": 20,
-              "pattern": "^[a-z]+$",
+              "pattern": "^(?:[a-z]{20}|[a-f0-9]{20})$",
               "example": "abcdefghijklmnopqrst",
               "type": "string"
             }
@@ -5059,7 +5059,7 @@
             "schema": {
               "minLength": 20,
               "maxLength": 20,
-              "pattern": "^[a-z]+$",
+              "pattern": "^(?:[a-z]{20}|[a-f0-9]{20})$",
               "example": "abcdefghijklmnopqrst",
               "type": "string"
             }
@@ -5133,7 +5133,7 @@
             "schema": {
               "minLength": 20,
               "maxLength": 20,
-              "pattern": "^[a-z]+$",
+              "pattern": "^(?:[a-z]{20}|[a-f0-9]{20})$",
               "example": "abcdefghijklmnopqrst",
               "type": "string"
             }
@@ -5193,7 +5193,7 @@
             "schema": {
               "minLength": 20,
               "maxLength": 20,
-              "pattern": "^[a-z]+$",
+              "pattern": "^(?:[a-z]{20}|[a-f0-9]{20})$",
               "example": "abcdefghijklmnopqrst",
               "type": "string"
             }
@@ -5247,7 +5247,7 @@
             "schema": {
               "minLength": 20,
               "maxLength": 20,
-              "pattern": "^[a-z]+$",
+              "pattern": "^(?:[a-z]{20}|[a-f0-9]{20})$",
               "example": "abcdefghijklmnopqrst",
               "type": "string"
             }
@@ -5326,7 +5326,7 @@
             "schema": {
               "minLength": 20,
               "maxLength": 20,
-              "pattern": "^[a-z]+$",
+              "pattern": "^(?:[a-z]{20}|[a-f0-9]{20})$",
               "example": "abcdefghijklmnopqrst",
               "type": "string"
             }
@@ -5389,7 +5389,7 @@
             "schema": {
               "minLength": 20,
               "maxLength": 20,
-              "pattern": "^[a-z]+$",
+              "pattern": "^(?:[a-z]{20}|[a-f0-9]{20})$",
               "example": "abcdefghijklmnopqrst",
               "type": "string"
             }
@@ -5497,7 +5497,7 @@
             "schema": {
               "minLength": 20,
               "maxLength": 20,
-              "pattern": "^[a-z]+$",
+              "pattern": "^(?:[a-z]{20}|[a-f0-9]{20})$",
               "example": "abcdefghijklmnopqrst",
               "type": "string"
             }
@@ -5552,7 +5552,7 @@
             "schema": {
               "minLength": 20,
               "maxLength": 20,
-              "pattern": "^[a-z]+$",
+              "pattern": "^(?:[a-z]{20}|[a-f0-9]{20})$",
               "example": "abcdefghijklmnopqrst",
               "type": "string"
             }
@@ -5609,7 +5609,7 @@
             "schema": {
               "minLength": 20,
               "maxLength": 20,
-              "pattern": "^[a-z]+$",
+              "pattern": "^(?:[a-z]{20}|[a-f0-9]{20})$",
               "example": "abcdefghijklmnopqrst",
               "type": "string"
             }
@@ -5674,7 +5674,7 @@
             "schema": {
               "minLength": 20,
               "maxLength": 20,
-              "pattern": "^[a-z]+$",
+              "pattern": "^(?:[a-z]{20}|[a-f0-9]{20})$",
               "example": "abcdefghijklmnopqrst",
               "type": "string"
             }
@@ -5742,7 +5742,7 @@
             "schema": {
               "minLength": 20,
               "maxLength": 20,
-              "pattern": "^[a-z]+$",
+              "pattern": "^(?:[a-z]{20}|[a-f0-9]{20})$",
               "example": "abcdefghijklmnopqrst",
               "type": "string"
             }
@@ -5801,7 +5801,7 @@
             "schema": {
               "minLength": 20,
               "maxLength": 20,
-              "pattern": "^[a-z]+$",
+              "pattern": "^(?:[a-z]{20}|[a-f0-9]{20})$",
               "example": "abcdefghijklmnopqrst",
               "type": "string"
             }
@@ -5867,7 +5867,7 @@
             "schema": {
               "minLength": 20,
               "maxLength": 20,
-              "pattern": "^[a-z]+$",
+              "pattern": "^(?:[a-z]{20}|[a-f0-9]{20})$",
               "example": "abcdefghijklmnopqrst",
               "type": "string"
             }
@@ -5934,7 +5934,7 @@
             "schema": {
               "minLength": 20,
               "maxLength": 20,
-              "pattern": "^[a-z]+$",
+              "pattern": "^(?:[a-z]{20}|[a-f0-9]{20})$",
               "example": "abcdefghijklmnopqrst",
               "type": "string"
             }
@@ -5992,7 +5992,7 @@
             "schema": {
               "minLength": 20,
               "maxLength": 20,
-              "pattern": "^[a-z]+$",
+              "pattern": "^(?:[a-z]{20}|[a-f0-9]{20})$",
               "example": "abcdefghijklmnopqrst",
               "type": "string"
             }
@@ -6072,7 +6072,7 @@
             "schema": {
               "minLength": 20,
               "maxLength": 20,
-              "pattern": "^[a-z]+$",
+              "pattern": "^(?:[a-z]{20}|[a-f0-9]{20})$",
               "example": "abcdefghijklmnopqrst",
               "type": "string"
             }
@@ -6137,7 +6137,7 @@
             "schema": {
               "minLength": 20,
               "maxLength": 20,
-              "pattern": "^[a-z]+$",
+              "pattern": "^(?:[a-z]{20}|[a-f0-9]{20})$",
               "example": "abcdefghijklmnopqrst",
               "type": "string"
             }
@@ -6197,7 +6197,7 @@
             "schema": {
               "minLength": 20,
               "maxLength": 20,
-              "pattern": "^[a-z]+$",
+              "pattern": "^(?:[a-z]{20}|[a-f0-9]{20})$",
               "example": "abcdefghijklmnopqrst",
               "type": "string"
             }
@@ -6263,7 +6263,7 @@
             "schema": {
               "minLength": 20,
               "maxLength": 20,
-              "pattern": "^[a-z]+$",
+              "pattern": "^(?:[a-z]{20}|[a-f0-9]{20})$",
               "example": "abcdefghijklmnopqrst",
               "type": "string"
             }
@@ -6331,7 +6331,7 @@
             "schema": {
               "minLength": 20,
               "maxLength": 20,
-              "pattern": "^[a-z]+$",
+              "pattern": "^(?:[a-z]{20}|[a-f0-9]{20})$",
               "example": "abcdefghijklmnopqrst",
               "type": "string"
             }
@@ -6381,7 +6381,7 @@
             "schema": {
               "minLength": 20,
               "maxLength": 20,
-              "pattern": "^[a-z]+$",
+              "pattern": "^(?:[a-z]{20}|[a-f0-9]{20})$",
               "example": "abcdefghijklmnopqrst",
               "type": "string"
             }
@@ -6431,7 +6431,7 @@
             "schema": {
               "minLength": 20,
               "maxLength": 20,
-              "pattern": "^[a-z]+$",
+              "pattern": "^(?:[a-z]{20}|[a-f0-9]{20})$",
               "example": "abcdefghijklmnopqrst",
               "type": "string"
             }
@@ -6486,7 +6486,7 @@
             "schema": {
               "minLength": 20,
               "maxLength": 20,
-              "pattern": "^[a-z]+$",
+              "pattern": "^(?:[a-z]{20}|[a-f0-9]{20})$",
               "example": "abcdefghijklmnopqrst",
               "type": "string"
             }
@@ -6546,7 +6546,7 @@
             "schema": {
               "minLength": 20,
               "maxLength": 20,
-              "pattern": "^[a-z]+$",
+              "pattern": "^(?:[a-z]{20}|[a-f0-9]{20})$",
               "example": "abcdefghijklmnopqrst",
               "type": "string"
             }
@@ -6597,7 +6597,7 @@
             "schema": {
               "minLength": 20,
               "maxLength": 20,
-              "pattern": "^[a-z]+$",
+              "pattern": "^(?:[a-z]{20}|[a-f0-9]{20})$",
               "example": "abcdefghijklmnopqrst",
               "type": "string"
             }
@@ -6649,7 +6649,7 @@
             "schema": {
               "minLength": 20,
               "maxLength": 20,
-              "pattern": "^[a-z]+$",
+              "pattern": "^(?:[a-z]{20}|[a-f0-9]{20})$",
               "example": "abcdefghijklmnopqrst",
               "type": "string"
             }
@@ -6706,7 +6706,7 @@
             "schema": {
               "minLength": 20,
               "maxLength": 20,
-              "pattern": "^[a-z]+$",
+              "pattern": "^(?:[a-z]{20}|[a-f0-9]{20})$",
               "example": "abcdefghijklmnopqrst",
               "type": "string"
             }
@@ -6797,7 +6797,7 @@
             "schema": {
               "minLength": 20,
               "maxLength": 20,
-              "pattern": "^[a-z]+$",
+              "pattern": "^(?:[a-z]{20}|[a-f0-9]{20})$",
               "example": "abcdefghijklmnopqrst",
               "type": "string"
             }
@@ -6846,7 +6846,7 @@
             "schema": {
               "minLength": 20,
               "maxLength": 20,
-              "pattern": "^[a-z]+$",
+              "pattern": "^(?:[a-z]{20}|[a-f0-9]{20})$",
               "example": "abcdefghijklmnopqrst",
               "type": "string"
             }
@@ -6895,7 +6895,7 @@
             "schema": {
               "minLength": 20,
               "maxLength": 20,
-              "pattern": "^[a-z]+$",
+              "pattern": "^(?:[a-z]{20}|[a-f0-9]{20})$",
               "example": "abcdefghijklmnopqrst",
               "type": "string"
             }
@@ -6940,7 +6940,7 @@
             "schema": {
               "minLength": 20,
               "maxLength": 20,
-              "pattern": "^[a-z]+$",
+              "pattern": "^(?:[a-z]{20}|[a-f0-9]{20})$",
               "example": "abcdefghijklmnopqrst",
               "type": "string"
             }
@@ -6999,7 +6999,7 @@
             "schema": {
               "minLength": 20,
               "maxLength": 20,
-              "pattern": "^[a-z]+$",
+              "pattern": "^(?:[a-z]{20}|[a-f0-9]{20})$",
               "example": "abcdefghijklmnopqrst",
               "type": "string"
             }
@@ -7069,7 +7069,7 @@
             "schema": {
               "minLength": 20,
               "maxLength": 20,
-              "pattern": "^[a-z]+$",
+              "pattern": "^(?:[a-z]{20}|[a-f0-9]{20})$",
               "example": "abcdefghijklmnopqrst",
               "type": "string"
             }
@@ -7121,7 +7121,7 @@
             "schema": {
               "minLength": 20,
               "maxLength": 20,
-              "pattern": "^[a-z]+$",
+              "pattern": "^(?:[a-z]{20}|[a-f0-9]{20})$",
               "example": "abcdefghijklmnopqrst",
               "type": "string"
             }
@@ -7223,7 +7223,7 @@
             "schema": {
               "minLength": 20,
               "maxLength": 20,
-              "pattern": "^[a-z]+$",
+              "pattern": "^(?:[a-z]{20}|[a-f0-9]{20})$",
               "example": "abcdefghijklmnopqrst",
               "type": "string"
             }
@@ -7293,7 +7293,7 @@
             "schema": {
               "minLength": 20,
               "maxLength": 20,
-              "pattern": "^[a-z]+$",
+              "pattern": "^(?:[a-z]{20}|[a-f0-9]{20})$",
               "example": "abcdefghijklmnopqrst",
               "type": "string"
             }
@@ -7356,7 +7356,7 @@
             "schema": {
               "minLength": 20,
               "maxLength": 20,
-              "pattern": "^[a-z]+$",
+              "pattern": "^(?:[a-z]{20}|[a-f0-9]{20})$",
               "example": "abcdefghijklmnopqrst",
               "type": "string"
             }
@@ -7409,7 +7409,7 @@
             "schema": {
               "minLength": 20,
               "maxLength": 20,
-              "pattern": "^[a-z]+$",
+              "pattern": "^(?:[a-z]{20}|[a-f0-9]{20})$",
               "example": "abcdefghijklmnopqrst",
               "type": "string"
             }
@@ -7482,7 +7482,7 @@
             "schema": {
               "minLength": 20,
               "maxLength": 20,
-              "pattern": "^[a-z]+$",
+              "pattern": "^(?:[a-z]{20}|[a-f0-9]{20})$",
               "example": "abcdefghijklmnopqrst",
               "type": "string"
             }
@@ -7551,7 +7551,7 @@
             "schema": {
               "minLength": 20,
               "maxLength": 20,
-              "pattern": "^[a-z]+$",
+              "pattern": "^(?:[a-z]{20}|[a-f0-9]{20})$",
               "example": "abcdefghijklmnopqrst",
               "type": "string"
             }
@@ -7625,7 +7625,7 @@
             "schema": {
               "minLength": 20,
               "maxLength": 20,
-              "pattern": "^[a-z]+$",
+              "pattern": "^(?:[a-z]{20}|[a-f0-9]{20})$",
               "example": "abcdefghijklmnopqrst",
               "type": "string"
             }
@@ -7690,7 +7690,7 @@
             "schema": {
               "minLength": 20,
               "maxLength": 20,
-              "pattern": "^[a-z]+$",
+              "pattern": "^(?:[a-z]{20}|[a-f0-9]{20})$",
               "example": "abcdefghijklmnopqrst",
               "type": "string"
             }
@@ -7748,7 +7748,7 @@
             "schema": {
               "minLength": 20,
               "maxLength": 20,
-              "pattern": "^[a-z]+$",
+              "pattern": "^(?:[a-z]{20}|[a-f0-9]{20})$",
               "example": "abcdefghijklmnopqrst",
               "type": "string"
             }
@@ -7818,7 +7818,7 @@
             "schema": {
               "minLength": 20,
               "maxLength": 20,
-              "pattern": "^[a-z]+$",
+              "pattern": "^(?:[a-z]{20}|[a-f0-9]{20})$",
               "example": "abcdefghijklmnopqrst",
               "type": "string"
             }
@@ -7888,7 +7888,7 @@
             "schema": {
               "minLength": 20,
               "maxLength": 20,
-              "pattern": "^[a-z]+$",
+              "pattern": "^(?:[a-z]{20}|[a-f0-9]{20})$",
               "example": "abcdefghijklmnopqrst",
               "type": "string"
             }
@@ -7952,7 +7952,7 @@
             "schema": {
               "minLength": 20,
               "maxLength": 20,
-              "pattern": "^[a-z]+$",
+              "pattern": "^(?:[a-z]{20}|[a-f0-9]{20})$",
               "example": "abcdefghijklmnopqrst",
               "type": "string"
             }
@@ -8020,7 +8020,7 @@
             "schema": {
               "minLength": 20,
               "maxLength": 20,
-              "pattern": "^[a-z]+$",
+              "pattern": "^(?:[a-z]{20}|[a-f0-9]{20})$",
               "example": "abcdefghijklmnopqrst",
               "type": "string"
             }
@@ -8094,7 +8094,7 @@
             "schema": {
               "minLength": 20,
               "maxLength": 20,
-              "pattern": "^[a-z]+$",
+              "pattern": "^(?:[a-z]{20}|[a-f0-9]{20})$",
               "example": "abcdefghijklmnopqrst",
               "type": "string"
             }
@@ -8163,7 +8163,7 @@
             "schema": {
               "minLength": 20,
               "maxLength": 20,
-              "pattern": "^[a-z]+$",
+              "pattern": "^(?:[a-z]{20}|[a-f0-9]{20})$",
               "example": "abcdefghijklmnopqrst",
               "type": "string"
             }
@@ -8232,7 +8232,7 @@
             "schema": {
               "minLength": 20,
               "maxLength": 20,
-              "pattern": "^[a-z]+$",
+              "pattern": "^(?:[a-z]{20}|[a-f0-9]{20})$",
               "example": "abcdefghijklmnopqrst",
               "type": "string"
             }
@@ -8291,7 +8291,7 @@
             "schema": {
               "minLength": 20,
               "maxLength": 20,
-              "pattern": "^[a-z]+$",
+              "pattern": "^(?:[a-z]{20}|[a-f0-9]{20})$",
               "example": "abcdefghijklmnopqrst",
               "type": "string"
             }
@@ -8349,7 +8349,7 @@
             "schema": {
               "minLength": 20,
               "maxLength": 20,
-              "pattern": "^[a-z]+$",
+              "pattern": "^(?:[a-z]{20}|[a-f0-9]{20})$",
               "example": "abcdefghijklmnopqrst",
               "type": "string"
             }
@@ -8420,7 +8420,7 @@
             "schema": {
               "minLength": 20,
               "maxLength": 20,
-              "pattern": "^[a-z]+$",
+              "pattern": "^(?:[a-z]{20}|[a-f0-9]{20})$",
               "example": "abcdefghijklmnopqrst",
               "type": "string"
             }
@@ -8479,7 +8479,7 @@
             "schema": {
               "minLength": 20,
               "maxLength": 20,
-              "pattern": "^[a-z]+$",
+              "pattern": "^(?:[a-z]{20}|[a-f0-9]{20})$",
               "example": "abcdefghijklmnopqrst",
               "type": "string"
             }
@@ -8548,7 +8548,7 @@
             "schema": {
               "minLength": 20,
               "maxLength": 20,
-              "pattern": "^[a-z]+$",
+              "pattern": "^(?:[a-z]{20}|[a-f0-9]{20})$",
               "example": "abcdefghijklmnopqrst",
               "type": "string"
             }
@@ -8612,7 +8612,7 @@
             "schema": {
               "minLength": 20,
               "maxLength": 20,
-              "pattern": "^[a-z]+$",
+              "pattern": "^(?:[a-z]{20}|[a-f0-9]{20})$",
               "example": "abcdefghijklmnopqrst",
               "type": "string"
             }
@@ -8666,7 +8666,7 @@
             "schema": {
               "minLength": 20,
               "maxLength": 20,
-              "pattern": "^[a-z]+$",
+              "pattern": "^(?:[a-z]{20}|[a-f0-9]{20})$",
               "example": "abcdefghijklmnopqrst",
               "type": "string"
             }
@@ -8730,7 +8730,7 @@
             "schema": {
               "minLength": 20,
               "maxLength": 20,
-              "pattern": "^[a-z]+$",
+              "pattern": "^(?:[a-z]{20}|[a-f0-9]{20})$",
               "example": "abcdefghijklmnopqrst",
               "type": "string"
             }
@@ -8784,7 +8784,7 @@
             "schema": {
               "minLength": 20,
               "maxLength": 20,
-              "pattern": "^[a-z]+$",
+              "pattern": "^(?:[a-z]{20}|[a-f0-9]{20})$",
               "example": "abcdefghijklmnopqrst",
               "type": "string"
             }
@@ -8842,7 +8842,7 @@
             "schema": {
               "minLength": 20,
               "maxLength": 20,
-              "pattern": "^[a-z]+$",
+              "pattern": "^(?:[a-z]{20}|[a-f0-9]{20})$",
               "example": "abcdefghijklmnopqrst",
               "type": "string"
             }
@@ -8900,7 +8900,7 @@
             "schema": {
               "minLength": 20,
               "maxLength": 20,
-              "pattern": "^[a-z]+$",
+              "pattern": "^(?:[a-z]{20}|[a-f0-9]{20})$",
               "example": "abcdefghijklmnopqrst",
               "type": "string"
             }
@@ -8971,7 +8971,7 @@
             "schema": {
               "minLength": 20,
               "maxLength": 20,
-              "pattern": "^[a-z]+$",
+              "pattern": "^(?:[a-z]{20}|[a-f0-9]{20})$",
               "example": "abcdefghijklmnopqrst",
               "type": "string"
             }
@@ -9034,7 +9034,7 @@
             "schema": {
               "minLength": 20,
               "maxLength": 20,
-              "pattern": "^[a-z]+$",
+              "pattern": "^(?:[a-z]{20}|[a-f0-9]{20})$",
               "example": "abcdefghijklmnopqrst",
               "type": "string"
             }
@@ -9183,7 +9183,7 @@
             "schema": {
               "minLength": 20,
               "maxLength": 20,
-              "pattern": "^[a-z]+$",
+              "pattern": "^(?:[a-z]{20}|[a-f0-9]{20})$",
               "example": "abcdefghijklmnopqrst",
               "type": "string"
             }
@@ -9261,7 +9261,7 @@
             "schema": {
               "minLength": 20,
               "maxLength": 20,
-              "pattern": "^[a-z]+$",
+              "pattern": "^(?:[a-z]{20}|[a-f0-9]{20})$",
               "example": "abcdefghijklmnopqrst",
               "type": "string"
             }
@@ -9315,7 +9315,7 @@
             "schema": {
               "minLength": 20,
               "maxLength": 20,
-              "pattern": "^[a-z]+$",
+              "pattern": "^(?:[a-z]{20}|[a-f0-9]{20})$",
               "example": "abcdefghijklmnopqrst",
               "type": "string"
             }
@@ -9415,7 +9415,7 @@
             "schema": {
               "minLength": 20,
               "maxLength": 20,
-              "pattern": "^[a-z]+$",
+              "pattern": "^(?:[a-z]{20}|[a-f0-9]{20})$",
               "example": "abcdefghijklmnopqrst",
               "type": "string"
             }
@@ -9485,7 +9485,7 @@
             "schema": {
               "minLength": 20,
               "maxLength": 20,
-              "pattern": "^[a-z]+$",
+              "pattern": "^(?:[a-z]{20}|[a-f0-9]{20})$",
               "example": "abcdefghijklmnopqrst",
               "type": "string"
             }
@@ -9634,7 +9634,7 @@
             "schema": {
               "minLength": 20,
               "maxLength": 20,
-              "pattern": "^[a-z]+$",
+              "pattern": "^(?:[a-z]{20}|[a-f0-9]{20})$",
               "example": "abcdefghijklmnopqrst",
               "type": "string"
             }
@@ -9699,7 +9699,7 @@
             "schema": {
               "minLength": 20,
               "maxLength": 20,
-              "pattern": "^[a-z]+$",
+              "pattern": "^(?:[a-z]{20}|[a-f0-9]{20})$",
               "example": "abcdefghijklmnopqrst",
               "type": "string"
             }
@@ -9770,7 +9770,7 @@
             "schema": {
               "minLength": 20,
               "maxLength": 20,
-              "pattern": "^[a-z]+$",
+              "pattern": "^(?:[a-z]{20}|[a-f0-9]{20})$",
               "example": "abcdefghijklmnopqrst",
               "type": "string"
             }
@@ -9833,7 +9833,7 @@
             "schema": {
               "minLength": 20,
               "maxLength": 20,
-              "pattern": "^[a-z]+$",
+              "pattern": "^(?:[a-z]{20}|[a-f0-9]{20})$",
               "example": "abcdefghijklmnopqrst",
               "type": "string"
             }
@@ -9884,7 +9884,7 @@
             "schema": {
               "minLength": 20,
               "maxLength": 20,
-              "pattern": "^[a-z]+$",
+              "pattern": "^(?:[a-z]{20}|[a-f0-9]{20})$",
               "example": "abcdefghijklmnopqrst",
               "type": "string"
             }
@@ -9950,7 +9950,7 @@
             "schema": {
               "minLength": 20,
               "maxLength": 20,
-              "pattern": "^[a-z]+$",
+              "pattern": "^(?:[a-z]{20}|[a-f0-9]{20})$",
               "example": "abcdefghijklmnopqrst",
               "type": "string"
             }
@@ -10003,7 +10003,7 @@
             "schema": {
               "minLength": 20,
               "maxLength": 20,
-              "pattern": "^[a-z]+$",
+              "pattern": "^(?:[a-z]{20}|[a-f0-9]{20})$",
               "example": "abcdefghijklmnopqrst",
               "type": "string"
             }
@@ -10056,7 +10056,7 @@
             "schema": {
               "minLength": 20,
               "maxLength": 20,
-              "pattern": "^[a-z]+$",
+              "pattern": "^(?:[a-z]{20}|[a-f0-9]{20})$",
               "example": "abcdefghijklmnopqrst",
               "type": "string"
             }
@@ -10107,7 +10107,7 @@
             "schema": {
               "minLength": 20,
               "maxLength": 20,
-              "pattern": "^[a-z]+$",
+              "pattern": "^(?:[a-z]{20}|[a-f0-9]{20})$",
               "example": "abcdefghijklmnopqrst",
               "type": "string"
             }
@@ -10173,7 +10173,7 @@
             "schema": {
               "minLength": 20,
               "maxLength": 20,
-              "pattern": "^[a-z]+$",
+              "pattern": "^(?:[a-z]{20}|[a-f0-9]{20})$",
               "example": "abcdefghijklmnopqrst",
               "type": "string"
             }
@@ -10228,7 +10228,7 @@
             "schema": {
               "minLength": 20,
               "maxLength": 20,
-              "pattern": "^[a-z]+$",
+              "pattern": "^(?:[a-z]{20}|[a-f0-9]{20})$",
               "example": "abcdefghijklmnopqrst",
               "type": "string"
             }
@@ -10289,7 +10289,7 @@
             "schema": {
               "minLength": 20,
               "maxLength": 20,
-              "pattern": "^[a-z]+$",
+              "pattern": "^(?:[a-z]{20}|[a-f0-9]{20})$",
               "example": "abcdefghijklmnopqrst",
               "type": "string"
             }
@@ -10359,7 +10359,7 @@
             "schema": {
               "minLength": 20,
               "maxLength": 20,
-              "pattern": "^[a-z]+$",
+              "pattern": "^(?:[a-z]{20}|[a-f0-9]{20})$",
               "example": "abcdefghijklmnopqrst",
               "type": "string"
             }
@@ -10417,7 +10417,7 @@
             "schema": {
               "minLength": 20,
               "maxLength": 20,
-              "pattern": "^[a-z]+$",
+              "pattern": "^(?:[a-z]{20}|[a-f0-9]{20})$",
               "example": "abcdefghijklmnopqrst",
               "type": "string"
             }
@@ -10485,7 +10485,7 @@
             "schema": {
               "minLength": 20,
               "maxLength": 20,
-              "pattern": "^[a-z]+$",
+              "pattern": "^(?:[a-z]{20}|[a-f0-9]{20})$",
               "example": "abcdefghijklmnopqrst",
               "type": "string"
             }
@@ -10555,7 +10555,7 @@
             "schema": {
               "minLength": 20,
               "maxLength": 20,
-              "pattern": "^[a-z]+$",
+              "pattern": "^(?:[a-z]{20}|[a-f0-9]{20})$",
               "example": "abcdefghijklmnopqrst",
               "type": "string"
             }
@@ -10603,7 +10603,7 @@
             "schema": {
               "minLength": 20,
               "maxLength": 20,
-              "pattern": "^[a-z]+$",
+              "pattern": "^(?:[a-z]{20}|[a-f0-9]{20})$",
               "example": "abcdefghijklmnopqrst",
               "type": "string"
             }
@@ -10656,7 +10656,7 @@
             "schema": {
               "minLength": 20,
               "maxLength": 20,
-              "pattern": "^[a-z]+$",
+              "pattern": "^(?:[a-z]{20}|[a-f0-9]{20})$",
               "example": "abcdefghijklmnopqrst",
               "type": "string"
             }
@@ -10702,7 +10702,7 @@
             "schema": {
               "minLength": 20,
               "maxLength": 20,
-              "pattern": "^[a-z]+$",
+              "pattern": "^(?:[a-z]{20}|[a-f0-9]{20})$",
               "example": "abcdefghijklmnopqrst",
               "type": "string"
             }
@@ -10785,7 +10785,7 @@
             "schema": {
               "minLength": 20,
               "maxLength": 20,
-              "pattern": "^[a-z]+$",
+              "pattern": "^(?:[a-z]{20}|[a-f0-9]{20})$",
               "example": "abcdefghijklmnopqrst",
               "type": "string"
             }
@@ -10845,7 +10845,7 @@
             "schema": {
               "minLength": 20,
               "maxLength": 20,
-              "pattern": "^[a-z]+$",
+              "pattern": "^(?:[a-z]{20}|[a-f0-9]{20})$",
               "example": "abcdefghijklmnopqrst",
               "type": "string"
             }
@@ -10914,7 +10914,7 @@
             "schema": {
               "minLength": 20,
               "maxLength": 20,
-              "pattern": "^[a-z]+$",
+              "pattern": "^(?:[a-z]{20}|[a-f0-9]{20})$",
               "example": "abcdefghijklmnopqrst",
               "type": "string"
             }
@@ -11008,7 +11008,7 @@
             "schema": {
               "minLength": 20,
               "maxLength": 20,
-              "pattern": "^[a-z]+$",
+              "pattern": "^(?:[a-z]{20}|[a-f0-9]{20})$",
               "example": "abcdefghijklmnopqrst",
               "type": "string"
             }
@@ -11079,7 +11079,7 @@
             "schema": {
               "minLength": 20,
               "maxLength": 20,
-              "pattern": "^[a-z]+$",
+              "pattern": "^(?:[a-z]{20}|[a-f0-9]{20})$",
               "example": "abcdefghijklmnopqrst",
               "type": "string"
             }
@@ -11139,7 +11139,7 @@
             "schema": {
               "minLength": 20,
               "maxLength": 20,
-              "pattern": "^[a-z]+$",
+              "pattern": "^(?:[a-z]{20}|[a-f0-9]{20})$",
               "example": "abcdefghijklmnopqrst",
               "type": "string"
             }
@@ -11209,7 +11209,7 @@
             "schema": {
               "minLength": 20,
               "maxLength": 20,
-              "pattern": "^[a-z]+$",
+              "pattern": "^(?:[a-z]{20}|[a-f0-9]{20})$",
               "example": "abcdefghijklmnopqrst",
               "type": "string"
             }
@@ -11275,7 +11275,7 @@
             "schema": {
               "minLength": 20,
               "maxLength": 20,
-              "pattern": "^[a-z]+$",
+              "pattern": "^(?:[a-z]{20}|[a-f0-9]{20})$",
               "example": "abcdefghijklmnopqrst",
               "type": "string"
             }
@@ -11345,7 +11345,7 @@
             "schema": {
               "minLength": 20,
               "maxLength": 20,
-              "pattern": "^[a-z]+$",
+              "pattern": "^(?:[a-z]{20}|[a-f0-9]{20})$",
               "example": "abcdefghijklmnopqrst",
               "type": "string"
             }
@@ -11406,7 +11406,7 @@
             "schema": {
               "minLength": 20,
               "maxLength": 20,
-              "pattern": "^[a-z]+$",
+              "pattern": "^(?:[a-z]{20}|[a-f0-9]{20})$",
               "example": "abcdefghijklmnopqrst",
               "type": "string"
             }
@@ -11483,7 +11483,7 @@
             "schema": {
               "minLength": 20,
               "maxLength": 20,
-              "pattern": "^[a-z]+$",
+              "pattern": "^(?:[a-z]{20}|[a-f0-9]{20})$",
               "example": "abcdefghijklmnopqrst",
               "type": "string"
             }
@@ -11574,7 +11574,7 @@
             "schema": {
               "minLength": 20,
               "maxLength": 20,
-              "pattern": "^[a-z]+$",
+              "pattern": "^(?:[a-z]{20}|[a-f0-9]{20})$",
               "example": "abcdefghijklmnopqrst",
               "type": "string"
             }
@@ -12029,7 +12029,7 @@
             "schema": {
               "minLength": 20,
               "maxLength": 20,
-              "pattern": "^[a-z]+$",
+              "pattern": "^(?:[a-z]{20}|[a-f0-9]{20})$",
               "example": "abcdefghijklmnopqrst",
               "type": "string"
             }
@@ -12162,7 +12162,7 @@
             "schema": {
               "minLength": 20,
               "maxLength": 20,
-              "pattern": "^[a-z]+$",
+              "pattern": "^(?:[a-z]{20}|[a-f0-9]{20})$",
               "example": "abcdefghijklmnopqrst",
               "type": "string"
             }
@@ -12315,7 +12315,7 @@
             "schema": {
               "minLength": 20,
               "maxLength": 20,
-              "pattern": "^[a-z]+$",
+              "pattern": "^(?:[a-z]{20}|[a-f0-9]{20})$",
               "example": "abcdefghijklmnopqrst",
               "type": "string"
             }
@@ -12468,7 +12468,7 @@
             "schema": {
               "minLength": 20,
               "maxLength": 20,
-              "pattern": "^[a-z]+$",
+              "pattern": "^(?:[a-z]{20}|[a-f0-9]{20})$",
               "example": "abcdefghijklmnopqrst",
               "type": "string"
             }
@@ -12621,7 +12621,7 @@
             "schema": {
               "minLength": 20,
               "maxLength": 20,
-              "pattern": "^[a-z]+$",
+              "pattern": "^(?:[a-z]{20}|[a-f0-9]{20})$",
               "example": "abcdefghijklmnopqrst",
               "type": "string"
             }
@@ -12805,7 +12805,7 @@
             "schema": {
               "minLength": 20,
               "maxLength": 20,
-              "pattern": "^[a-z]+$",
+              "pattern": "^(?:[a-z]{20}|[a-f0-9]{20})$",
               "example": "abcdefghijklmnopqrst",
               "type": "string"
             }
@@ -12989,7 +12989,7 @@
             "schema": {
               "minLength": 20,
               "maxLength": 20,
-              "pattern": "^[a-z]+$",
+              "pattern": "^(?:[a-z]{20}|[a-f0-9]{20})$",
               "example": "abcdefghijklmnopqrst",
               "type": "string"
             }
@@ -13173,7 +13173,7 @@
             "schema": {
               "minLength": 20,
               "maxLength": 20,
-              "pattern": "^[a-z]+$",
+              "pattern": "^(?:[a-z]{20}|[a-f0-9]{20})$",
               "example": "abcdefghijklmnopqrst",
               "type": "string"
             }
@@ -13357,7 +13357,7 @@
             "schema": {
               "minLength": 20,
               "maxLength": 20,
-              "pattern": "^[a-z]+$",
+              "pattern": "^(?:[a-z]{20}|[a-f0-9]{20})$",
               "example": "abcdefghijklmnopqrst",
               "type": "string"
             }
@@ -13509,7 +13509,7 @@
             "schema": {
               "minLength": 20,
               "maxLength": 20,
-              "pattern": "^[a-z]+$",
+              "pattern": "^(?:[a-z]{20}|[a-f0-9]{20})$",
               "example": "abcdefghijklmnopqrst",
               "type": "string"
             }
@@ -13634,7 +13634,7 @@
             "schema": {
               "minLength": 20,
               "maxLength": 20,
-              "pattern": "^[a-z]+$",
+              "pattern": "^(?:[a-z]{20}|[a-f0-9]{20})$",
               "example": "abcdefghijklmnopqrst",
               "type": "string"
             }
@@ -13786,7 +13786,7 @@
             "schema": {
               "minLength": 20,
               "maxLength": 20,
-              "pattern": "^[a-z]+$",
+              "pattern": "^(?:[a-z]{20}|[a-f0-9]{20})$",
               "example": "abcdefghijklmnopqrst",
               "type": "string"
             }
@@ -13929,7 +13929,7 @@
             "schema": {
               "minLength": 20,
               "maxLength": 20,
-              "pattern": "^[a-z]+$",
+              "pattern": "^(?:[a-z]{20}|[a-f0-9]{20})$",
               "example": "abcdefghijklmnopqrst",
               "type": "string"
             }
@@ -14054,7 +14054,7 @@
             "schema": {
               "minLength": 20,
               "maxLength": 20,
-              "pattern": "^[a-z]+$",
+              "pattern": "^(?:[a-z]{20}|[a-f0-9]{20})$",
               "example": "abcdefghijklmnopqrst",
               "type": "string"
             }
@@ -14152,7 +14152,7 @@
             "schema": {
               "minLength": 20,
               "maxLength": 20,
-              "pattern": "^[a-z]+$",
+              "pattern": "^(?:[a-z]{20}|[a-f0-9]{20})$",
               "example": "abcdefghijklmnopqrst",
               "type": "string"
             }
@@ -14250,7 +14250,7 @@
             "schema": {
               "minLength": 20,
               "maxLength": 20,
-              "pattern": "^[a-z]+$",
+              "pattern": "^(?:[a-z]{20}|[a-f0-9]{20})$",
               "example": "abcdefghijklmnopqrst",
               "type": "string"
             }
@@ -14358,7 +14358,7 @@
             "schema": {
               "minLength": 20,
               "maxLength": 20,
-              "pattern": "^[a-z]+$",
+              "pattern": "^(?:[a-z]{20}|[a-f0-9]{20})$",
               "example": "abcdefghijklmnopqrst",
               "type": "string"
             }
@@ -14478,7 +14478,7 @@
             "schema": {
               "minLength": 20,
               "maxLength": 20,
-              "pattern": "^[a-z]+$",
+              "pattern": "^(?:[a-z]{20}|[a-f0-9]{20})$",
               "example": "abcdefghijklmnopqrst",
               "type": "string"
             }
@@ -14596,7 +14596,7 @@
             "schema": {
               "minLength": 20,
               "maxLength": 20,
-              "pattern": "^[a-z]+$",
+              "pattern": "^(?:[a-z]{20}|[a-f0-9]{20})$",
               "example": "abcdefghijklmnopqrst",
               "type": "string"
             }
@@ -14760,7 +14760,7 @@
             "schema": {
               "minLength": 20,
               "maxLength": 20,
-              "pattern": "^[a-z]+$",
+              "pattern": "^(?:[a-z]{20}|[a-f0-9]{20})$",
               "example": "abcdefghijklmnopqrst",
               "type": "string"
             }
@@ -14846,7 +14846,7 @@
             "schema": {
               "minLength": 20,
               "maxLength": 20,
-              "pattern": "^[a-z]+$",
+              "pattern": "^(?:[a-z]{20}|[a-f0-9]{20})$",
               "example": "abcdefghijklmnopqrst",
               "type": "string"
             }
@@ -14959,7 +14959,7 @@
             "schema": {
               "minLength": 20,
               "maxLength": 20,
-              "pattern": "^[a-z]+$",
+              "pattern": "^(?:[a-z]{20}|[a-f0-9]{20})$",
               "example": "abcdefghijklmnopqrst",
               "type": "string"
             }
@@ -15066,7 +15066,7 @@
             "schema": {
               "minLength": 20,
               "maxLength": 20,
-              "pattern": "^[a-z]+$",
+              "pattern": "^(?:[a-z]{20}|[a-f0-9]{20})$",
               "example": "abcdefghijklmnopqrst",
               "type": "string"
             }
@@ -15158,7 +15158,7 @@
             "schema": {
               "minLength": 20,
               "maxLength": 20,
-              "pattern": "^[a-z]+$",
+              "pattern": "^(?:[a-z]{20}|[a-f0-9]{20})$",
               "example": "abcdefghijklmnopqrst",
               "type": "string"
             }
@@ -15239,7 +15239,7 @@
             "schema": {
               "minLength": 20,
               "maxLength": 20,
-              "pattern": "^[a-z]+$",
+              "pattern": "^(?:[a-z]{20}|[a-f0-9]{20})$",
               "example": "abcdefghijklmnopqrst",
               "type": "string"
             }
@@ -15347,7 +15347,7 @@
             "schema": {
               "minLength": 20,
               "maxLength": 20,
-              "pattern": "^[a-z]+$",
+              "pattern": "^(?:[a-z]{20}|[a-f0-9]{20})$",
               "example": "abcdefghijklmnopqrst",
               "type": "string"
             }
@@ -15446,7 +15446,7 @@
             "schema": {
               "minLength": 20,
               "maxLength": 20,
-              "pattern": "^[a-z]+$",
+              "pattern": "^(?:[a-z]{20}|[a-f0-9]{20})$",
               "example": "abcdefghijklmnopqrst",
               "type": "string"
             }
@@ -15565,7 +15565,7 @@
             "schema": {
               "minLength": 20,
               "maxLength": 20,
-              "pattern": "^[a-z]+$",
+              "pattern": "^(?:[a-z]{20}|[a-f0-9]{20})$",
               "example": "abcdefghijklmnopqrst",
               "type": "string"
             }
@@ -15654,7 +15654,7 @@
             "schema": {
               "minLength": 20,
               "maxLength": 20,
-              "pattern": "^[a-z]+$",
+              "pattern": "^(?:[a-z]{20}|[a-f0-9]{20})$",
               "example": "abcdefghijklmnopqrst",
               "type": "string"
             }
@@ -15746,7 +15746,7 @@
             "schema": {
               "minLength": 20,
               "maxLength": 20,
-              "pattern": "^[a-z]+$",
+              "pattern": "^(?:[a-z]{20}|[a-f0-9]{20})$",
               "example": "abcdefghijklmnopqrst",
               "type": "string"
             }
@@ -15885,7 +15885,7 @@
             "schema": {
               "minLength": 20,
               "maxLength": 20,
-              "pattern": "^[a-z]+$",
+              "pattern": "^(?:[a-z]{20}|[a-f0-9]{20})$",
               "example": "abcdefghijklmnopqrst",
               "type": "string"
             }
@@ -15993,7 +15993,7 @@
             "schema": {
               "minLength": 20,
               "maxLength": 20,
-              "pattern": "^[a-z]+$",
+              "pattern": "^(?:[a-z]{20}|[a-f0-9]{20})$",
               "example": "abcdefghijklmnopqrst",
               "type": "string"
             }
@@ -16101,7 +16101,7 @@
             "schema": {
               "minLength": 20,
               "maxLength": 20,
-              "pattern": "^[a-z]+$",
+              "pattern": "^(?:[a-z]{20}|[a-f0-9]{20})$",
               "example": "abcdefghijklmnopqrst",
               "type": "string"
             }
@@ -16228,7 +16228,7 @@
             "schema": {
               "minLength": 20,
               "maxLength": 20,
-              "pattern": "^[a-z]+$",
+              "pattern": "^(?:[a-z]{20}|[a-f0-9]{20})$",
               "example": "abcdefghijklmnopqrst",
               "type": "string"
             }
@@ -16330,7 +16330,7 @@
             "schema": {
               "minLength": 20,
               "maxLength": 20,
-              "pattern": "^[a-z]+$",
+              "pattern": "^(?:[a-z]{20}|[a-f0-9]{20})$",
               "example": "abcdefghijklmnopqrst",
               "type": "string"
             }
@@ -16411,7 +16411,7 @@
             "schema": {
               "minLength": 20,
               "maxLength": 20,
-              "pattern": "^[a-z]+$",
+              "pattern": "^(?:[a-z]{20}|[a-f0-9]{20})$",
               "example": "abcdefghijklmnopqrst",
               "type": "string"
             }
@@ -16485,7 +16485,7 @@
             "schema": {
               "minLength": 20,
               "maxLength": 20,
-              "pattern": "^[a-z]+$",
+              "pattern": "^(?:[a-z]{20}|[a-f0-9]{20})$",
               "example": "abcdefghijklmnopqrst",
               "type": "string"
             }
@@ -16565,7 +16565,7 @@
             "schema": {
               "minLength": 20,
               "maxLength": 20,
-              "pattern": "^[a-z]+$",
+              "pattern": "^(?:[a-z]{20}|[a-f0-9]{20})$",
               "example": "abcdefghijklmnopqrst",
               "type": "string"
             }
@@ -16674,7 +16674,7 @@
             "schema": {
               "minLength": 20,
               "maxLength": 20,
-              "pattern": "^[a-z]+$",
+              "pattern": "^(?:[a-z]{20}|[a-f0-9]{20})$",
               "example": "abcdefghijklmnopqrst",
               "type": "string"
             }
@@ -16758,7 +16758,7 @@
             "schema": {
               "minLength": 20,
               "maxLength": 20,
-              "pattern": "^[a-z]+$",
+              "pattern": "^(?:[a-z]{20}|[a-f0-9]{20})$",
               "example": "abcdefghijklmnopqrst",
               "type": "string"
             }
@@ -16851,7 +16851,7 @@
             "schema": {
               "minLength": 20,
               "maxLength": 20,
-              "pattern": "^[a-z]+$",
+              "pattern": "^(?:[a-z]{20}|[a-f0-9]{20})$",
               "example": "abcdefghijklmnopqrst",
               "type": "string"
             }
@@ -16935,7 +16935,7 @@
             "schema": {
               "minLength": 20,
               "maxLength": 20,
-              "pattern": "^[a-z]+$",
+              "pattern": "^(?:[a-z]{20}|[a-f0-9]{20})$",
               "example": "abcdefghijklmnopqrst",
               "type": "string"
             }
@@ -17027,7 +17027,7 @@
             "schema": {
               "minLength": 20,
               "maxLength": 20,
-              "pattern": "^[a-z]+$",
+              "pattern": "^(?:[a-z]{20}|[a-f0-9]{20})$",
               "example": "abcdefghijklmnopqrst",
               "type": "string"
             }
@@ -17114,7 +17114,7 @@
             "schema": {
               "minLength": 20,
               "maxLength": 20,
-              "pattern": "^[a-z]+$",
+              "pattern": "^(?:[a-z]{20}|[a-f0-9]{20})$",
               "example": "abcdefghijklmnopqrst",
               "type": "string"
             }
@@ -17208,7 +17208,7 @@
             "schema": {
               "minLength": 20,
               "maxLength": 20,
-              "pattern": "^[a-z]+$",
+              "pattern": "^(?:[a-z]{20}|[a-f0-9]{20})$",
               "example": "abcdefghijklmnopqrst",
               "type": "string"
             }
@@ -17311,7 +17311,7 @@
             "schema": {
               "minLength": 20,
               "maxLength": 20,
-              "pattern": "^[a-z]+$",
+              "pattern": "^(?:[a-z]{20}|[a-f0-9]{20})$",
               "example": "abcdefghijklmnopqrst",
               "type": "string"
             }
@@ -17399,7 +17399,7 @@
             "schema": {
               "minLength": 20,
               "maxLength": 20,
-              "pattern": "^[a-z]+$",
+              "pattern": "^(?:[a-z]{20}|[a-f0-9]{20})$",
               "example": "abcdefghijklmnopqrst",
               "type": "string"
             }
@@ -17498,7 +17498,7 @@
             "schema": {
               "minLength": 20,
               "maxLength": 20,
-              "pattern": "^[a-z]+$",
+              "pattern": "^(?:[a-z]{20}|[a-f0-9]{20})$",
               "example": "abcdefghijklmnopqrst",
               "type": "string"
             }
@@ -17587,7 +17587,7 @@
             "schema": {
               "minLength": 20,
               "maxLength": 20,
-              "pattern": "^[a-z]+$",
+              "pattern": "^(?:[a-z]{20}|[a-f0-9]{20})$",
               "example": "abcdefghijklmnopqrst",
               "type": "string"
             }
@@ -17691,7 +17691,7 @@
             "schema": {
               "minLength": 20,
               "maxLength": 20,
-              "pattern": "^[a-z]+$",
+              "pattern": "^(?:[a-z]{20}|[a-f0-9]{20})$",
               "example": "abcdefghijklmnopqrst",
               "type": "string"
             }
@@ -17825,7 +17825,7 @@
             "schema": {
               "minLength": 20,
               "maxLength": 20,
-              "pattern": "^[a-z]+$",
+              "pattern": "^(?:[a-z]{20}|[a-f0-9]{20})$",
               "example": "abcdefghijklmnopqrst",
               "type": "string"
             }
@@ -17944,7 +17944,7 @@
             "schema": {
               "minLength": 20,
               "maxLength": 20,
-              "pattern": "^[a-z]+$",
+              "pattern": "^(?:[a-z]{20}|[a-f0-9]{20})$",
               "example": "abcdefghijklmnopqrst",
               "type": "string"
             }
@@ -18048,7 +18048,7 @@
             "schema": {
               "minLength": 20,
               "maxLength": 20,
-              "pattern": "^[a-z]+$",
+              "pattern": "^(?:[a-z]{20}|[a-f0-9]{20})$",
               "example": "abcdefghijklmnopqrst",
               "type": "string"
             }
@@ -18182,7 +18182,7 @@
             "schema": {
               "minLength": 20,
               "maxLength": 20,
-              "pattern": "^[a-z]+$",
+              "pattern": "^(?:[a-z]{20}|[a-f0-9]{20})$",
               "example": "abcdefghijklmnopqrst",
               "type": "string"
             }
@@ -18301,7 +18301,7 @@
             "schema": {
               "minLength": 20,
               "maxLength": 20,
-              "pattern": "^[a-z]+$",
+              "pattern": "^(?:[a-z]{20}|[a-f0-9]{20})$",
               "example": "abcdefghijklmnopqrst",
               "type": "string"
             }
@@ -19540,7 +19540,7 @@
               "type": "string",
               "minLength": 20,
               "maxLength": 20,
-              "pattern": "^[a-z]+$",
+              "pattern": "^(?:[a-z]{20}|[a-f0-9]{20})$",
               "example": "abcdefghijklmnopqrst"
             },
             "required": true,
@@ -20313,7 +20313,7 @@
               "type": "string",
               "minLength": 20,
               "maxLength": 20,
-              "pattern": "^[a-z]+$",
+              "pattern": "^(?:[a-z]{20}|[a-f0-9]{20})$",
               "example": "abcdefghijklmnopqrst"
             },
             "required": true,
@@ -21153,7 +21153,7 @@
               "type": "string",
               "minLength": 20,
               "maxLength": 20,
-              "pattern": "^[a-z]+$",
+              "pattern": "^(?:[a-z]{20}|[a-f0-9]{20})$",
               "example": "abcdefghijklmnopqrst"
             },
             "required": true,
@@ -21880,7 +21880,7 @@
               "type": "string",
               "minLength": 20,
               "maxLength": 20,
-              "pattern": "^[a-z]+$",
+              "pattern": "^(?:[a-z]{20}|[a-f0-9]{20})$",
               "example": "abcdefghijklmnopqrst"
             },
             "required": true,
@@ -22708,7 +22708,7 @@
               "type": "string",
               "minLength": 20,
               "maxLength": 20,
-              "pattern": "^[a-z]+$",
+              "pattern": "^(?:[a-z]{20}|[a-f0-9]{20})$",
               "example": "abcdefghijklmnopqrst"
             },
             "required": true,
@@ -23652,7 +23652,7 @@
               "type": "string",
               "minLength": 20,
               "maxLength": 20,
-              "pattern": "^[a-z]+$",
+              "pattern": "^(?:[a-z]{20}|[a-f0-9]{20})$",
               "example": "abcdefghijklmnopqrst"
             },
             "required": true,
@@ -24482,7 +24482,7 @@
               "type": "string",
               "minLength": 20,
               "maxLength": 20,
-              "pattern": "^[a-z]+$",
+              "pattern": "^(?:[a-z]{20}|[a-f0-9]{20})$",
               "example": "abcdefghijklmnopqrst"
             },
             "required": true,
@@ -25442,7 +25442,7 @@
               "type": "string",
               "minLength": 20,
               "maxLength": 20,
-              "pattern": "^[a-z]+$",
+              "pattern": "^(?:[a-z]{20}|[a-f0-9]{20})$",
               "example": "abcdefghijklmnopqrst"
             },
             "required": true,
@@ -26391,7 +26391,7 @@
               "type": "string",
               "minLength": 20,
               "maxLength": 20,
-              "pattern": "^[a-z]+$",
+              "pattern": "^(?:[a-z]{20}|[a-f0-9]{20})$",
               "example": "abcdefghijklmnopqrst"
             },
             "required": true,
@@ -27263,7 +27263,7 @@
               "type": "string",
               "minLength": 20,
               "maxLength": 20,
-              "pattern": "^[a-z]+$",
+              "pattern": "^(?:[a-z]{20}|[a-f0-9]{20})$",
               "example": "abcdefghijklmnopqrst"
             },
             "required": true,

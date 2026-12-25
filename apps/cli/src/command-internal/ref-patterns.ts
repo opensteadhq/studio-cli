@@ -5,9 +5,9 @@
 
 /**
  * Project ref pattern shared by every Management-API endpoint that accepts a
- * 20-lowercase-letter project reference.
+ * 20-character upstream or Openstead project reference.
  */
-export const BRANCH_PROJECT_REF_PATTERN = /^[a-z]{20}$/;
+export const BRANCH_PROJECT_REF_PATTERN = /^(?:[a-z]{20}|[a-f0-9]{20})$/;
 
 /**
  * Permissive UUID pattern (any 8-4-4-4-12 hex sequence) — accepts any RFC 4122
